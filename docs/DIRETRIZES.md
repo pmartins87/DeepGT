@@ -67,3 +67,6 @@ Universal por padrão: provas matemáticas, histórico e classificações depend
 
 ### R10p-01 — migração autorizada e implementada
 Base exata UNIV01 e overlay R10o-01 integralmente preservado. Provas portáveis herdadas sem filtros diretos novos de rede na camada GT. [Relatório](DEEPGT_R10P_01.md). Gates de replay offline e cobertura permanecem.
+
+## R10Q — candidato offline (2026-11-28)
+R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [especificação, testes e gates](DEEPGT_R10Q.md). Blob 857049402c7560909bc6dc193fc25d2a3dd96008; parent e14cda316d775b536acd449ee6a0a643602dbd50. Microbets flop/turn/river HU e 3-way, proxy HandPower k=5 e preço <=20%; nuts river com prova exata; flush/FD relativo. 3.483 verificações aritméticas e diff estático, sem homologação nativa. Não promover. Próximo gate: parser/replay offline, verificar PrWin/empates, nuts, fronteiras de preço, contribuição de flush e regressão. Roadmap anterior permanece.
