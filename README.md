@@ -22,3 +22,6 @@ Projeto de estudo e validação offline de estratégia híbrida em Spin & Go. No
 - [Manifesto dos prints 25 BB](sources/25bb/manifest.csv) — hashes dos originais; upload binário pendente.
 
 Antes de qualquer mudança, consultar essas páginas e atualizar as afetadas no mesmo ciclo. Nenhuma promoção operacional foi feita. Utilizar apenas em ambiente offline/autorizado, respeitando as regras da plataforma.
+
+## Próximo release — R10o (28/11/2026)
+Migração autorizada, **ainda não implementada**: preservar R10o integral em postflop e preflop até 17 BB, charts por aproximação acima de 17 BB incluindo ante e bucket 25 BB aberto. A versão executável atual continua R10m/classificadores de 27/11. Fonte exata R10o DOC01 ainda indisponível; ver [auditoria e gates](docs/R10O_MIGRATION_LOG_AUDIT_20261128.md).

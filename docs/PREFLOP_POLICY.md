@@ -43,3 +43,6 @@ Stage 1 R2: formato de ação pura em lista e mistura em f$chart_, RNG por decis
 R3: atualização upstream exclusivamente postflop e notas; política preflop, matrizes R2 e RNG não alterados.
 
 Integração autorizada solicitada pelo usuário: aplicar os três buckets altos e históricos registrados, sem mudanças nas frequências. Usar fallback R10m para estado não reconhecido ou célula indeterminada; manter <=17 BB e postflop originais. [Contrato implementado](DEEPGT_INTEGRATED.md).
+
+### Release alvo R10o — 2026-11-28
+Decisão autorizada: <=17 BB R10o, (17,20] 20, (20,23] 23, >23 25; stack inicial congelado por mão. Admitir ante como aproximação declarada, sem reotimizar frequências. Classificações normal/over/all-in existentes no parent; preservar contexto e evitar equivalência indevida de over a shove. Meta de cobertura total acima de 17 para estados válidos; medir lacunas de fonte, histórico, geometria e legalidade separadamente. Não declarar 100% sem evidência. Novo parent depende de recuperar DOC01 exato. [Auditoria](R10O_MIGRATION_LOG_AUDIT_20261128.md).

@@ -53,3 +53,6 @@ Para este release, captura encerrada em 154 prints (25/23/20 BB); <=17 BB cobert
 Stage 1 R2: 154 charts isoladas no padrão list_ + f$chart_; referência de 22 nós não-call 25 BB restaurada, overlay 33/JTs mantido. [Manifesto das funções](../charts/optimized_high_stack/manifest154_r2.csv) e [matrizes efetivas](../charts/optimized_high_stack/transfer154_r2.csv). Catálogo/registry histórico preservado; nenhum nó ativado.
 
 154 charts conectadas no candidato integrado: [manifesto de rotas](../charts/optimized_high_stack/route_manifest154.json). Integração estática não significa homologação nativa; matriz efetiva R2 preservada.
+
+### Migração R10o — 2026-11-28
+Catálogo de 154 nós e frequências permanece congelado. A nova aproximação de ante/profundidade e revisão de classificadores modifica apenas a política de seleção após recuperação do parent R10o exato; não cria novos charts nem resolve automaticamente células indeterminadas. [Auditoria de migração](R10O_MIGRATION_LOG_AUDIT_20261128.md).
