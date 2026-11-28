@@ -47,3 +47,6 @@ Correção de 2026-11-26: escopo experimental abrange calls contra all-in mesmo 
 Novo critério escolhido: ranking de equity HU vs mão uniforme derivado de PreFlopEquities.zip e frequência agregada original em calls a all-in. É hipótese simplificada, não garantia de equilíbrio ou EV contextual, sobretudo multiway. Catálogos experimentais anteriores mantidos como histórico, Pure inalterada.
 
 Stage 1 R10m acima de 17 BB: 93 calls candidatos pelo ranking HU absoluto; versão offline e inativa. As otimizações anteriores são históricas. Não alegar ganho ou inexporabilidade. Ver R10M_HIGH_STACK_STAGE1.md.
+
+## R10Q — candidato offline (2026-11-28)
+R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [especificação, testes e gates](DEEPGT_R10Q.md). Blob 857049402c7560909bc6dc193fc25d2a3dd96008; parent e14cda316d775b536acd449ee6a0a643602dbd50. Microbets flop/turn/river HU e 3-way, proxy HandPower k=5 e preço <=20%; nuts river com prova exata; flush/FD relativo. 3.483 verificações aritméticas e diff estático, sem homologação nativa. Não promover. Próximo gate: parser/replay offline, verificar PrWin/empates, nuts, fronteiras de preço, contribuição de flush e regressão. Roadmap anterior permanece.
