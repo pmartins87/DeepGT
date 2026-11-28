@@ -61,3 +61,6 @@ Usar R10o exato como novo parent, não alterar upstream; manter R10m histórico 
 
 ### R10o-01 — implementação offline, 2026-11-28
 Fonte exata recuperada e congelada em ../baseline/DeepCrusher_R10o_DOC01.txt. Novo candidato ../src/DeepGT_R10o_01_OFFLINE.txt, sem alterar o anterior. Snapshot inicial após callbacks herdados, positivo e somente primeira ação, índice/RNG não consumido se inválido. Ante admitido somente na geometria GT; R10o e suas proteções intactas. Cinco adaptadores mecânicos reutilizam provas R10o de posições e origem, sem criar limiar estratégico. 154 charts preservados. Gates de cobertura, parser/replay e células indeterminadas permanecem; [relatório](DEEPGT_R10O_01.md).
+
+### Portabilidade técnica — decisão vinculante 2026-11-28
+Universal por padrão: provas matemáticas, histórico e classificações dependem do estado validado, não da rede; requisitos de formato/geometria permanecem quando necessários. Exceções de cliente/tablemap exigem justificativa concreta. DeepCrusher R10p UNIV01 já é candidato offline (não homologado); a próxima integração deve preservar suas provas universais, sem reintroduzir filtros de rede na camada GT. [Auditoria upstream](https://github.com/pmartins87/DeepCrusher/blob/audit/r10o-offline-20261127/docs/audits/R10P_UNIV01_20261128.md). Não rebasear silenciosamente nem alterar charts.

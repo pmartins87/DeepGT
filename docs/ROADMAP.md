@@ -94,3 +94,6 @@ Ver [auditoria e gates](R10O_MIGRATION_LOG_AUDIT_20261128.md). A (fonte exata DO
 
 ### R10o-01 — checkpoint 2026-11-28
 A (fonte exata) PASS; B (herança e overlay) PASS estático; C (snapshot/buckets/ante) implementado, modelo PASS; D (classificadores/posições) portado, auditoria de cobertura ainda aberta; E (regressão nativa/replay) pendente. Novo candidato separado: ../src/DeepGT_R10o_01_OFFLINE.txt. 80 transições de memória, 48 casos de posição, 9 fronteiras de stack modelados. Próximo gate: replay offline dos 63 casos de snapshot zero, ante e histórico; medir fallback e resolver lacunas sem inventar charts. [Relatório](DEEPGT_R10O_01.md). Não promover.
+
+### Portabilidade e próximo parent — 2026-11-28
+Universalização upstream concluída como candidata offline R10p UNIV01; [auditoria](https://github.com/pmartins87/DeepCrusher/blob/audit/r10o-offline-20261127/docs/audits/R10P_UNIV01_20261128.md). Próximo rebase, se autorizado, deve preservar correções portáveis, 154 charts, snapshot/buckets/ante e verificar dependências mecânicas. Manter validação nativa e medição de cobertura como gates. R10o-01 congelado.
