@@ -31,3 +31,6 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 
 ## DeepGT R10p-01 — candidato offline atual (28/11/2026)
 [Novo candidato](src/DeepGT_R10p_01_OFFLINE.txt) · [Base R10p UNIV01](baseline/DeepCrusher_R10p_UNIV01.txt) · [Relatório](docs/DEEPGT_R10P_01.md) · [Builder](tools/build_DeepGT_R10p.cjs). R10o-01 permanece congelado. Validação nativa e cobertura pendentes.
+
+## DeepGT R10Q — candidato offline (28/11/2026)
+[R10Q](src/DeepGT_R10Q_OFFLINE.txt) · [Especificação, testes e gates](docs/DEEPGT_R10Q.md). R10P permanece congelada. Não homologado; parser/replay offline e demais gates pendentes.
