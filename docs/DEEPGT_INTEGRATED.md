@@ -30,3 +30,6 @@ Usuário autorizou implementação das extensões discutidas. Candidato offline 
 
 ### Continuidade R10o — 2026-11-28
 Migração autorizada, ainda não executada: R10o exato como parent; ante admitido, profundidade 25 aberta, reuso de classificadores e revisão de captura de stack inicial. A evidência dos logs não justifica alterar a tablemap por allin/fold. Ver [auditoria](R10O_MIGRATION_LOG_AUDIT_20261128.md). Blob integrado de 27/11 congelado até recuperar o parent exato e cumprir gates; nenhuma alteração executável.
+
+### R10o-01 — 2026-11-28
+O antigo integrado R10m fica congelado. A versão sucessora está em ../src/DeepGT_R10o_01_OFFLINE.txt; base exata ../baseline/DeepCrusher_R10o_DOC01.txt. Snapshot, ante e adaptação aos helpers R10o implementados sem alterar charts. [Contrato e validação](DEEPGT_R10O_01.md). Cobertura e parser/replay ainda pendentes.

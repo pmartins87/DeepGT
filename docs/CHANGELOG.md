@@ -107,3 +107,8 @@ Usuário autorizou implementação das extensões discutidas. Candidato offline 
 - Definida política alvo de herança R10o, aproximação com ante, buckets existentes e classificação reutilizada.
 - Reclassificados 55 rótulos allin/fold como não comprovados, 33 aumentos de fichas no mesmo torneio; confirmados 63 snapshots iniciais zerados.
 - Migração executável bloqueada pela falta da fonte R10o DOC01 exata; preservar código de 27/11, charts, registry e upstream. Ver [auditoria](R10O_MIGRATION_LOG_AUDIT_20261128.md).
+
+## 2026-11-28 — DeepGT R10o-01 offline
+- Baseline DOC01 exato congelado e overlay de 27/11 portado em arquivo separado; blob c83373d8a6f5291326c8a36511c65113a4e4065b.
+- Snapshot válido após backups, não consome índice/RNG se inválido, reset startup/hand; ante admitido e adaptadores de posições/valores R10o.
+- 545 listas originais e 154 charts preservados, 1284/1288 seções herdadas idênticas; testes modelados 80+48+9 PASS. Native parser/replay e cobertura integral pendentes. Nenhuma alteração OH/TM/upstream. [Relatório](DEEPGT_R10O_01.md).

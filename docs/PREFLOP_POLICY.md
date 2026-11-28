@@ -46,3 +46,6 @@ Integração autorizada solicitada pelo usuário: aplicar os três buckets altos
 
 ### Release alvo R10o — 2026-11-28
 Decisão autorizada: <=17 BB R10o, (17,20] 20, (20,23] 23, >23 25; stack inicial congelado por mão. Admitir ante como aproximação declarada, sem reotimizar frequências. Classificações normal/over/all-in existentes no parent; preservar contexto e evitar equivalência indevida de over a shove. Meta de cobertura total acima de 17 para estados válidos; medir lacunas de fonte, histórico, geometria e legalidade separadamente. Não declarar 100% sem evidência. Novo parent depende de recuperar DOC01 exato. [Auditoria](R10O_MIGRATION_LOG_AUDIT_20261128.md).
+
+### R10o-01 implementado — 2026-11-28
+Base exata recuperada. Preservados buckets, frequências, política de ante aproximada e separação real de all-in. Aplicadas provas de posição do R10o na camada GT e proteção do snapshot inicial. Classificadores de 27/11 reaproveitados; 75 comparações literais de apostas voluntárias restantes são da ação anterior do próprio Hero, não de adversários. A cobertura ainda tem lacunas off-tree; nenhum chart novo inventado. [Relatório](DEEPGT_R10O_01.md).

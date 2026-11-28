@@ -25,3 +25,6 @@ Antes de qualquer mudança, consultar essas páginas e atualizar as afetadas no 
 
 ## Próximo release — R10o (28/11/2026)
 Migração autorizada, **ainda não implementada**: preservar R10o integral em postflop e preflop até 17 BB, charts por aproximação acima de 17 BB incluindo ante e bucket 25 BB aberto. A versão executável atual continua R10m/classificadores de 27/11. Fonte exata R10o DOC01 ainda indisponível; ver [auditoria e gates](docs/R10O_MIGRATION_LOG_AUDIT_20261128.md).
+
+## DeepGT R10o-01 — candidato offline disponível (28/11/2026)
+O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFFLINE.txt) · [Baseline exato](baseline/DeepCrusher_R10o_DOC01.txt) · [Relatório e limites](docs/DEEPGT_R10O_01.md) · [Builder](tools/build_DeepGT_R10o.cjs). A integração de 27/11 com R10m permanece histórica no caminho original. Não homologado; cobertura integral e validação nativa pendentes.

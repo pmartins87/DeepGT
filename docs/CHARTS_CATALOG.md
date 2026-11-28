@@ -56,3 +56,6 @@ Stage 1 R2: 154 charts isoladas no padrão list_ + f$chart_; referência de 22 n
 
 ### Migração R10o — 2026-11-28
 Catálogo de 154 nós e frequências permanece congelado. A nova aproximação de ante/profundidade e revisão de classificadores modifica apenas a política de seleção após recuperação do parent R10o exato; não cria novos charts nem resolve automaticamente células indeterminadas. [Auditoria de migração](R10O_MIGRATION_LOG_AUDIT_20261128.md).
+
+### DeepGT R10o-01 — 2026-11-28
+O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferidas permanecem semanticamente idênticas (CRLF normalizado). Migração apenas de base e roteamento/estado; registry e fontes intactos. [Candidato](../src/DeepGT_R10o_01_OFFLINE.txt) e [relatório](DEEPGT_R10O_01.md).

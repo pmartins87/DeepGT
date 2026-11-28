@@ -91,3 +91,6 @@ Usuário autorizou implementação das extensões discutidas. Candidato offline 
 
 ### Migração autorizada para R10o — 2026-11-28
 Ver [auditoria e gates](R10O_MIGRATION_LOG_AUDIT_20261128.md). A (fonte exata DOC01 + hash) BLOCKED; B (diff de herança/overlay), C (snapshot/buckets/ante), D (classificadores e cobertura por motivo), E (regressão e parser/replay offline) pendentes. Preservar candidato R10m de 27/11 e charts. Não forçar cobertura por nó incompatível nem contar divergência de log como erro real sem evidência. Nenhuma promoção.
+
+### R10o-01 — checkpoint 2026-11-28
+A (fonte exata) PASS; B (herança e overlay) PASS estático; C (snapshot/buckets/ante) implementado, modelo PASS; D (classificadores/posições) portado, auditoria de cobertura ainda aberta; E (regressão nativa/replay) pendente. Novo candidato separado: ../src/DeepGT_R10o_01_OFFLINE.txt. 80 transições de memória, 48 casos de posição, 9 fronteiras de stack modelados. Próximo gate: replay offline dos 63 casos de snapshot zero, ante e histórico; medir fallback e resolver lacunas sem inventar charts. [Relatório](DEEPGT_R10O_01.md). Não promover.
