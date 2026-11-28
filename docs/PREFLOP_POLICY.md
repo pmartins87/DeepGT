@@ -49,3 +49,6 @@ Decisão autorizada: <=17 BB R10o, (17,20] 20, (20,23] 23, >23 25; stack inicial
 
 ### R10o-01 implementado — 2026-11-28
 Base exata recuperada. Preservados buckets, frequências, política de ante aproximada e separação real de all-in. Aplicadas provas de posição do R10o na camada GT e proteção do snapshot inicial. Classificadores de 27/11 reaproveitados; 75 comparações literais de apostas voluntárias restantes são da ação anterior do próprio Hero, não de adversários. A cobertura ainda tem lacunas off-tree; nenhum chart novo inventado. [Relatório](DEEPGT_R10O_01.md).
+
+### R10p-01
+Política preflop de charts e thresholds inalterada; fallback agora R10p UNIV01. Provas monetárias e de histórico portáveis herdadas. [Relatório](DEEPGT_R10P_01.md).

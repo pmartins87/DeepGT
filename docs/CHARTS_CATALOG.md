@@ -59,3 +59,6 @@ Catálogo de 154 nós e frequências permanece congelado. A nova aproximação d
 
 ### DeepGT R10o-01 — 2026-11-28
 O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferidas permanecem semanticamente idênticas (CRLF normalizado). Migração apenas de base e roteamento/estado; registry e fontes intactos. [Candidato](../src/DeepGT_R10o_01_OFFLINE.txt) e [relatório](DEEPGT_R10O_01.md).
+
+### R10p-01
+154 charts e 1142 seções chart/list/study preservadas byte a byte; nenhuma modificação de registry ou fontes. [Relatório](DEEPGT_R10P_01.md).

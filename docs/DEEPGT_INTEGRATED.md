@@ -33,3 +33,6 @@ Migração autorizada, ainda não executada: R10o exato como parent; ante admiti
 
 ### R10o-01 — 2026-11-28
 O antigo integrado R10m fica congelado. A versão sucessora está em ../src/DeepGT_R10o_01_OFFLINE.txt; base exata ../baseline/DeepCrusher_R10o_DOC01.txt. Snapshot, ante e adaptação aos helpers R10o implementados sem alterar charts. [Contrato e validação](DEEPGT_R10O_01.md). Cobertura e parser/replay ainda pendentes.
+
+### R10p-01
+Nova candidata ../src/DeepGT_R10p_01_OFFLINE.txt, base ../baseline/DeepCrusher_R10p_UNIV01.txt; 1180 seções GT idênticas à R10o-01. [Contrato e verificação](DEEPGT_R10P_01.md). R10o-01 histórico, sem promoção.

@@ -64,3 +64,6 @@ Fonte exata recuperada e congelada em ../baseline/DeepCrusher_R10o_DOC01.txt. No
 
 ### Portabilidade técnica — decisão vinculante 2026-11-28
 Universal por padrão: provas matemáticas, histórico e classificações dependem do estado validado, não da rede; requisitos de formato/geometria permanecem quando necessários. Exceções de cliente/tablemap exigem justificativa concreta. DeepCrusher R10p UNIV01 já é candidato offline (não homologado); a próxima integração deve preservar suas provas universais, sem reintroduzir filtros de rede na camada GT. [Auditoria upstream](https://github.com/pmartins87/DeepCrusher/blob/audit/r10o-offline-20261127/docs/audits/R10P_UNIV01_20261128.md). Não rebasear silenciosamente nem alterar charts.
+
+### R10p-01 — migração autorizada e implementada
+Base exata UNIV01 e overlay R10o-01 integralmente preservado. Provas portáveis herdadas sem filtros diretos novos de rede na camada GT. [Relatório](DEEPGT_R10P_01.md). Gates de replay offline e cobertura permanecem.

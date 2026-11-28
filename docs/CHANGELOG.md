@@ -112,3 +112,7 @@ Usuário autorizou implementação das extensões discutidas. Candidato offline 
 - Baseline DOC01 exato congelado e overlay de 27/11 portado em arquivo separado; blob c83373d8a6f5291326c8a36511c65113a4e4065b.
 - Snapshot válido após backups, não consome índice/RNG se inválido, reset startup/hand; ante admitido e adaptadores de posições/valores R10o.
 - 545 listas originais e 154 charts preservados, 1284/1288 seções herdadas idênticas; testes modelados 80+48+9 PASS. Native parser/replay e cobertura integral pendentes. Nenhuma alteração OH/TM/upstream. [Relatório](DEEPGT_R10O_01.md).
+
+## 2026-11-28 — R10p-01 offline
+DeepGT R10p-01 offline, explicitly authorized 2026-11-28. Exact R10p UNIV01 base blob cf31c49c438ea65cc9381c5d232b7a5dbaf550c9, SHA256 40d66d4af707d06d7c384d5dd44e15f85f94205e68d907a2e2e0f3c58191f61f; overlay parent DeepGT R10o-01 blob c83373d8a6f5291326c8a36511c65113a4e4065b. New candidate blob e14cda316d775b536acd449ee6a0a643602dbd50, 2,161,049 bytes, 2,469 unique sections. 1,285/1,289 upstream sections identical; only notes/startup/my_turn/preflop augmented; all 1,180 overlay sections byte-identical, including 1,142 chart/list/study sections. All 545 upstream lists intact, 154 routes and dispatches, 33 normal size targets. No new undefined local references, no direct network predicates in overlay. Inherited BB/ante-history/error writes statically precede GT snapshot. Native parser/replay and measured high-stack coverage pending. Preserve all frozen parents. No live promotion.
+[Relatório](DEEPGT_R10P_01.md).

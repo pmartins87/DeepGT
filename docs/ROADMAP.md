@@ -97,3 +97,6 @@ A (fonte exata) PASS; B (herança e overlay) PASS estático; C (snapshot/buckets
 
 ### Portabilidade e próximo parent — 2026-11-28
 Universalização upstream concluída como candidata offline R10p UNIV01; [auditoria](https://github.com/pmartins87/DeepCrusher/blob/audit/r10o-offline-20261127/docs/audits/R10P_UNIV01_20261128.md). Próximo rebase, se autorizado, deve preservar correções portáveis, 154 charts, snapshot/buckets/ante e verificar dependências mecânicas. Manter validação nativa e medição de cobertura como gates. R10o-01 congelado.
+
+### R10p-01 — checkpoint de integração
+Rebase autorizado concluído; diff estático de herança e overlay PASS. R10p UNIV01 é a base da nova candidata; R10o-01 congelado. Próximo gate: parser/replay offline, fixtures de preço/ante/posições, stack inicial e medição de cobertura. [Relatório](DEEPGT_R10P_01.md).

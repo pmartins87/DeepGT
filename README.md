@@ -28,3 +28,6 @@ Migração autorizada, **ainda não implementada**: preservar R10o integral em p
 
 ## DeepGT R10o-01 — candidato offline disponível (28/11/2026)
 O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFFLINE.txt) · [Baseline exato](baseline/DeepCrusher_R10o_DOC01.txt) · [Relatório e limites](docs/DEEPGT_R10O_01.md) · [Builder](tools/build_DeepGT_R10o.cjs). A integração de 27/11 com R10m permanece histórica no caminho original. Não homologado; cobertura integral e validação nativa pendentes.
+
+## DeepGT R10p-01 — candidato offline atual (28/11/2026)
+[Novo candidato](src/DeepGT_R10p_01_OFFLINE.txt) · [Base R10p UNIV01](baseline/DeepCrusher_R10p_UNIV01.txt) · [Relatório](docs/DEEPGT_R10P_01.md) · [Builder](tools/build_DeepGT_R10p.cjs). R10o-01 permanece congelado. Validação nativa e cobertura pendentes.
