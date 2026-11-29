@@ -76,3 +76,6 @@ Decisão do usuário: R10Q congelado; DeepGTX independente com preflop GTO prior
 
 ### DeepGTX — otimização obrigatória
 Revisar todas as charts; aplicar método histórico de calls vs all-in, preservar dados brutos e bloquear conflitos de frequência/ranking/risco antes de integração. 11 buckets contínuos, sem legado intercalado. [Política específica](DEEPGTX_OPTIMIZATION.md).
+
+### DeepGTX — esclarecimento obrigatório
+Nenhuma mão citada como exemplo deve ser convertida em exceção, veto ou gate de produto. Otimização do range integral conforme política histórica e critérios comuns de dados. [Política vigente](DEEPGTX_OPTIMIZATION.md).
