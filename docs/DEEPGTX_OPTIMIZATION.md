@@ -55,3 +55,6 @@ Fonte histórica verificada: STRATEGIC_REVIEW.md, R10M_HIGH_STACK_STAGE1.md, cha
 
 ## Checkpoint vigente — revisão geométrica V2
 [Relatório, dados e critérios](DEEPGTX_GEOMETRY_V2.md). Revisão delimitada concluída: 280 imagens, 276 nós, 173 calls (81 drafts) + 103 outros nós (54 drafts), total 135 matrizes V2 e 141 lacunas. 418 seções isoladas, 105.951 verificações modeladas, 18.413 células conhecidas e 4.402 desconhecidas. Não misturar automaticamente drafts antigos com V2. Encerrar revisão geral de raster; próximos gates modelo offline de roteamento/fallback e regressão, com revisão localizada somente sob evidência nova. Nenhuma rota baixa ativa. R10Q e scaffold intactos.
+
+## Política vigente — implementação primeiro, revisão depois
+[Primeira implementação do DeepGTX](DEEPGTX_IMPLEMENTATION.md). Todas as 276 matrizes baixas integradas; 135 estáveis preliminarmente, 137 provisórias, 4 sem suporte. Ranking histórico aplicado aos 173 calls; sem exceção por mão. A revisão de extração V2 é histórica, não uma versão do produto nem um bloqueio para implementar. Dados ausentes continuam fallback; revisar pontualmente após integração.
