@@ -79,3 +79,6 @@ Revisar todas as charts; aplicar método histórico de calls vs all-in, preserva
 
 ### DeepGTX — esclarecimento obrigatório
 Nenhuma mão citada como exemplo deve ser convertida em exceção, veto ou gate de produto. Otimização do range integral conforme política histórica e critérios comuns de dados. [Política vigente](DEEPGTX_OPTIMIZATION.md).
+
+### DeepGTX — encerramento da revisão geral de raster
+Não reduzir critérios de leitura para forçar cobertura; lacunas V2 documentadas, fallback no modelo offline para dados não identificáveis. Revisão localizada só com nova evidência; nenhuma exceção por mão. [Relatório V2](DEEPGTX_GEOMETRY_V2.md).
