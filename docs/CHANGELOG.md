@@ -141,3 +141,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 ## 2026-11-29 — DeepGTX X4-01 (somente offline)
 - Corrigido despacho dos nós baixos para check quando o seletor retorna fold sem preço a pagar; nove rotas afetadas no modelo. Sem alteração de matrizes, postflop, R10Q ou charts altas.
 - Código: `217f337c0f96373438eb1911f47f87b336a31e10`, blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`. [Evidência e limitações](DEEPGTX_IMPLEMENTATION.md).
+
+### DeepGTX — X4-02 (2026-11-29)
+Inventário de sizing concluído: 61/276 rotas baixas com igualdade numérica de contribuição adversária, 72 com igualdade própria (11 em ambas). Diff R10Q confirmado: 2472/2477 seções intactas, 5 modificadas, 861 novas, nenhuma removida; 26/26 fronteiras modeladas, ASCII. Código permanece no blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`. Próximo subgate: revisão localizada por família de sizing/histórico, sem generalização indiscriminada; gates nativos e X5 pendentes. [Evidência](DEEPGTX_IMPLEMENTATION.md).
