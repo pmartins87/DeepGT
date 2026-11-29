@@ -36,3 +36,5 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 [**Painel de acervo por stack**](docs/ACERVO_CHARTS.md) · [Registro individual de intake](charts/INTAKE_REGISTRY_20261128.json). 390 imagens recebidas historicamente: 154 mapeadas por nó e 236 entradas documentais recentes, ainda sem mapeamento integral. Binários pendentes de upload; não confundir catálogo com arquivos de imagem disponíveis. Escopo estratégico R10p-01 intacto.
 
 Atualização do acervo: 429 arquivos de imagem históricos (428 cenários estimados), dos quais 275 entradas no intake e 154 no registro histórico. [Estado e pendências atualizados](docs/ACERVO_CHARTS.md). Binários ainda pendentes.
+
+Checkpoint vigente do acervo: [434 arquivos históricos e 430 cenários estimados](docs/ACERVO_CHARTS.md). 4 BB 3-handed fechado conforme captura; HU 4 BB limp indisponível segundo relato. Registro recente 280 entradas, binários pendentes. Escopo R10p-01 intacto.
