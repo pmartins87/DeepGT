@@ -1,5 +1,5 @@
 # DeepGTX — desenvolvimento independente (28/11/2026)
-**Estado: scaffold offline + primeira tranche de extração; NÃO é a estratégia completa.**
+**Estado vigente: candidato integrado offline (430 rotas; X4 em andamento), não homologado.** Histórico de scaffold e extração abaixo; consultar o último checkpoint e DEEPGTX_IMPLEMENTATION.md para o estado corrente.
 Decisão explícita do usuário: novo nome DeepGTX, sem prefixo R10Q. Congelar R10Q integralmente; herdar postflop, preflop >17 BB (inclusive ajustes históricos), estrutura, RNG, snapshot inicial, classificadores e fallback DeepCrusher. Usar charts da fonte em todos os 11 buckets quando o nó e a célula forem válidos, com prioridade preflop GTO. "Puro" descreve prioridade de cobertura, não equilíbrio exato nem remoção dos ajustes históricos acima de 17 BB. Não alterar R10Q/main/upstream. Ambiente offline autorizado apenas.
 
 ## Base exata e scaffold
@@ -53,3 +53,6 @@ Próxima ação: corrigir extração HU 10/12/15/17 e completar mapeamento por n
 
 ## Checkpoint vigente — revisão funcional X4-01
 Primeira correção integrada publicada; nove nós com fold gratuito normalizados para check apenas no despacho dos nós baixos. 204.568 avaliações modeladas dos seletores, 918 mudanças esperadas, fallback desconhecido preservado. X4 em andamento; X5 pendente. [Relatório e blob atual](DEEPGTX_IMPLEMENTATION.md). R10Q intacto. A seção scaffold e checkpoints anteriores são históricos.
+
+### DeepGTX — X4-02 (2026-11-29)
+Inventário de sizing concluído: 61/276 rotas baixas com igualdade numérica de contribuição adversária, 72 com igualdade própria (11 em ambas). Diff R10Q confirmado: 2472/2477 seções intactas, 5 modificadas, 861 novas, nenhuma removida; 26/26 fronteiras modeladas, ASCII. Código permanece no blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`. Próximo subgate: revisão localizada por família de sizing/histórico, sem generalização indiscriminada; gates nativos e X5 pendentes. [Evidência](DEEPGTX_IMPLEMENTATION.md).
