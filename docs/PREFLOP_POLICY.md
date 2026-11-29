@@ -61,3 +61,6 @@ Manter intervalos contínuos (1→2, 3→4, 5→6, 7→8, 9→10); não criar la
 
 ### DeepGTX — aplicação integral
 Mantidos buckets e herança R10Q. Nenhum veto por exemplo de mão; aplicar ranking histórico a todas as classes suportadas nos calls vs all-in. Fallback apenas quando dados/contexto/ação inválidos ou ausentes. [Política vigente](DEEPGTX_OPTIMIZATION.md).
+
+### DeepGTX — evidência V2
+135 matrizes candidatas e 141 nós não resolvidos pelo gate de evidência; células desconhecidas permanecem -1. O canal verde depende do nó; sizing e legalidade ainda precisam de provas no modelo de integração. [Relatório V2](DEEPGTX_GEOMETRY_V2.md).
