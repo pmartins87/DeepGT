@@ -41,3 +41,6 @@ Próxima ação: corrigir extração HU 10/12/15/17 e completar mapeamento por n
 
 ## Checkpoint — otimização obrigatória
 [Política e auditoria HU](DEEPGTX_OPTIMIZATION.md). Preservar os 11 buckets contínuos e o R10Q. 52 nós HU mapeados (53 capturas); 26 calls contra all-in avaliados, 10 PASS diagnósticos (um bloqueado por introduzir T3o), 14 em revisão, dois 100% sem realocação (um com suporte instável). Dados de 12 casos e 2028 classes publicados em rascunho. Nenhuma nova rota ativa. Gates X1/X2 continuam abertos; 224 nós 3-handed estimados a revisar.
+
+## Checkpoint vigente — otimização integral e mapeamento completo
+[Política e relatório vigentes](DEEPGTX_OPTIMIZATION.md) substituem a restrição anterior derivada de um exemplo de mão. Sem exceções por nome de mão. 224 3-handed + 52 HU mapeados documentalmente; 173 calls elegíveis avaliados em lote (29.237 classes), 52 P + 4 E drafts, 93 R + 17 U + 7 G revisão. 56 seletores isolados, 163 seções, 56.784 checks modelados. Com oito raízes anteriores, 64 drafts isolados; zero novas rotas ativas. X1 mapeamento concluído, extração incompleta; X2 parcial, X3–X5 pendentes. Uma rodada delimitada de melhoria de extração, depois marcar lacunas reais e usar fallback para dados indisponíveis. R10Q, 11 buckets e scaffold intactos.
