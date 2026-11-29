@@ -1,0 +1,238 @@
+{
+  "audit": [
+    {
+      "stack": 17,
+      "scope": "3-handed",
+      "legend_pct": [
+        66.66,
+        0,
+        30.67,
+        2.67
+      ],
+      "weighted_estimate_pct": [
+        66.7182,
+        0,
+        30.586,
+        2.6958
+      ],
+      "max_abs_deviation_pp": 0.084,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 17,
+      "scope": "HU",
+      "legend_pct": [
+        6.33,
+        63.49,
+        28.25,
+        1.89
+      ],
+      "weighted_estimate_pct": [
+        6.3271,
+        64.2033,
+        27.3221,
+        2.1475
+      ],
+      "max_abs_deviation_pp": 0.9279,
+      "status": "REVIEW_REQUIRED",
+      "known_classes": 169
+    },
+    {
+      "stack": 15,
+      "scope": "3-handed",
+      "legend_pct": [
+        67.23,
+        0,
+        25.41,
+        7.36
+      ],
+      "weighted_estimate_pct": [
+        67.2534,
+        0,
+        25.3585,
+        7.3882
+      ],
+      "max_abs_deviation_pp": 0.0515,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 15,
+      "scope": "HU",
+      "legend_pct": [
+        7.51,
+        63.23,
+        24.21,
+        5.04
+      ],
+      "weighted_estimate_pct": [
+        7.5128,
+        63.8315,
+        23.3133,
+        5.3424
+      ],
+      "max_abs_deviation_pp": 0.8967,
+      "status": "REVIEW_REQUIRED",
+      "known_classes": 169
+    },
+    {
+      "stack": 12,
+      "scope": "3-handed",
+      "legend_pct": [
+        66.22,
+        3.43,
+        10.69,
+        19.64
+      ],
+      "weighted_estimate_pct": [
+        66.3121,
+        3.3268,
+        10.5474,
+        19.8137
+      ],
+      "max_abs_deviation_pp": 0.1737,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 12,
+      "scope": "HU",
+      "legend_pct": [
+        9.93,
+        68.56,
+        10.08,
+        11.4
+      ],
+      "weighted_estimate_pct": [
+        9.9404,
+        69.4074,
+        9.0583,
+        11.594
+      ],
+      "max_abs_deviation_pp": 1.0217,
+      "status": "REVIEW_REQUIRED",
+      "known_classes": 169
+    },
+    {
+      "stack": 10,
+      "scope": "3-handed",
+      "legend_pct": [
+        64.58,
+        4.27,
+        5.04,
+        26.1
+      ],
+      "weighted_estimate_pct": [
+        64.6646,
+        4.2575,
+        4.8672,
+        26.2107
+      ],
+      "max_abs_deviation_pp": 0.1728,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 10,
+      "scope": "HU",
+      "legend_pct": [
+        15.37,
+        56.79,
+        3.59,
+        24.17
+      ],
+      "weighted_estimate_pct": [
+        15.4002,
+        57.6184,
+        2.6423,
+        24.3392
+      ],
+      "max_abs_deviation_pp": 0.9477,
+      "status": "REVIEW_REQUIRED",
+      "known_classes": 169
+    },
+    {
+      "stack": 8,
+      "scope": "3-handed",
+      "legend_pct": [
+        64.99,
+        2.2,
+        0.27,
+        32.48
+      ],
+      "weighted_estimate_pct": [
+        65.0398,
+        2.1237,
+        0.1704,
+        32.6661
+      ],
+      "max_abs_deviation_pp": 0.1861,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 8,
+      "scope": "HU",
+      "legend_pct": [
+        23.9,
+        31,
+        0.38,
+        44.68
+      ],
+      "weighted_estimate_pct": [
+        23.9333,
+        31.2357,
+        0.1473,
+        44.6837
+      ],
+      "max_abs_deviation_pp": 0.2357,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 6,
+      "scope": "3-handed",
+      "legend_pct": [
+        61,
+        0.06,
+        0.1,
+        38.82
+      ],
+      "weighted_estimate_pct": [
+        60.9947,
+        0.0434,
+        0.0695,
+        38.8924
+      ],
+      "max_abs_deviation_pp": 0.0724,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    },
+    {
+      "stack": 6,
+      "scope": "HU",
+      "legend_pct": [
+        26.35,
+        13.99,
+        0,
+        59.66
+      ],
+      "weighted_estimate_pct": [
+        26.393,
+        13.9594,
+        0,
+        59.6476
+      ],
+      "max_abs_deviation_pp": 0.043,
+      "status": "AGGREGATE_PASS_DRAFT_ONLY",
+      "known_classes": 169
+    }
+  ],
+  "approved_aggregate_drafts": 8,
+  "partition_model_checks": 4980,
+  "sections": 63,
+  "active": false,
+  "native_validated": false,
+  "limits": "Manual source legend transcription; pixel widths normalized only for recognized colors; unknown strips preserved in raw CSV; aggregate PASS does not validate each hand."
+}
