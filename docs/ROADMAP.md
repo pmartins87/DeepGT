@@ -115,3 +115,6 @@ X1 mapeamento: 276/276 estimados (224 3H + 52 HU); 173 calls em estudo, 56 draft
 
 ### DeepGTX — checkpoint V2
 X1: revisão delimitada encerrada, 276 nós classificados. X2: 135 matrizes V2 e seletores isolados, 141 lacunas explícitas. X3: construir/testar modelo offline de roteamento e fallback para os candidatos; não repetir ciclo geral de raster. X4 replay/regressão, X5 consolidação. [Relatório V2](DEEPGTX_GEOMETRY_V2.md). Sem alteração do parent, sem promoção.
+
+## DeepGTX — ordem de trabalho vigente
+Implementar integralmente primeiro, depois revisar e corrigir pontualmente. X0–X3 estruturalmente concluídos com lacunas explícitas; X4 parser/replay e auditoria da integração offline, X5 consolidação. Sem novo ciclo geral de extração. Nome único DeepGTX. [Relatório](DEEPGTX_IMPLEMENTATION.md).
