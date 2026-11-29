@@ -31,3 +31,6 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 
 ## DeepGT R10p-01 — candidato offline atual (28/11/2026)
 [Novo candidato](src/DeepGT_R10p_01_OFFLINE.txt) · [Base R10p UNIV01](baseline/DeepCrusher_R10p_UNIV01.txt) · [Relatório](docs/DEEPGT_R10P_01.md) · [Builder](tools/build_DeepGT_R10p.cjs). R10o-01 permanece congelado. Validação nativa e cobertura pendentes.
+
+## Acervo completo — inventário de 28/11/2026
+[**Painel de acervo por stack**](docs/ACERVO_CHARTS.md) · [Registro individual de intake](charts/INTAKE_REGISTRY_20261128.json). 390 imagens recebidas historicamente: 154 mapeadas por nó e 236 entradas documentais recentes, ainda sem mapeamento integral. Binários pendentes de upload; não confundir catálogo com arquivos de imagem disponíveis. Escopo estratégico R10p-01 intacto.
