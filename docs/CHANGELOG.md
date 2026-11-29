@@ -123,3 +123,7 @@ DeepGT R10p-01 offline, explicitly authorized 2026-11-28. Exact R10p UNIV01 base
 
 ## 2026-11-28 — complemento documental 6 BB e HU 2/4 BB
 - 39 imagens adicionadas ao intake, com hashes e históricos; uma captura repetida da raiz 4 BB. 6 BB e HU 2 BB sem lacunas identificadas; ramo limp HU 4 indisponível conforme relato. Binários pendentes. Nenhuma mudança estratégica.
+
+## 2026-11-28 — fechamento documental 4 BB 3-handed
+- Registradas cinco capturas; dois novos cenários, três recapturas. Corrigida associação semântica de I20261128-215. Nove extensões inline ajustadas ao formato WEBP sem modificar bytes.
+- Acervo consolidado local: 280 imagens, 36 TXT, manifesto de hashes; 434 imagens históricas, 430 cenários estimados. HU 4 BB limp ainda indisponível, upload binário pendente. Sem alteração estratégica.
