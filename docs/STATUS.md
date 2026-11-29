@@ -160,3 +160,6 @@ Primeira implementação integrada publicada: 430 rotas, 11 buckets, 3.338 seç�
 
 ## DeepGTX — 2026-11-29 (branch deepgtx)
 Código candidato offline atual: blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`, commit `217f337c0f96373438eb1911f47f87b336a31e10`. 430 rotas, 11 buckets, 3.338 seções. X4 em andamento: normalização de fold gratuito nos nós baixos corrigida, regressão modelada PASS, ainda sem parser/replay nativo. [Evidência](DEEPGTX_IMPLEMENTATION.md).
+
+### DeepGTX — X4-02 (2026-11-29)
+Inventário de sizing concluído: 61/276 rotas baixas com igualdade numérica de contribuição adversária, 72 com igualdade própria (11 em ambas). Diff R10Q confirmado: 2472/2477 seções intactas, 5 modificadas, 861 novas, nenhuma removida; 26/26 fronteiras modeladas, ASCII. Código permanece no blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`. Próximo subgate: revisão localizada por família de sizing/histórico, sem generalização indiscriminada; gates nativos e X5 pendentes. [Evidência](DEEPGTX_IMPLEMENTATION.md).
