@@ -145,3 +145,6 @@ DeepGT R10p-01 offline, explicitly authorized 2026-11-28. Exact R10p UNIV01 base
 
 ### Complemento de acervo 6 BB / HU 2 e 4 BB
 39 imagens novas, 38 novos cenários estimados (uma repetição de raiz HU 4 BB). 429 arquivos históricos, 275 entradas no intake + 154 históricas. 6 BB 28+4 e HU 2 BB 4/4 sem lacuna identificada; HU 4 BB 2 nós recebidos, ramo limp não exibido conforme relato (0,03% na raiz). Persistem as pendências 3-handed 4 BB. [Painel atualizado](ACERVO_CHARTS.md). Binários não publicados; sem mudança estratégica.
+
+### Fechamento de captura 4 BB 3-handed — 28/11/2026
+Cinco imagens novas, dois nós novos e três recapturas; 18 cenários 3-handed de 4 BB identificados. Pasta antiga I20261128-215 incorreta, corrigida semanticamente. HU 4 BB limp permanece indisponível segundo relato. 434 arquivos históricos, 430 cenários distintos estimados, 280 entradas recentes e 154 históricas. Pacote consolidado com 280 imagens e 36 TXT; binários pendentes de publicação, 154 originais altos não recuperados. [Painel vigente](ACERVO_CHARTS.md). R10p-01 e registry estratégico intactos.
