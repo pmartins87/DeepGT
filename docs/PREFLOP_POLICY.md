@@ -55,3 +55,6 @@ Política preflop de charts e thresholds inalterada; fallback agora R10p UNIV01.
 
 ### DeepGTX — extensão autorizada somente nesta branch
 11 buckets conforme grade original; preserve 25/23/20 e snapshot R10Q. Roteamento <=17 BB ainda não conectado. Usar chart apenas com história, posição, ação legal e frequência verificadas; fallback legado para ausência real/estado inválido, não para fold legítimo. [Contrato e gates](DEEPGTX.md).
+
+### DeepGTX — confirmação de buckets e otimização
+Manter intervalos contínuos (1→2, 3→4, 5→6, 7→8, 9→10); não criar lacunas artificiais. Avaliar otimização por nó, ranking histórico para calls vs all-in com suporte e frequência confiáveis. [Política e revisão](DEEPGTX_OPTIMIZATION.md). R10Q intacto.
