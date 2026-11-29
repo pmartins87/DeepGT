@@ -68,3 +68,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### DeepGTX — HU baixo
 [52 nós HU e legendas](../charts/deepgtx/HU_LOW_NODE_MAP.json), [26 calls auditados](../charts/deepgtx/HU_CALL_OPTIMIZATION_AUDIT.json), [2028 classes draft/controles](../charts/deepgtx/HU_CALL_OPTIMIZATION_DRAFT.csv). Estado estratégico não homologado; [política](DEEPGTX_OPTIMIZATION.md).
+
+### DeepGTX — todos os stacks baixos
+[224 3H](../charts/deepgtx/3H_LOW_NODE_MAP.json), [52 HU](../charts/deepgtx/HU_LOW_NODE_MAP.json), [auditoria 173 calls](../charts/deepgtx/LOW_ALLIN_CALL_AUDIT.csv), [56 matrizes](../charts/deepgtx/LOW_ALLIN_CALL_DRAFT_TOKENS.csv), [seletores](../charts/deepgtx/LOW_ALLIN_CALL_DRAFT.txt). 276 histórias identificadas com ressalvas; 56 drafts e 117 revisões. [Política vigente](DEEPGTX_OPTIMIZATION.md). Nenhuma integração ou homologação.
