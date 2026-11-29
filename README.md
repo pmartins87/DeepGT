@@ -39,3 +39,5 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 [**DeepGTX: escopo, status, roadmap e gates**](docs/DEEPGTX.md) · [Scaffold offline](src/DeepGTX_OFFLINE.txt) · [Acervo](docs/ACERVO_CHARTS.md) · [Auditoria de imagens](charts/deepgtx/raster_images_audit.csv) · [Rascunho de raízes](charts/deepgtx/ROOTS_DRAFT.txt). Parent R10Q congelado. O scaffold implementa 11 buckets, mas ainda usa fallback nos stacks baixos; não é candidato integrado final. 280 imagens recentes processadas como evidência, 12 raízes estimadas, oito rascunhos isolados. Não promover.
 
 DeepGTX checkpoint: [política de otimização obrigatória e revisão HU](docs/DEEPGTX_OPTIMIZATION.md). 52 nós HU mapeados, 26 calls avaliados; não homologado, zero novas rotas ativas.
+
+DeepGTX checkpoint vigente: [276 cenários baixos mapeados, 173 calls avaliados e 56 drafts de call](docs/DEEPGTX_OPTIMIZATION.md). Critério uniforme para o range inteiro; nenhuma exceção por mão de exemplo. Nenhuma rota baixa ativa; parent congelado.
