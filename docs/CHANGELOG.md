@@ -130,3 +130,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ## 2026-11-28 — DeepGTX revisão integral
 - Revogado gate por mão ilustrativa; método histórico aplicado uniformemente. Mapas documentais 224 3H + 52 HU, 173 calls avaliados, 29.237 classes, 56 drafts em 163 seções (56.784 checks modelados), 117 pendências. Dados completos locais; auditoria/tokens/seletores remotos. Sem mudança executável. [Relatório](DEEPGTX_OPTIMIZATION.md).
+
+## 2026-11-28 — DeepGTX revisão geométrica V2
+- Reprocessadas 280 imagens, paleta antiga e geometria inline corrigidas com evidência; 173 calls e 103 outros nós avaliados. 135 matrizes V2, 141 lacunas. 418 seções isoladas, 105.951 checks modelados, nenhuma mudança executável. [Relatório](DEEPGTX_GEOMETRY_V2.md).
