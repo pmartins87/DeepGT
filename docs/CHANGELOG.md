@@ -133,3 +133,7 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ## 2026-11-28 — DeepGTX revisão geométrica V2
 - Reprocessadas 280 imagens, paleta antiga e geometria inline corrigidas com evidência; 173 calls e 103 outros nós avaliados. 135 matrizes V2, 141 lacunas. 418 seções isoladas, 105.951 checks modelados, nenhuma mudança executável. [Relatório](DEEPGTX_GEOMETRY_V2.md).
+
+## 2026-11-28 — DeepGTX primeira implementação integrada
+- Aproveitados todos os dados já disponíveis; 276 rotas e seletores baixos adicionados, 154 altos preservados. 430 rotas, 11 buckets, 3.338 seções. 135 matrizes estáveis preliminarmente, 137 provisórias, 4 sem suporte.
+- Ordem de trabalho revisada por instrução explícita: implementação primeiro, revisão posterior e correções pontuais. Nome único DeepGTX. [Relatório](DEEPGTX_IMPLEMENTATION.md).
