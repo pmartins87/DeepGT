@@ -71,3 +71,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### DeepGTX — todos os stacks baixos
 [224 3H](../charts/deepgtx/3H_LOW_NODE_MAP.json), [52 HU](../charts/deepgtx/HU_LOW_NODE_MAP.json), [auditoria 173 calls](../charts/deepgtx/LOW_ALLIN_CALL_AUDIT.csv), [56 matrizes](../charts/deepgtx/LOW_ALLIN_CALL_DRAFT_TOKENS.csv), [seletores](../charts/deepgtx/LOW_ALLIN_CALL_DRAFT.txt). 276 histórias identificadas com ressalvas; 56 drafts e 117 revisões. [Política vigente](DEEPGTX_OPTIMIZATION.md). Nenhuma integração ou homologação.
+
+### DeepGTX — conjunto V2 vigente
+[Estado de 276 nós](../charts/deepgtx/LOW_NODE_STATUS_V2.csv) · [135 matrizes](../charts/deepgtx/LOW_MATRIX_TOKENS_V2.csv) · [seletores de estudo](../charts/deepgtx/LOW_STUDY_V2.txt) · [auditorias e limites](DEEPGTX_GEOMETRY_V2.md). 81 calls + 54 outros; 141 não resolvidos. V1 histórico, sem roteamento ativo.
