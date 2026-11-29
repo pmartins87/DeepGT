@@ -118,3 +118,6 @@ X1: revisão delimitada encerrada, 276 nós classificados. X2: 135 matrizes V2 e
 
 ## DeepGTX — ordem de trabalho vigente
 Implementar integralmente primeiro, depois revisar e corrigir pontualmente. X0–X3 estruturalmente concluídos com lacunas explícitas; X4 parser/replay e auditoria da integração offline, X5 consolidação. Sem novo ciclo geral de extração. Nome único DeepGTX. [Relatório](DEEPGTX_IMPLEMENTATION.md).
+
+### DeepGTX — revisão X4 iniciada (2026-11-29)
+X0–X3 mantidos estruturalmente concluídos; X4-01 fold gratuito corrigido e regressão de seletores modelada PASS (nove nós). X4 ainda aberto: revisar classificação de sizing adversário, estados fora da árvore, contadores, histórico e gates nativos. X5 pendente. [Relatório](DEEPGTX_IMPLEMENTATION.md). Nenhum teste de mesa real.
