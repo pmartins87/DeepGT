@@ -38,3 +38,6 @@ Stack <=0/inválido não é bucket; não reinterpretar como 2. Não recalcular p
 | X5 | Pendente | Consolidação documentada após gates, nenhum uso em mesas reais |
 
 Próxima ação: corrigir extração HU 10/12/15/17 e completar mapeamento por nó dos stacks baixos; usar os originais locais disponíveis, sem pedir novo material já recebido. Não renumerar prints anteriores. O ID permanente de cada novo nó exige histórico resolvido; atualizar registry e painel gerado (não manual). Parar em divergências de fonte ou comportamento fora de escopo, não ativar chart não resolvida. Fallback: preservar código herdado para nó/célula/estado não reconhecido ou ação ilegal; não transformar fold legítimo em fallback. Nenhuma promoção.
+
+## Checkpoint — otimização obrigatória
+[Política e auditoria HU](DEEPGTX_OPTIMIZATION.md). Preservar os 11 buckets contínuos e o R10Q. 52 nós HU mapeados (53 capturas); 26 calls contra all-in avaliados, 10 PASS diagnósticos (um bloqueado por introduzir T3o), 14 em revisão, dois 100% sem realocação (um com suporte instável). Dados de 12 casos e 2028 classes publicados em rascunho. Nenhuma nova rota ativa. Gates X1/X2 continuam abertos; 224 nós 3-handed estimados a revisar.
