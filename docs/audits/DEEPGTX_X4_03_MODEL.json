@@ -1,0 +1,566 @@
+{
+  "source": "9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280",
+  "sourceManifest": "e03278e1d3a05b25f5d341ba3842035d39c370ff",
+  "candidate": "0cc568f0e5d5904863529e1ee07d3d55626b40f2",
+  "summary": {
+    "changes": 67,
+    "canonical": 276,
+    "alt": 284,
+    "added": 191,
+    "collision": 0,
+    "offtree": 201,
+    "nfail": 0,
+    "diff": [
+      "f$GTX_LowChartNode"
+    ],
+    "ascii": true
+  },
+  "method": "Prior model run: parse original and proposed guards, evaluate all 276 routes against each canonical state, perturb one historical contribution (and caller if matching) for each changed family by -0.5,-0.2,+0.2,+0.5,+1,+2 BB subject to 2<=value<stack, compare route lists. Wrong previous node, decision index and raises count controls for each modified route. Exact source comparisons modeled with epsilon 1e-6. Equal stacks, committed=false. Native semantics not tested.",
+  "changes": [
+    {
+      "route": 156,
+      "stack": 17,
+      "high": 2,
+      "why": "BTN open SB",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 157,
+      "stack": 17,
+      "high": 3,
+      "why": "BTN open BB",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 158,
+      "stack": 17,
+      "high": 4,
+      "why": "normal 3bet BB",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = (6 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$GT_BBCurrentBet > currentbet_dealerchair && f$btn_got_Raised_Normal && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 161,
+      "stack": 17,
+      "high": 43,
+      "why": "BTN open and equal call",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 162,
+      "stack": 17,
+      "high": 17,
+      "why": "equal call to fixed own open",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 163,
+      "stack": 17,
+      "high": 18,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 164,
+      "stack": 17,
+      "high": 19,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 165,
+      "stack": 17,
+      "high": 20,
+      "why": "cold 3bet",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (6 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet > currentbet_dealerchair && (f$GT_SBCurrentBet - currentbet_dealerchair) <= (4 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 166,
+      "stack": 17,
+      "high": 21,
+      "why": "normal 3bet SB",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (6 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && !f$GT_BBPlaying && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet > currentbet_dealerchair && f$btn_got_Raised_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && !f$GT_BBPlaying && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 168,
+      "stack": 17,
+      "high": 23,
+      "why": "historical 3bet before shove",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 2 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (6 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 2 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet > currentbet_dealerchair && (f$GT_SBCurrentBet - currentbet_dealerchair) <= (4 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 171,
+      "stack": 17,
+      "high": 26,
+      "why": "historical opener before shove",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 179,
+      "stack": 17,
+      "high": 33,
+      "why": "3H origin normal isolation",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 177 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 177 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 182,
+      "stack": 17,
+      "high": 38,
+      "why": "3H origin SB open",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 187,
+      "stack": 17,
+      "high": 47,
+      "why": "HU normal isolation",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 190,
+      "stack": 17,
+      "high": 52,
+      "why": "HU normal open",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 191,
+      "stack": 17,
+      "high": 53,
+      "why": "HU normal 3bet",
+      "old": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (6 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$GT_BBCurrentBet > f$GT_SBCurrentBet && f$sb_got_Raised_Normal_2H && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 196,
+      "stack": 15,
+      "high": 2,
+      "why": "BTN open SB",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 197,
+      "stack": 15,
+      "high": 3,
+      "why": "BTN open BB",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 199,
+      "stack": 15,
+      "high": 43,
+      "why": "BTN open and equal call",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 200,
+      "stack": 15,
+      "high": 17,
+      "why": "equal call to fixed own open",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 195 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 195 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 201,
+      "stack": 15,
+      "high": 18,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 202,
+      "stack": 15,
+      "high": 19,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 203,
+      "stack": 15,
+      "high": 26,
+      "why": "historical opener before shove",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 211,
+      "stack": 15,
+      "high": 33,
+      "why": "3H origin normal isolation",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 209 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 209 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 214,
+      "stack": 15,
+      "high": 38,
+      "why": "3H origin SB open",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 219,
+      "stack": 15,
+      "high": 47,
+      "why": "HU normal isolation",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 217 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 217 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 222,
+      "stack": 15,
+      "high": 52,
+      "why": "HU normal open",
+      "old": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 228,
+      "stack": 12,
+      "high": 33,
+      "why": "3H origin normal isolation",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 226 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 226 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 231,
+      "stack": 12,
+      "high": 38,
+      "why": "3H origin SB open",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 256,
+      "stack": 12,
+      "high": 2,
+      "why": "BTN open SB",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 257,
+      "stack": 12,
+      "high": 3,
+      "why": "BTN open BB",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 259,
+      "stack": 12,
+      "high": 43,
+      "why": "BTN open and equal call",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 260,
+      "stack": 12,
+      "high": 17,
+      "why": "equal call to fixed own open",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 225 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 225 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 261,
+      "stack": 12,
+      "high": 18,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 262,
+      "stack": 12,
+      "high": 19,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 263,
+      "stack": 12,
+      "high": 26,
+      "why": "historical opener before shove",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 271,
+      "stack": 12,
+      "high": 47,
+      "why": "HU normal isolation",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 269 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 269 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 274,
+      "stack": 12,
+      "high": 52,
+      "why": "HU normal open",
+      "old": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 280,
+      "stack": 10,
+      "high": 33,
+      "why": "3H origin normal isolation",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 278 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 278 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 283,
+      "stack": 10,
+      "high": 38,
+      "why": "3H origin SB open",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 294,
+      "stack": 10,
+      "high": 2,
+      "why": "BTN open SB",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 295,
+      "stack": 10,
+      "high": 3,
+      "why": "BTN open BB",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 297,
+      "stack": 10,
+      "high": 43,
+      "why": "BTN open and equal call",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 298,
+      "stack": 10,
+      "high": 17,
+      "why": "equal call to fixed own open",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 277 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 277 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 299,
+      "stack": 10,
+      "high": 18,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 300,
+      "stack": 10,
+      "high": 19,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 301,
+      "stack": 10,
+      "high": 26,
+      "why": "historical opener before shove",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 309,
+      "stack": 10,
+      "high": 47,
+      "why": "HU normal isolation",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 307 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 307 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 312,
+      "stack": 10,
+      "high": 52,
+      "why": "HU normal open",
+      "old": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 320,
+      "stack": 8,
+      "high": 33,
+      "why": "3H origin normal isolation",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 318 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 318 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 323,
+      "stack": 8,
+      "high": 38,
+      "why": "3H origin SB open",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 336,
+      "stack": 8,
+      "high": 2,
+      "why": "BTN open SB",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 337,
+      "stack": 8,
+      "high": 3,
+      "why": "BTN open BB",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 339,
+      "stack": 8,
+      "high": 43,
+      "why": "BTN open and equal call",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 340,
+      "stack": 8,
+      "high": 17,
+      "why": "equal call to fixed own open",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 317 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 317 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 341,
+      "stack": 8,
+      "high": 18,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 342,
+      "stack": 8,
+      "high": 19,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 343,
+      "stack": 8,
+      "high": 26,
+      "why": "historical opener before shove",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 351,
+      "stack": 8,
+      "high": 47,
+      "why": "HU normal isolation",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 349 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 349 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 354,
+      "stack": 8,
+      "high": 52,
+      "why": "HU normal open",
+      "old": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 372,
+      "stack": 6,
+      "high": 2,
+      "why": "BTN open SB",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 373,
+      "stack": 6,
+      "high": 3,
+      "why": "BTN open BB",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 375,
+      "stack": 6,
+      "high": 43,
+      "why": "BTN open and equal call",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 376,
+      "stack": 6,
+      "high": 17,
+      "why": "equal call to fixed own open",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 357 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 357 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 377,
+      "stack": 6,
+      "high": 18,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 378,
+      "stack": 6,
+      "high": 19,
+      "why": "continuation after own call",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+    },
+    {
+      "route": 379,
+      "stack": 6,
+      "high": 26,
+      "why": "historical opener before shove",
+      "old": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0",
+      "new": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+    }
+  ],
+  "retained_exact": [
+    236,
+    243,
+    244,
+    246,
+    247,
+    250
+  ],
+  "limitations": "Synthetic canonical states and selected sizing perturbations only; inherited committed input modeled as false, not native runtime. No profitability or real-game validation."
+}

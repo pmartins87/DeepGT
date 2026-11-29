@@ -1,7 +1,7 @@
 {
   "name": "DeepGTX",
   "scope": "first native-source candidate for offline testing only",
-  "method": "R10Q snapshot, origin, seat, RNG and prior-node mechanics; exact source normal contributions; all-in proofs; unequal/off-tree state may fall back. This is an inferred adapter not native validation.",
+  "method": "R10Q snapshot, origin, seat, RNG and prior-node mechanics; exact source normal contributions; all-in proofs; unequal/off-tree state may fall back. This is an inferred adapter not native validation.; X4-03 uses inherited R10Q sizing families only for equivalent histories; exact original contributions retained for six novel 12BB BTN-limp isolation histories.",
   "ids": "155–430; historical 1–154 unchanged",
   "count": 276,
   "prefixChecks": 633,
@@ -75,7 +75,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-003",
@@ -110,7 +110,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-004",
@@ -145,7 +145,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = (6 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$GT_BBCurrentBet > currentbet_dealerchair && f$btn_got_Raised_Normal && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-005",
@@ -250,7 +250,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-008",
@@ -285,7 +285,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-009",
@@ -320,7 +320,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-010",
@@ -355,7 +355,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 156 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-011",
@@ -390,7 +390,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (6 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet > currentbet_dealerchair && (f$GT_SBCurrentBet - currentbet_dealerchair) <= (4 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-012",
@@ -425,7 +425,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (6 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && !f$GT_BBPlaying && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet > currentbet_dealerchair && f$btn_got_Raised_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && !f$GT_BBPlaying && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-013",
@@ -495,7 +495,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 2 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (6 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 155 && f$RaisesSinceLastPlay_BKP = 2 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet > currentbet_dealerchair && (f$GT_SBCurrentBet - currentbet_dealerchair) <= (4 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-015",
@@ -600,7 +600,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-018",
@@ -880,7 +880,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 177 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 177 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-026",
@@ -985,7 +985,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-029",
@@ -1145,7 +1145,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-034",
@@ -1235,7 +1235,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-037",
@@ -1265,7 +1265,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (6 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_17 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 185 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$GT_BBCurrentBet > f$GT_SBCurrentBet && f$sb_got_Raised_Normal_2H && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-038",
@@ -1425,7 +1425,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-043",
@@ -1460,7 +1460,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-044",
@@ -1530,7 +1530,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-046",
@@ -1565,7 +1565,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 195 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 195 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-047",
@@ -1600,7 +1600,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-048",
@@ -1635,7 +1635,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 196 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-049",
@@ -1670,7 +1670,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-050",
@@ -1950,7 +1950,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 209 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 209 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-058",
@@ -2055,7 +2055,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-061",
@@ -2215,7 +2215,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 217 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 217 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-066",
@@ -2305,7 +2305,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_15 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-069",
@@ -2505,7 +2505,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 226 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 226 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-075",
@@ -2610,7 +2610,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-078",
@@ -3485,7 +3485,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-103",
@@ -3520,7 +3520,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-104",
@@ -3590,7 +3590,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-106",
@@ -3625,7 +3625,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 225 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 225 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-107",
@@ -3660,7 +3660,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-108",
@@ -3695,7 +3695,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 256 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-109",
@@ -3730,7 +3730,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-110",
@@ -3995,7 +3995,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 269 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 269 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-118",
@@ -4085,7 +4085,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_12 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-121",
@@ -4285,7 +4285,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 278 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 278 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-127",
@@ -4390,7 +4390,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-130",
@@ -4775,7 +4775,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-141",
@@ -4810,7 +4810,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-142",
@@ -4880,7 +4880,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-144",
@@ -4915,7 +4915,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 277 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 277 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-145",
@@ -4950,7 +4950,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-146",
@@ -4985,7 +4985,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 294 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-147",
@@ -5020,7 +5020,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-148",
@@ -5285,7 +5285,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 307 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 307 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-156",
@@ -5375,7 +5375,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_10 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-159",
@@ -5645,7 +5645,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 318 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (3 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 318 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-165",
@@ -5750,7 +5750,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (3 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_3H && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-168",
@@ -6205,7 +6205,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-181",
@@ -6240,7 +6240,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-182",
@@ -6310,7 +6310,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-184",
@@ -6345,7 +6345,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 317 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 317 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-185",
@@ -6380,7 +6380,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-186",
@@ -6415,7 +6415,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 336 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-187",
@@ -6450,7 +6450,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-188",
@@ -6715,7 +6715,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 349 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = (2.5 * f$bblind_BKP) && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 349 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_SBPlaying && f$GT_SBCurrentBet = f$bblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet > f$bblind_BKP && f$AmountToCall_BKP <= 2.5 && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-196",
@@ -6805,7 +6805,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_8 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$bb_vs_Open_Raise_Normal && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-199",
@@ -7425,7 +7425,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && f$sb_vs_Open_Raise_Normal && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = f$sblind_BKP && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-253",
@@ -7460,7 +7460,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && !f$GT_SBPlaying && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-254",
@@ -7530,7 +7530,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$dealer_lastraised && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && (f$bb_vs_Open_Raise_MNR || f$bb_vs_Open_Raise_MID) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-256",
@@ -7565,7 +7565,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 357 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = dealerchair && f$inBTN && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 357 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && !f$inSB && !f$inBB && f$BotsLastAction_BKP = Bet && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBCurrentBet = currentbet_dealerchair && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-257",
@@ -7600,7 +7600,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && !f$GT_BTNPlaying && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-258",
@@ -7635,7 +7635,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet = (2 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalSmallBlindChair && f$inSB && f$GT_DecisionIndex = 2 && me_re_GTPrevNode = 372 && f$RaisesSinceLastPlay_BKP = 1 && !f$FirstAction && f$BotsLastAction_BKP = Call && f$bb_lastraised && f$GT_BTNPlaying && currentbet_dealerchair = f$GT_BBCurrentBet && f$GT_SBPlaying && f$GT_SBCurrentBet > f$bblind_BKP && f$GT_SBCurrentBet <= (2.5 * f$bblind_BKP) && f$GT_SBBalance > 0 && !f$GT_SBAllin && f$GT_BBPlaying && f$GT_BBAllin && f$GT_BBBalance = 0 && f$GT_BBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-259",
@@ -7670,7 +7670,7 @@
           "calledShove": null
         }
       },
-      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair = (2 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
+      "guard": "f$GT_Stack_6 && f$GT_OriginPlayers = 3 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 2 && f$FirstAction && f$sb_lastraised_3H && f$GT_BTNPlaying && currentbet_dealerchair > f$bblind_BKP && currentbet_dealerchair <= (2.5 * f$bblind_BKP) && balance_dealerchair > 0 && !f$GT_BTNAllin && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     },
     {
       "id": "I20261128-260",
@@ -9407,5 +9407,79 @@
       },
       "guard": "f$GT_Stack_2 && f$GT_OriginPlayers = 2 && userchair = f$R10N_OriginalBigBlindChair && f$inBB && f$GT_DecisionIndex = 1 && me_re_GTPrevNode = 0 && f$RaisesSinceLastPlay_BKP = 1 && f$FirstAction && f$sb_lastraised_2H && f$GT_SBPlaying && f$GT_SBAllin && f$GT_SBBalance = 0 && f$GT_SBCurrentBet >= (me_re_GTInitialStack * f$bblind_BKP) && f$GT_BBPlaying && f$GT_BBCurrentBet = f$bblind_BKP && f$GT_BBBalance > 0 && !f$GT_BBAllin && f$AmountToCall_BKP > 0"
     }
-  ]
+  ],
+  "x4_03": {
+    "parent_blob": "9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280",
+    "source_blob": "0cc568f0e5d5904863529e1ee07d3d55626b40f2",
+    "changed_routes": [
+      156,
+      157,
+      158,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      168,
+      171,
+      179,
+      182,
+      187,
+      190,
+      191,
+      196,
+      197,
+      199,
+      200,
+      201,
+      202,
+      203,
+      211,
+      214,
+      219,
+      222,
+      228,
+      231,
+      256,
+      257,
+      259,
+      260,
+      261,
+      262,
+      263,
+      271,
+      274,
+      280,
+      283,
+      294,
+      295,
+      297,
+      298,
+      299,
+      300,
+      301,
+      309,
+      312,
+      320,
+      323,
+      336,
+      337,
+      339,
+      340,
+      341,
+      342,
+      343,
+      351,
+      354,
+      372,
+      373,
+      375,
+      376,
+      377,
+      378,
+      379
+    ],
+    "report": "docs/audits/DEEPGTX_X4_03_MODEL.json"
+  }
 }

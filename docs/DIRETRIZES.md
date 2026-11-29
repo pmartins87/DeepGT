@@ -88,3 +88,6 @@ Não transformar revisão de extração em bloqueio indefinido. Implementar os c
 
 ### DeepGTX — revisão funcional X4-01 (2026-11-29)
 Normalização exclusivamente offline nos nós novos: fold explícito com AmountToCall_BKP=0 torna-se check, sem alterar fonte bruta ou fallback, nem tocar nas ações dos nós 1–154. Não inferir erro de raster sem original. [Evidência e regressão](DEEPGTX_IMPLEMENTATION.md). Preservar a ordem de trabalho vigente e o R10Q congelado.
+
+### DeepGTX — X4-03 (2026-11-29)
+Revisão localizada de classificadores concluída no modelo: 67 guardas alteradas apenas em f$GTX_LowChartNode; seis novos históricos sem homólogo alto permanecem exatos. Candidato offline blob `0cc568f0e5d5904863529e1ee07d3d55626b40f2`; 276 estados canônicos, 284 perturbações e 201 controles de histórico, sem colisão no modelo. Preservados R10Q, charts, ações e postflop. X4-04 assimetria/ante; parser/replay nativo pendente. [Evidência](DEEPGTX_IMPLEMENTATION.md).
