@@ -22,3 +22,6 @@ Cópia do baseline com blob idêntico; diff por seções: 1268/1271 intactas, 3 
 Infraestrutura anterior reaproveitada no candidato [R2](../src/DeepGT_STAGE1_R2_OFFLINE.txt). FirstAction e contador BKP idênticos no R10m; callbacks startup/my_turn restaurados, handreset e três helpers adicionados. As 154 charts isoladas usam f$GT_RandomReady e f$GT_Random. Valor fixo de estudo eliminado. Dez transições em modelo PASS; validação nativa offline ainda pendente, não reabrir decisão de arquitetura. Ver [relatório R2](DEEPGT_STAGE1_R2.md).
 
 DeepGT integrado usa a infraestrutura de RNG anterior com snapshot do stack e nó anterior no novo índice. Nenhuma nova política de randomização. Parser/replay nativo ainda não executados; [relatório](DEEPGT_INTEGRATED.md).
+
+### DeepGTX — X4-05 (2026-11-29)
+Auditoria estática de histórico/RNG: 430 rotas, zero incompatibilidade estrutural de predecessor; 276 seletores baixos com readiness e sem sorteio direto. 5057 casos de bookkeeping modelados sem falha nas asserções. Sem mudança de código (`0cc568f0e5d5904863529e1ee07d3d55626b40f2`); confirmação de ação, cache e ciclo nativo ainda não demonstrados. Próximo X4-06 ranges/frequências. [Evidência](DEEPGTX_IMPLEMENTATION.md).
