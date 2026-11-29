@@ -34650,6 +34650,8 @@ When (f$GT_RaiseSize * f$bblind_BKP) >= (currentbet + balance) Return false Forc
 When Others Return true Force
 
 ##f$GT_RoutedAction##
+// GTX offline: retain source tokens, but never discard a hand when checking is free.
+When me_re_GTNode >= 155 && me_re_GTNode <= 430 && f$GT_RoutedActionRaw = 0 && f$AmountToCall_BKP = 0 Return 1 Force
 When f$GT_RoutedActionRaw = 2 && !f$GT_RaiseSizeLegal Return -1 Force
 When Others Return f$GT_RoutedActionRaw Force
 
