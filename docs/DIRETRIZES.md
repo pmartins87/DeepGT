@@ -82,3 +82,6 @@ Nenhuma mão citada como exemplo deve ser convertida em exceção, veto ou gate 
 
 ### DeepGTX — encerramento da revisão geral de raster
 Não reduzir critérios de leitura para forçar cobertura; lacunas V2 documentadas, fallback no modelo offline para dados não identificáveis. Revisão localizada só com nova evidência; nenhuma exceção por mão. [Relatório V2](DEEPGTX_GEOMETRY_V2.md).
+
+### DeepGTX — decisão explícita mais recente
+Não transformar revisão de extração em bloqueio indefinido. Implementar os cenários com dados disponíveis, registrando confiança, depois revisar a estratégia integrada e corrigir pontualmente. Não inventar dados ausentes. Nome único DeepGTX; V1/V2 históricos são apenas marcadores internos de extração. R10Q congelado. [Relatório](DEEPGTX_IMPLEMENTATION.md).
