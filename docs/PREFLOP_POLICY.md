@@ -64,3 +64,6 @@ Mantidos buckets e herança R10Q. Nenhum veto por exemplo de mão; aplicar ranki
 
 ### DeepGTX — evidência V2
 135 matrizes candidatas e 141 nós não resolvidos pelo gate de evidência; células desconhecidas permanecem -1. O canal verde depende do nó; sizing e legalidade ainda precisam de provas no modelo de integração. [Relatório V2](DEEPGTX_GEOMETRY_V2.md).
+
+### DeepGTX — preflop integrado
+430 rotas, 11 buckets contínuos. 276 rotas baixas com seletores, 272 com suporte parcial ou total, 4 sem suporte. Priorização das charts derivadas da fonte, otimização histórica de calls contra all-in, fallback herdado para dados/estado/ação inválidos. 31 novos sizings identificados; provas de história e legalidade exigidas. Revisão offline posterior pendente. [Relatório](DEEPGTX_IMPLEMENTATION.md).
