@@ -36,3 +36,20 @@ X0–X3: primeira implementação estrutural concluída, com ressalvas de fonte 
 - Falha X4-01: nove nós BB com AmountToCall=0 tinham resultado raw F em células puras ou mistas: 239, 287, 327, 329, 363, 365, 393, 395, 399. Fonte OH fornecida, CAutoplayerFunctions.cpp, CalculateOpenPPLBackupActions: Fold -> Check comentado; CAutoplayer::ExecuteRaiseCallCheckFold não garante conversão. Não atribuir a discrepância à fonte visual sem reabrir o original. Correção de legalidade/segurança no despacho: somente nós 155–430, resultado raw=0, AmountToCall_BKP=0 -> ação 1 (check pelo callback existente). Resultado -1 continua fallback, fold com preço positivo e demais ações preservados. Não modificar probabilidades brutas nem criar exceção por mão.
 - Regressão modelada: 21.600 combinações de nó/ação/preço/legalidade; mais 204.568 avaliações dos seletores reais por classe e RNG nas fronteiras, com preço derivado dos estados canônicos do manifesto. 918 avaliações normalizadas em exatamente nove nós; 63.324 avaliações desconhecidas mantidas como -1; zero alterações de fold com preço positivo no modelo. Contagens de avaliações, não mãos reais nem prova de execução nativa. As 276 rotas conferidas literalmente contra o manifesto; 31 saídas de raise com sizing correspondente e legal no estado nominal; nenhum conflito de preço canônico com o guard. O modelo não prova que o estado canônico é reconstruído corretamente pelo motor.
 - X4 segue aberto: rotas baixas atualmente exigem igualdade de contribuições normais, enquanto várias altas usam classificadores por faixas. Revisar por família, não ampliar indiscriminadamente; medir cobertura de sizings alternativos, stacks assimétricos, contadores, histórico, RNG, ante e fallback. Parser/replay nativo ainda não executado nesta sessão. Não liberar para mesas reais. Não exigir nova extração geral.
+
+## X4-02 — inventário estático de rigidez de sizing (2026-11-29)
+Retomada a partir do blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280` confirmado na branch deepgtx. Leitura integral via blob e comparação textual por seção com R10Q `857049402c7560909bc6dc193fc25d2a3dd96008`: 2472/2477 herdadas intactas, 5 modificadas (f$GT_StackBucket, f$GT_ChartNode, f$GT_RoutedAction, f$GT_RoutedActionRaw, f$GT_RaiseSize), 861 novas, zero removidas; 3338 seções únicas, ASCII integral. 26/26 fronteiras modeladas a partir das expressões reais dos buckets (incluindo <=0 e >25).
+| Bucket | Rotas | Igualdade numérica adversária | Igualdade numérica própria | Ambas |
+|---:|---:|---:|---:|---:|
+|17|40|14|19|5|
+|15|30|9|10|1|
+|12|52|15|17|2|
+|10|40|9|10|1|
+|8|40|9|10|1|
+|6|32|5|6|1|
+|4|20|0|0|0|
+|2|22|0|0|0|
+|Total|276|61|72|11|
+
+Método: contar por rota em f$GTX_LowChartNode as igualdades explícitas de contribuições BTN/SB/BB a múltiplo numérico de f$bblind_BKP, classificadas pela cadeira Hero. 122 rotas distintas; não inclui igualdade entre jogadores, blinds simbólicos ou outras condições. Valores adversários encontrados: 2, 2.5, 3, 4 e 6 BB. 173 rotas contêm limite de all-in >= stack inicial efetivo, cuja interpretação em 3H assimétrico permanece por validar; 249 requerem preço positivo e 27 preço zero. São contagens estruturais, não taxas de fallback reais.
+Evidência: nós 156/157 (17 BB, SB/BB vs BTN open 2) exigem igualdade exata, ao passo que 2/3 (25 BB) usam f$sb_vs_Open_Raise_Normal e união f$bb_vs_Open_Raise_MNR/MID. Open 2.2 BB não satisfaz a igualdade baixa mesmo com resto do histórico nominal; nos helpers altos pode ser classificado como normal com preço 1.7/1.2 e guard de committed satisfeito. Não extrapolar essa observação a todos os 61 nós. Contribuição própria e igualdade entre calls são evidência histórica, não meros limites de sizing. Nenhuma alteração de política ou código nesta inspeção; manter fonte e matrizes. Próximo subgate: distinguir famílias, verificar contra árvore/estado e classificador herdado, testar vizinhos e off-tree; só corrigir divergências demonstradas e manter fallback para casos sem suporte. Parser/replay nativo, originais e cobertura empírica pendentes; não homologado.
