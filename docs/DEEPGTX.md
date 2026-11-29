@@ -1,0 +1,40 @@
+# DeepGTX — desenvolvimento independente (28/11/2026)
+**Estado: scaffold offline + primeira tranche de extração; NÃO é a estratégia completa.**
+Decisão explícita do usuário: novo nome DeepGTX, sem prefixo R10Q. Congelar R10Q integralmente; herdar postflop, preflop >17 BB (inclusive ajustes históricos), estrutura, RNG, snapshot inicial, classificadores e fallback DeepCrusher. Usar charts da fonte em todos os 11 buckets quando o nó e a célula forem válidos, com prioridade preflop GTO. "Puro" descreve prioridade de cobertura, não equilíbrio exato nem remoção dos ajustes históricos acima de 17 BB. Não alterar R10Q/main/upstream. Ambiente offline autorizado apenas.
+
+## Base exata e scaffold
+Parent commit `0a76da255b63ad184fe4eb1da14b818a1d4f6085`, blob R10Q `857049402c7560909bc6dc193fc25d2a3dd96008`. [Scaffold](../src/DeepGTX_OFFLINE.txt), blob `958df49ad6fc251ccc3093df5b44e37935f8b9d3`, commit `70bc63aeac249dd3fda0ee6c1c351f7ef0f47bf8`. Readback integral igual aos bytes construídos. 2476/2477 seções herdadas byte-idênticas; única seção modificada f$GT_StackBucket. Oito helpers novos, 2485 seções totais. Todos os callbacks, 154 rotas e frequências herdadas, RNG, snapshot, sizing e fallback permanecem idênticos. f$GT_StackBucket possui somente uma referência de uso no parent (guard de f$GT_ChartNode). Nenhum nó baixo conectado; em <=17 BB o dispatcher não encontra nó e preserva fallback. 26 testes modelados de fronteiras PASS; não é execução nativa.
+
+| Bucket | Intervalo do stack inicial |
+|---:|---|
+| 25 | (23,+infinito) |
+| 23 | (20,23] |
+| 20 | (17,20] |
+| 17 | (15,17] |
+| 15 | (12,15] |
+| 12 | (10,12] |
+| 10 | (8,10] |
+| 8 | (6,8] |
+| 6 | (4,6] |
+| 4 | (2,4] |
+| 2 | (0,2] |
+
+Stack <=0/inválido não é bucket; não reinterpretar como 2. Não recalcular por decisão nem mudar regra de ante/stack assimétrico do parent sem prova. O bucket 25 aberto e fronteira de 17 permanecem.
+
+## Acervo e evidência
+[Acervo](ACERVO_CHARTS.md) / [intake](../charts/INTAKE_REGISTRY_20261128.json). 154 nós altos herdados + 276 cenários baixos estimados (280 imagens incluindo quatro recapturas). Total 430 estimado. ZIP local DeepGT_acervo_consolidado_20261128.zip SHA256 5299bb313f52b60938f907be450cb30a66c82d238f3df4a99f7887a8f5205dc4. 316 arquivos da manifestação (280 imagens + 36 TXT) verificados por SHA256 e tamanho; ZIP íntegro. Extração de evidência de cor de todas as 280 imagens, 47320 classes/amostras por célula, 169 distintas por imagem; 260 geometria sem alerta preliminar, 4 revisão geométrica, 16 versões WEBP processadas (revisão). [Audit de imagens](../charts/deepgtx/raster_images_audit.csv). Área/contagens de cor não equivalem a frequências condicionais. Cinza e desconhecido separados. Dados brutos locais no pacote DeepGTX_evidencia_raster_20261128.zip, SHA256 c6beb1b22e42610169e15f4415c072ce876e886ec30bef31f6687b40ab9bae39; CSV raw SHA256 5f9b026c9ae6d432994d8aec23c18d22ddb0d12741c3e3a357f5f940c0c16690. Binários dos originais e pacote bruto ainda não publicados remotamente. Não confundir a auditoria de captura com homologação.
+
+## Tranche inicial de extração
+12 raízes de 6/8/10/12/15/17 BB (BTN/HUSB) verificadas visualmente e estimadas por largura das cores; 2028 classes, [dados](../charts/deepgtx/root_raster_draft.csv), [auditoria](../charts/deepgtx/root_audit.json). 8 raízes (BTN 6/8/10/12/15/17 e HUSB 6/8) ficaram dentro de 0,5 pp das legendas, 4 HUSB (10/12/15/17) divergiram 0,897–1,022 pp. [63 seções de rascunho isolado](../charts/deepgtx/ROOTS_DRAFT.txt) para as oito raízes, incluindo listas, predicados e despacho isolado. 4980 checks de partição modelados PASS, nenhum consumidor ativo. Não são dados exatos; largura de cores discretizada, colunas desconhecidas preservadas na fonte, distribuição preliminar normalizada apenas nas cores reconhecidas. Nenhuma frequência forçada a coincidir com legenda. Raízes 2/4 e demais nós ainda não revisados individualmente. Não preencher HU 4 após limp (fonte indisponível) com dados inventados.
+
+## Roadmap / gates
+| Gate | Estado | Saída obrigatória |
+|---|---|---|
+| X0 | PASS estático | Parent congelado, branch independente, high/postflop preservados, bucket modelado |
+| X1 | Em progresso | Mapeamento dos 276 nós novos por origem/histórico/posição/sizing, deduplicação; 169 classes, reach e frequências condicionais, revisão de faixas incertas |
+| X2 | Pendente | Gerar listas/predicados em padrão R10Q; cobertura e exclusividade por mão/RNG, sem frequência inventada |
+| X3 | Pendente | Rotas baixas e sizing com provas R10Q, guards de legalidade, histórico próprio/PrevNode, preservar fallback e folds legítimos; testar vizinhos, off-tree, stacks assimétricos, ante |
+| X4 | Pendente | Diff integral preservando >17 e postflop, parser/replay offline, fronteiras, transições, fallback e cobertura mensurada |
+| X5 | Pendente | Consolidação documentada após gates, nenhum uso em mesas reais |
+
+Próxima ação: corrigir extração HU 10/12/15/17 e completar mapeamento por nó dos stacks baixos; usar os originais locais disponíveis, sem pedir novo material já recebido. Não renumerar prints anteriores. O ID permanente de cada novo nó exige histórico resolvido; atualizar registry e painel gerado (não manual). Parar em divergências de fonte ou comportamento fora de escopo, não ativar chart não resolvida. Fallback: preservar código herdado para nó/célula/estado não reconhecido ou ação ilegal; não transformar fold legítimo em fallback. Nenhuma promoção.
