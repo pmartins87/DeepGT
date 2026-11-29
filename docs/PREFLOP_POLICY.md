@@ -52,3 +52,6 @@ Base exata recuperada. Preservados buckets, frequências, política de ante apro
 
 ### R10p-01
 Política preflop de charts e thresholds inalterada; fallback agora R10p UNIV01. Provas monetárias e de histórico portáveis herdadas. [Relatório](DEEPGT_R10P_01.md).
+
+### DeepGTX — extensão autorizada somente nesta branch
+11 buckets conforme grade original; preserve 25/23/20 e snapshot R10Q. Roteamento <=17 BB ainda não conectado. Usar chart apenas com história, posição, ação legal e frequência verificadas; fallback legado para ausência real/estado inválido, não para fold legítimo. [Contrato e gates](DEEPGTX.md).
