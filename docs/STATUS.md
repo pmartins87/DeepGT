@@ -142,3 +142,6 @@ DeepGT R10p-01 offline, explicitly authorized 2026-11-28. Exact R10p UNIV01 base
 
 ### 2026-11-28 — consolidação documental do acervo
 [Acervo](ACERVO_CHARTS.md) e [registry intake](../charts/INTAKE_REGISTRY_20261128.json): 236 imagens recebidas, 36 TXT, 11 ZIPs íntegros; 236 hashes de imagem distintos. Total histórico 390 imagens. O pacote local preserva 272 arquivos e manifesto individual; binários ainda não publicados. Originais dos stacks altos não recuperados nesta sessão. 4 BB contém WEBP processados; dois complementos 10 BB em resolução reduzida. Mapeamento por nó e frequências pendentes; registry estratégico permanece 154, código R10p-01 congelado. Próximo: upload autenticado, recuperar originais e completar 6/4/2 BB.
+
+### Complemento de acervo 6 BB / HU 2 e 4 BB
+39 imagens novas, 38 novos cenários estimados (uma repetição de raiz HU 4 BB). 429 arquivos históricos, 275 entradas no intake + 154 históricas. 6 BB 28+4 e HU 2 BB 4/4 sem lacuna identificada; HU 4 BB 2 nós recebidos, ramo limp não exibido conforme relato (0,03% na raiz). Persistem as pendências 3-handed 4 BB. [Painel atualizado](ACERVO_CHARTS.md). Binários não publicados; sem mudança estratégica.
