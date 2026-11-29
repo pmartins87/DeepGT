@@ -103,3 +103,6 @@ Rebase autorizado concluído; diff estático de herança e overlay PASS. R10p UN
 
 ## R10Q — candidato offline (2026-11-28)
 R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [especificação, testes e gates](DEEPGT_R10Q.md). Blob 857049402c7560909bc6dc193fc25d2a3dd96008; parent e14cda316d775b536acd449ee6a0a643602dbd50. Microbets flop/turn/river HU e 3-way, proxy HandPower k=5 e preço <=20%; nuts river com prova exata; flush/FD relativo. 3.483 verificações aritméticas e diff estático, sem homologação nativa. Não promover. Próximo gate: parser/replay offline, verificar PrWin/empates, nuts, fronteiras de preço, contribuição de flush e regressão. Roadmap anterior permanece.
+
+## DeepGTX — roadmap independente nesta branch
+Ver gates X0–X5 e critérios de parada em [DEEPGTX.md](DEEPGTX.md). X0 PASS estático; X1 em progresso, oito raízes draft; X2/X3/X4/X5 pendentes. Preservar 154 rotas e postflop R10Q; concluir mapeamento, extração, testes e cobertura antes de declarar estratégia integrada. Não mudar branch R10Q.
