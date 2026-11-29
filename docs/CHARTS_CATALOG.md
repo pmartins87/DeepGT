@@ -74,3 +74,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### DeepGTX — conjunto V2 vigente
 [Estado de 276 nós](../charts/deepgtx/LOW_NODE_STATUS_V2.csv) · [135 matrizes](../charts/deepgtx/LOW_MATRIX_TOKENS_V2.csv) · [seletores de estudo](../charts/deepgtx/LOW_STUDY_V2.txt) · [auditorias e limites](DEEPGTX_GEOMETRY_V2.md). 81 calls + 54 outros; 141 não resolvidos. V1 histórico, sem roteamento ativo.
+
+### DeepGTX — catálogo integrado vigente
+[276 matrizes baixas](../charts/deepgtx/LOW_MATRIX_TOKENS.csv) · [confiança por nó](../charts/deepgtx/LOW_IMPLEMENTATION_MANIFEST.json) · [276 rotas](../charts/deepgtx/LOW_ROUTE_MANIFEST.json). 135 estáveis preliminarmente, 137 provisórias, 4 sem suporte. 154 superiores herdadas. Total 430 rotas. [Implementação](DEEPGTX_IMPLEMENTATION.md).
