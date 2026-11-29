@@ -85,3 +85,6 @@ Não reduzir critérios de leitura para forçar cobertura; lacunas V2 documentad
 
 ### DeepGTX — decisão explícita mais recente
 Não transformar revisão de extração em bloqueio indefinido. Implementar os cenários com dados disponíveis, registrando confiança, depois revisar a estratégia integrada e corrigir pontualmente. Não inventar dados ausentes. Nome único DeepGTX; V1/V2 históricos são apenas marcadores internos de extração. R10Q congelado. [Relatório](DEEPGTX_IMPLEMENTATION.md).
+
+### DeepGTX — revisão funcional X4-01 (2026-11-29)
+Normalização exclusivamente offline nos nós novos: fold explícito com AmountToCall_BKP=0 torna-se check, sem alterar fonte bruta ou fallback, nem tocar nas ações dos nós 1–154. Não inferir erro de raster sem original. [Evidência e regressão](DEEPGTX_IMPLEMENTATION.md). Preservar a ordem de trabalho vigente e o R10Q congelado.
