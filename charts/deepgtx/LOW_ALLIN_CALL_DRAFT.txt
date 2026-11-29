@@ -1,0 +1,1433 @@
+// DeepGTX - offline call-only drafts. Not connected to native action callbacks.
+// Source: LOW_ALLIN_CALL_DRAFT_TOKENS.csv; order: historical HU equity ranking.
+// Unobserved support is unknown (-1), never an implicit fold.
+
+##list_GTX_StudyCall_006_Fold##
+55 QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s A3s
+QJo K9o A5o A6o Q9s K7s JTs A2s QTo A4o K6s Q8s
+K5s J9s Q9o JTo K4s Q7s T9s J8s Q6s J9o Q5s T8s
+J7s T9o 98s T7s 97s 87s 96s 86s 76s 65s
+
+##list_GTX_StudyCall_006_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o
+
+##f$GTX_StudyCall_006##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_006_Fold Return 0 Force
+When list_GTX_StudyCall_006_Call Return 1 Force
+When $KJo && f$GT_Random < 0.540798 Return 1 Force
+When $KJo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_008_Fold##
+KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s
+A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo A4o K6s
+Q8s K5s J9s Q9o JTo K4s Q7s T9s J8s Q6s J9o Q5s
+T8s J7s T9o 98s T7s 97s 87s 96s 86s 76s 65s
+
+##list_GTX_StudyCall_008_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+
+##f$GTX_StudyCall_008##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_008_Fold Return 0 Force
+When list_GTX_StudyCall_008_Call Return 1 Force
+When $A9o && f$GT_Random < 0.299686 Return 1 Force
+When $A9o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_014_Fold##
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo A4o
+K6s Q8s K5s J9s Q9o JTo K4s Q7s T9s J8s Q6s J9o
+Q5s T8s J7s T9o 98s T7s 97s 87s 96s 86s 76s 65s
+
+##list_GTX_StudyCall_014_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs
+
+##f$GTX_StudyCall_014##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_014_Fold Return 0 Force
+When list_GTX_StudyCall_014_Call Return 1 Force
+When $AKo && f$GT_Random < 0.593767 Return 1 Force
+When $AKo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_017_Fold##
+KTs KQo A7s A9o KJo 55 QJs K9s A5s A6s A8o KTo
+QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_017_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs
+
+##f$GTX_StudyCall_017##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_017_Fold Return 0 Force
+When list_GTX_StudyCall_017_Call Return 1 Force
+When hand$A8suited && f$GT_Random < 0.517400 Return 1 Force
+When hand$A8suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_018_Fold##
+55 QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s A3s
+QJo K9o A5o A6o Q9s K7s JTs A2s QTo A4o K6s Q8s
+K5s J9s Q9o JTo K4s Q7s T9s J8s Q6s J9o Q5s T8s
+J7s T9o 98s T7s 97s 87s 96s 86s 76s 65s
+
+##list_GTX_StudyCall_018_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o
+
+##f$GTX_StudyCall_018##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_018_Fold Return 0 Force
+When list_GTX_StudyCall_018_Call Return 1 Force
+When $KJo && f$GT_Random < 0.747225 Return 1 Force
+When $KJo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_019_Fold##
+KQs 66 A9s ATo KJs A8s KTs KQo A7s A9o KJo 55
+QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s A3s QJo
+K9o A5o A6o Q9s K7s JTs A2s QTo A4o K6s Q8s K5s
+J9s Q9o JTo K4s Q7s T9s J8s Q6s J9o Q5s T8s J7s
+T9o 98s T7s 97s 87s 96s 86s 76s 65s
+
+##list_GTX_StudyCall_019_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo
+
+##f$GTX_StudyCall_019##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_019_Fold Return 0 Force
+When list_GTX_StudyCall_019_Call Return 1 Force
+When $AJo && f$GT_Random < 0.920057 Return 1 Force
+When $AJo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_020_Fold##
+K9s A5s A6s A8o KTo QTs A4s A7o K8s A3s QJo K9o
+A5o A6o Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s
+A3o K5s J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s
+J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s
+Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s
+Q5o J5s T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s
+T7o J6o 96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o
+95s T3s 76s J3o 87o T2s 85s 96o J2o T5o 94s 75s
+T4o 93s 86o 65s 84s 95o T3o 92s 76o 74s T2o 54s
+85o 64s 83s 94o 75o 82s 73s 93o 65o 53s 63s 84o
+92o 43s 74o 72s 54o 64o 52s 62s 83o 42s 82o 73o
+53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_020_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55
+
+##f$GTX_StudyCall_020##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_020_Fold Return 0 Force
+When list_GTX_StudyCall_020_Call Return 1 Force
+When hand$QJsuited && f$GT_Random < 0.708350 Return 1 Force
+When hand$QJsuited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_021_Fold##
+QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_021_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o
+
+##f$GTX_StudyCall_021##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_021_Fold Return 0 Force
+When list_GTX_StudyCall_021_Call Return 1 Force
+When $KTo && f$GT_Random < 0.168033 Return 1 Force
+When $KTo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_022_Fold##
+A7s A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s
+A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo
+44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o
+K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s
+Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s
+T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s
+T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o
+T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s
+96o J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o
+92s 76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s
+93o 65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s
+62s 83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o
+42o 32o
+
+##list_GTX_StudyCall_022_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs
+
+##f$GTX_StudyCall_022##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_022_Fold Return 0 Force
+When list_GTX_StudyCall_022_Call Return 1 Force
+When $KQo && f$GT_Random < 0.246150 Return 1 Force
+When $KQo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_030_Fold##
+Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s
+J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33
+Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o
+J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s
+T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o
+96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s
+76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s
+86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s
+83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s
+74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o
+32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_030_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o
+
+##f$GTX_StudyCall_030##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_030_Fold Return 0 Force
+When list_GTX_StudyCall_030_Call Return 1 Force
+When $A6o && f$GT_Random < 0.851450 Return 1 Force
+When $A6o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_035_Fold##
+Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s
+J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33
+Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o
+J8o K3o Q6o Q3s 98s T7s J6s K2o Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 75s T4o 93s 86o 65s
+84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o
+75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s
+54o 64o 52s 62s 83o 42s 73o 53o 63o 32s 43o 52o
+
+##list_GTX_StudyCall_035_Call##
+AA KK QQ JJ TT 99 88 77 AKo ATs AQo AJo
+KQs 66 ATo KJs A8s KQo A7s A9o KJo 55 QJs K9s
+A5s A6s A8o KTo QTs A4s A7o K8s A3s QJo K9o A5o
+
+##f$GTX_StudyCall_035##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_035_Fold Return 0 Force
+When list_GTX_StudyCall_035_Call Return 1 Force
+When $A6o && f$GT_Random < 0.626440 Return 1 Force
+When $A6o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_040_Fold##
+QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o
+A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o
+K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s
+98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s
+J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s
+J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o T2s
+85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o
+T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o 82s
+73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o 64o
+52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o 52o
+62o 42o 32o
+
+##list_GTX_StudyCall_040_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+
+##f$GTX_StudyCall_040##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_040_Fold Return 0 Force
+When list_GTX_StudyCall_040_Call Return 1 Force
+When hand$A2suited && f$GT_Random < 0.565500 Return 1 Force
+When hand$A2suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_049_Fold##
+KTs KQo A7s A9o KJo 55 QJs K9s A5s A6s A8o KTo
+QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_049_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs
+
+##f$GTX_StudyCall_049##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_049_Fold Return 0 Force
+When list_GTX_StudyCall_049_Call Return 1 Force
+When hand$A8suited && f$GT_Random < 0.981500 Return 1 Force
+When hand$A8suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_052_Fold##
+A8o KTo QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s
+K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s
+Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_052_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s
+
+##f$GTX_StudyCall_052##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_052_Fold Return 0 Force
+When list_GTX_StudyCall_052_Call Return 1 Force
+When hand$A6suited && f$GT_Random < 0.260900 Return 1 Force
+When hand$A6suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_053_Fold##
+QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_053_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o
+
+##f$GTX_StudyCall_053##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_053_Fold Return 0 Force
+When list_GTX_StudyCall_053_Call Return 1 Force
+When $KTo && f$GT_Random < 0.897333 Return 1 Force
+When $KTo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_054_Fold##
+KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s
+A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44 A4o
+K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s
+K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s
+K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s
+K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s
+Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o
+86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o
+T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o
+74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o
+53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o
+42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_054_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+
+##f$GTX_StudyCall_054##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_054_Fold Return 0 Force
+When list_GTX_StudyCall_054_Call Return 1 Force
+When $A9o && f$GT_Random < 0.393517 Return 1 Force
+When $A9o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_062_Fold##
+K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s
+K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s
+K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s
+K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s
+Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o
+86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o
+T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o
+74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o
+53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o
+42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_062_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+
+##f$GTX_StudyCall_062##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_062_Fold Return 0 Force
+When list_GTX_StudyCall_062_Call Return 1 Force
+When $A4o && f$GT_Random < 0.156317 Return 1 Force
+When $A4o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_070_Fold##
+K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s
+K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s
+K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s
+K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s
+Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o
+86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o
+T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o
+74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o
+53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o
+42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_070_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+
+##f$GTX_StudyCall_070##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_070_Fold Return 0 Force
+When list_GTX_StudyCall_070_Call Return 1 Force
+When $A4o && f$GT_Random < 0.432567 Return 1 Force
+When $A4o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_079_Fold##
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_079_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o
+
+##f$GTX_StudyCall_079##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_079_Fold Return 0 Force
+When list_GTX_StudyCall_079_Call Return 1 Force
+When $JTo && f$GT_Random < 0.977833 Return 1 Force
+When $JTo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_099_Fold##
+A8o KTo QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s
+K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s
+Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_099_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s
+
+##f$GTX_StudyCall_099##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_099_Fold Return 0 Force
+When list_GTX_StudyCall_099_Call Return 1 Force
+When hand$A6suited && f$GT_Random < 0.161450 Return 1 Force
+When hand$A6suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_109_Fold##
+KTs KQo A7s A9o KJo 55 QJs K9s A5s A6s A8o KTo
+QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_109_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs
+
+##f$GTX_StudyCall_109##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_109_Fold Return 0 Force
+When list_GTX_StudyCall_109_Call Return 1 Force
+When hand$A8suited && f$GT_Random < 0.716300 Return 1 Force
+When hand$A8suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_112_Fold##
+QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs
+A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_112_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o
+
+##f$GTX_StudyCall_112##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_112_Fold Return 0 Force
+When list_GTX_StudyCall_112_Call Return 1 Force
+When $KTo && f$GT_Random < 0.941533 Return 1 Force
+When $KTo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_113_Fold##
+A6o Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o
+K5s J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s
+33 Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o
+T9o J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o
+J5s T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o
+J6o 96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s
+T3s 76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o
+93s 86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o
+64s 83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o
+43s 74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o
+63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_113_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o
+
+##f$GTX_StudyCall_113##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_113_Fold Return 0 Force
+When list_GTX_StudyCall_113_Call Return 1 Force
+When $A5o && f$GT_Random < 0.669100 Return 1 Force
+When $A5o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_114_Fold##
+QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s A3s QJo
+K9o A5o A6o Q9s K7s JTs A2s QTo 44 A4o K6s K8o
+Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s K6o K3s
+T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s
+Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s K2o 22
+Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s Q3o 98o
+87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o 86s J4o
+T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o T5o 94s
+75s T4o 93s 86o 65s 84s 95o T3o 92s 76o 74s T2o
+54s 85o 64s 83s 94o 75o 82s 73s 93o 65o 53s 63s
+84o 92o 43s 74o 72s 54o 64o 52s 62s 83o 42s 82o
+73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_114_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo
+
+##f$GTX_StudyCall_114##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_114_Fold Return 0 Force
+When list_GTX_StudyCall_114_Call Return 1 Force
+When hand$55 && f$GT_Random < 0.035733 Return 1 Force
+When hand$55 Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_119_Fold##
+JTo K7o K4s Q7s K6o K3s T9s J8s Q6s Q8o K5o J9o
+K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s
+98s T7s J6s K2o Q2s Q5o J5s T8o J7o Q4o 97s J4s
+T6s J3s Q3o 98o T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s J3o 87o T2s 85s 96o J2o
+T5o 94s 75s T4o 93s 86o 84s 95o T3o 92s 76o 74s
+T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o 53s
+63s 84o 43s 74o 72s 54o 64o 52s 62s 42s 53o 63o
+32s
+
+##list_GTX_StudyCall_119_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AKo ATs AQo
+AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s KJo 55
+QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s A3s QJo
+K9o A5o Q9s K7s JTs A2s QTo 44 K6s K8o Q8s J9s
+
+##f$GTX_StudyCall_119##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_119_Fold Return 0 Force
+When list_GTX_StudyCall_119_Call Return 1 Force
+When $Q9o && f$GT_Random < 0.424827 Return 1 Force
+When $Q9o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_122_Fold##
+K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o
+J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o
+Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_122_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o
+
+##f$GTX_StudyCall_122##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_122_Fold Return 0 Force
+When list_GTX_StudyCall_122_Call Return 1 Force
+When $JTo && f$GT_Random < 0.988883 Return 1 Force
+When $JTo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_131_Fold##
+Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o
+J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s
+T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o
+96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s
+76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s
+86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s
+83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s
+74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o
+32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_131_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s
+
+##f$GTX_StudyCall_131##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_131_Fold Return 0 Force
+When list_GTX_StudyCall_131_Call Return 1 Force
+When hand$33 && f$GT_Random < 0.059033 Return 1 Force
+When hand$33 Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_137_Fold##
+A6s A8o KTo QTs A4s A7o K8s A3s QJo K9o A5o A6o
+Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s
+J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33
+Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o
+J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s
+T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o
+96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s
+76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s
+86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s
+83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s
+74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o
+32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_137_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s
+
+##f$GTX_StudyCall_137##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_137_Fold Return 0 Force
+When list_GTX_StudyCall_137_Call Return 1 Force
+When hand$A5suited && f$GT_Random < 0.863100 Return 1 Force
+When hand$A5suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_147_Fold##
+KQo A7s A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs
+A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s
+QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o
+A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o
+K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s
+98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s
+J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s
+J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o T2s
+85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o
+T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o 82s
+73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o 64o
+52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o 52o
+62o 42o 32o
+
+##list_GTX_StudyCall_147_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s
+
+##f$GTX_StudyCall_147##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_147_Fold Return 0 Force
+When list_GTX_StudyCall_147_Call Return 1 Force
+When hand$KTsuited && f$GT_Random < 0.047800 Return 1 Force
+When hand$KTsuited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_150_Fold##
+QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44 A4o K6s
+K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s K6o
+K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s K4o
+J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s K2o
+22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s Q3o
+98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o 86s
+J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o T5o
+94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o 74s
+T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o 53s
+63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o 42s
+82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_150_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s
+
+##f$GTX_StudyCall_150##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_150_Fold Return 0 Force
+When list_GTX_StudyCall_150_Call Return 1 Force
+When hand$A3suited && f$GT_Random < 0.985000 Return 1 Force
+When hand$A3suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_151_Fold##
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+32o
+
+##list_GTX_StudyCall_151_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo
+
+##f$GTX_StudyCall_151##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_151_Fold Return 0 Force
+When list_GTX_StudyCall_151_Call Return 1 Force
+When hand$44 && f$GT_Random < 0.826433 Return 1 Force
+When hand$44 Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_152_Fold##
+A6s A8o KTo QTs A4s A7o K8s A3s QJo K9o A5o A6o
+Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s
+J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33
+Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o
+J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s
+T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o
+96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s
+76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s
+86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s
+83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s
+74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o
+32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_152_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s
+
+##f$GTX_StudyCall_152##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_152_Fold Return 0 Force
+When list_GTX_StudyCall_152_Call Return 1 Force
+When hand$A5suited && f$GT_Random < 0.001200 Return 1 Force
+When hand$A5suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_160_Fold##
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_160_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33
+
+##f$GTX_StudyCall_160##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_160_Fold Return 0 Force
+When list_GTX_StudyCall_160_Call Return 1 Force
+When hand$Q6suited && f$GT_Random < 0.842750 Return 1 Force
+When hand$Q6suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_169_Fold##
+J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s
+T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o
+96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s
+76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s
+86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s
+83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s
+74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o
+32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_169_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o
+
+##f$GTX_StudyCall_169##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_169_Fold Return 0 Force
+When list_GTX_StudyCall_169_Call Return 1 Force
+When $T9o && f$GT_Random < 0.839117 Return 1 Force
+When $T9o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_177_Fold##
+A8o KTo QTs A4s A7o K8s A3s QJo K9o A5o A6o Q9s
+K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s J9s
+Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_177_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s
+
+##f$GTX_StudyCall_177##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_177_Fold Return 0 Force
+When list_GTX_StudyCall_177_Call Return 1 Force
+When hand$A6suited && f$GT_Random < 0.691850 Return 1 Force
+When hand$A6suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_187_Fold##
+KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o K8s
+A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44 A4o
+K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s
+K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s
+K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s
+K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s
+Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o
+86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o
+T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o
+74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o
+53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o
+42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_187_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+
+##f$GTX_StudyCall_187##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_187_Fold Return 0 Force
+When list_GTX_StudyCall_187_Call Return 1 Force
+When $A9o && f$GT_Random < 0.669767 Return 1 Force
+When $A9o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_190_Fold##
+Q9s K7s JTs A2s QTo 44 A4o K6s K8o Q8s A3o K5s
+J9s Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33
+Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o
+J8o K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s
+T8o J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o
+96s J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s
+76s J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s
+86o 65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s
+83s 94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s
+74o 72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o
+32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_190_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o
+
+##f$GTX_StudyCall_190##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_190_Fold Return 0 Force
+When list_GTX_StudyCall_190_Call Return 1 Force
+When $A6o && f$GT_Random < 0.884600 Return 1 Force
+When $A6o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_191_Fold##
+Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_191_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s
+
+##f$GTX_StudyCall_191##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_191_Fold Return 0 Force
+When list_GTX_StudyCall_191_Call Return 1 Force
+When hand$J9suited && f$GT_Random < 0.237200 Return 1 Force
+When hand$J9suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_192_Fold##
+QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44 A4o K6s
+K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s K6o
+K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s K4o
+J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s K2o
+22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s Q3o
+98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o 86s
+J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o T5o
+94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o 74s
+T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o 53s
+63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o 42s
+82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_192_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s
+
+##f$GTX_StudyCall_192##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_192_Fold Return 0 Force
+When list_GTX_StudyCall_192_Call Return 1 Force
+When hand$A3suited && f$GT_Random < 0.686650 Return 1 Force
+When hand$A3suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_197_Fold##
+98s Q2s Q5o T8o J7o Q4o J3s Q3o 98o T7o J6o J2s
+Q2o T5s J5o T4s 97o J4o T6o 95s T3s 87o T2s 96o
+T5o 94s 93s 86o 84s 95o 92s 76o 74s 85o 83s 75o
+82s 73s 65o 53s 63s 43s 54o 52s 42s
+
+##list_GTX_StudyCall_197_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs ATs
+KQs 66 KJs KTs 55 QJs K9s A5s QTs A4s QJo Q9s
+JTs K6s Q8s J9s JTo Q7s T9s J8s T8s
+
+##f$GTX_StudyCall_197##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_197_Fold Return 0 Force
+When list_GTX_StudyCall_197_Call Return 1 Force
+When $J8o && f$GT_Random < 0.339992 Return 1 Force
+When $J8o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_200_Fold##
+Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o
+Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s
+Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o
+87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s
+84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o
+75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s
+54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o
+72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_200_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o
+
+##f$GTX_StudyCall_200##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_200_Fold Return 0 Force
+When list_GTX_StudyCall_200_Call Return 1 Force
+When $K3o && f$GT_Random < 0.430317 Return 1 Force
+When $K3o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_203_Fold##
+T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s 76o
+74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o 65o
+53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s 83o
+42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_203_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+
+##f$GTX_StudyCall_203##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_203_Fold Return 0 Force
+When list_GTX_StudyCall_203_Call Return 1 Force
+When $J2o && f$GT_Random < 0.671317 Return 1 Force
+When $J2o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_205_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+32o
+
+##f$GTX_StudyCall_205##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_205_Call Return 1 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_207_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+32o
+
+##f$GTX_StudyCall_207##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_207_Call Return 1 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_211_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+
+##f$GTX_StudyCall_211##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_211_Call Return 1 Force
+When $32o && f$GT_Random < 0.447500 Return 1 Force
+When $32o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_229_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+32o
+
+##f$GTX_StudyCall_229##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_229_Call Return 1 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_241_Fold##
+97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o
+T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o
+T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s
+95o T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o
+82s 73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o
+64o 52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o
+52o 62o 42o 32o
+
+##list_GTX_StudyCall_241_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o
+
+##f$GTX_StudyCall_241##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_241_Fold Return 0 Force
+When list_GTX_StudyCall_241_Call Return 1 Force
+When $Q4o && f$GT_Random < 0.991317 Return 1 Force
+When $Q4o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_249_Fold##
+A4s A7o K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s
+QTo 44 A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o
+A2o K4s Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o
+K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s
+98s T7s J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s
+J4s T6s J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s
+J5o T4s 97o 86s J4o T6o 95s T3s 76s J3o 87o T2s
+85s 96o J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o
+T3o 92s 76o 74s T2o 54s 85o 64s 83s 94o 75o 82s
+73s 93o 65o 53s 63s 84o 92o 43s 74o 72s 54o 64o
+52s 62s 83o 42s 82o 73o 53o 63o 32s 43o 72o 52o
+62o 42o 32o
+
+##list_GTX_StudyCall_249_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo
+
+##f$GTX_StudyCall_249##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_249_Fold Return 0 Force
+When list_GTX_StudyCall_249_Call Return 1 Force
+When hand$QTsuited && f$GT_Random < 0.653350 Return 1 Force
+When hand$QTsuited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_259_Fold##
+K9o A5o A6o Q9s K7s JTs A2s QTo 44 A4o K6s K8o
+Q8s A3o K5s J9s Q9o JTo K7o A2o K4s Q7s K6o K3s
+T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s T8s K4o J7s
+Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s J6s K2o 22
+Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s J3s Q3o 98o
+87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o 86s J4o
+T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o T5o 94s
+75s T4o 93s 86o 65s 84s 95o T3o 92s 76o 74s T2o
+54s 85o 64s 83s 94o 75o 82s 73s 93o 65o 53s 63s
+84o 92o 43s 74o 72s 54o 64o 52s 62s 83o 42s 82o
+73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_259_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s
+
+##f$GTX_StudyCall_259##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_259_Fold Return 0 Force
+When list_GTX_StudyCall_259_Call Return 1 Force
+When $QJo && f$GT_Random < 0.945300 Return 1 Force
+When $QJo Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_262_Fold##
+Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_262_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s
+
+##f$GTX_StudyCall_262##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_262_Fold Return 0 Force
+When list_GTX_StudyCall_262_Call Return 1 Force
+When hand$J9suited && f$GT_Random < 0.668150 Return 1 Force
+When hand$J9suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_263_Fold##
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_263_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33
+
+##f$GTX_StudyCall_263##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_263_Fold Return 0 Force
+When list_GTX_StudyCall_263_Call Return 1 Force
+When hand$Q6suited && f$GT_Random < 0.643850 Return 1 Force
+When hand$Q6suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_264_Fold##
+Q9o JTo K7o A2o K4s Q7s K6o K3s T9s J8s 33 Q6s
+Q8o K5o J9o K2s Q5s T8s K4o J7s Q4s Q7o T9o J8o
+K3o Q6o Q3s 98s T7s J6s K2o 22 Q2s Q5o J5s T8o
+J7o Q4o 97s J4s T6s J3s Q3o 98o 87s T7o J6o 96s
+J2s Q2o T5s J5o T4s 97o 86s J4o T6o 95s T3s 76s
+J3o 87o T2s 85s 96o J2o T5o 94s 75s T4o 93s 86o
+65s 84s 95o T3o 92s 76o 74s T2o 54s 85o 64s 83s
+94o 75o 82s 73s 93o 65o 53s 63s 84o 92o 43s 74o
+72s 54o 64o 52s 62s 83o 42s 82o 73o 53o 63o 32s
+43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_264_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s
+
+##f$GTX_StudyCall_264##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_264_Fold Return 0 Force
+When list_GTX_StudyCall_264_Call Return 1 Force
+When hand$J9suited && f$GT_Random < 0.999650 Return 1 Force
+When hand$J9suited Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_268_Fold##
+87s T7o J6o 96s J2s Q2o T5s J5o T4s 97o 86s J4o
+T6o 95s T3s 76s J3o 87o T2s 85s 96o J2o T5o 94s
+75s T4o 93s 86o 65s 84s 95o T3o 92s 76o 74s T2o
+54s 85o 64s 83s 94o 75o 82s 73s 93o 65o 53s 63s
+84o 92o 43s 74o 72s 54o 64o 52s 62s 83o 42s 82o
+73o 53o 63o 32s 43o 72o 52o 62o 42o 32o
+
+##list_GTX_StudyCall_268_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o
+
+##f$GTX_StudyCall_268##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_268_Fold Return 0 Force
+When list_GTX_StudyCall_268_Call Return 1 Force
+When $98o && f$GT_Random < 0.928783 Return 1 Force
+When $98o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_271_Fold##
+92s 76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s
+93o 65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s
+62s 83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o
+42o 32o
+
+##list_GTX_StudyCall_271_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o
+
+##f$GTX_StudyCall_271##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_271_Fold Return 0 Force
+When list_GTX_StudyCall_271_Call Return 1 Force
+When $T3o && f$GT_Random < 0.382110 Return 1 Force
+When $T3o Return 0 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_275_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s Q5s
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+32o
+
+##f$GTX_StudyCall_275##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_275_Call Return 1 Force
+When Others Return -1 Force
+
+##list_GTX_StudyCall_278_Fold##
+T8s K4o J7s Q4s Q7o T9o J8o K3o Q6o Q3s 98s T7s
+J6s K2o 22 Q2s Q5o J5s T8o J7o Q4o 97s J4s T6s
+J3s Q3o 98o 87s T7o J6o 96s J2s Q2o T5s J5o T4s
+97o 86s J4o T6o 95s T3s 76s J3o 87o T2s 85s 96o
+J2o T5o 94s 75s T4o 93s 86o 65s 84s 95o T3o 92s
+76o 74s T2o 54s 85o 64s 83s 94o 75o 82s 73s 93o
+65o 53s 63s 84o 92o 43s 74o 72s 54o 64o 52s 62s
+83o 42s 82o 73o 53o 63o 32s 43o 72o 52o 62o 42o
+32o
+
+##list_GTX_StudyCall_278_Call##
+AA KK QQ JJ TT 99 88 AKs 77 AQs AJs AKo
+ATs AQo AJo KQs 66 A9s ATo KJs A8s KTs KQo A7s
+A9o KJo 55 QJs K9s A5s A6s A8o KTo QTs A4s A7o
+K8s A3s QJo K9o A5o A6o Q9s K7s JTs A2s QTo 44
+A4o K6s K8o Q8s A3o K5s J9s Q9o JTo K7o A2o K4s
+Q7s K6o K3s T9s J8s 33 Q6s Q8o K5o J9o K2s
+
+##f$GTX_StudyCall_278##
+When !f$GT_RandomReady Return -1 Force
+When list_GTX_StudyCall_278_Fold Return 0 Force
+When list_GTX_StudyCall_278_Call Return 1 Force
+When hand$Q5suited && f$GT_Random < 0.163112 Return 1 Force
+When hand$Q5suited Return 0 Force
+When Others Return -1 Force
+
