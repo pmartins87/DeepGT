@@ -1,3 +1,36 @@
+# Painel de acervo — checkpoint vigente 28/11/2026
+
+Inventário documental de fontes para estudo offline, complementar ao [painel estratégico](PREFLOP_DASHBOARD.md). [Registro individual de intake](../charts/INTAKE_REGISTRY_20261128.json).
+
+| Stack (BB) | 3-handed (cenários) | HU nativo (cenários) | Estado da captura |
+|---:|---:|---:|---|
+| 25 | 44 | 12 | Completa conforme auditoria histórica |
+| 23 | 44 | 12 | Completa conforme auditoria histórica |
+| 20 | 30 | 12 | Completa conforme auditoria histórica |
+| 17 | 30 | 10 | Completa conforme auditoria anterior |
+| 15 | 22 | 8 | Completa conforme auditoria anterior |
+| 12 | 44 | 8 | Completa conforme auditoria anterior |
+| 10 | 32 | 8 | Completa conforme auditoria anterior |
+| 8 | 32 | 8 | Completa conforme auditoria anterior |
+| 6 | 28 | 4 | Completa conforme auditoria anterior |
+| 4 | 18 | 2 | 3-handed completo conforme identificação; HU ramo limp não exibido |
+| 2 | 18 | 4 | Completa conforme auditoria anterior |
+| **Total** | **342** | **88** | **430 cenários estimados / 434 arquivos de imagem históricos** |
+
+## Fechamento do lote 4 BB
+Cinco novas imagens, dois nós novos e três recapturas. I20261128-276: BTN limp → SB shove → BB call → BTN; 277: BTN limp → SB shove → BB fold → BTN; 278: BTN limp → SB shove → BB (recaptura de 212); 279: BTN limp → SB call → BB shove → BTN (recaptura de 215, pasta legada incorreta); 280: BTN limp → SB call → BB shove → BTN fold → SB (recaptura de 222). Prefixos ocultos reconstruídos por geometria e menus; não confundir legenda Call 100% com frequência individual de todas as classes quando a matriz é cinza. Quatro recapturas conhecidas no acervo recente incluindo raiz HU 4 BB. Todas preservadas. HU 4 BB: SB limp 0,03%; usuário relata que BB não é exibido. Eventual continuação SB após shove depende do nó anterior. Não inventar frequências. Não restam capturas solicitadas de 3-handed, mas completude dos cenários de todos os stacks ainda depende da auditoria por nó.
+
+## Arquivamento binário e proveniência
+- 154 entradas históricas mapeadas por nó; 280 registros recentes (incluindo quatro recapturas); total 434 arquivos recebidos historicamente. 430 cenários distintos estimados, não homologados.
+- Pacote local consolidado `DeepGT_acervo_consolidado_20261128.zip` (119691702 bytes, SHA-256 5299bb313f52b60938f907be450cb30a66c82d238f3df4a99f7887a8f5205dc4) contém 280 imagens (250 JPEG, 30 WEBP) e 36 TXT. Todos os 280 hashes de imagem distintos; ZIP íntegro. Nove extensões .jpg antigas de imagens inline foram corrigidas para .webp sem mudar bytes, caminhos anteriores preservados no intake. Os cinco novos arquivos também são WEBP 709×1536. Preservar distinção entre bytes recebidos e originais do dispositivo.
+- Manifesto no pacote: `sources/intake_20261128_consolidated_manifest.csv`, SHA-256 22ee23221b8b28a3970ec0972a5f9c3afa94f1ddbbdefb63ec88e5994a237209. **Binários e manifesto consolidado ainda não publicados no GitHub**. Pacote substitui os complementos locais anteriores. Os 154 originais de 25/23/20 BB não foram recuperados nesta sessão. WEBP processados de 4 BB e versões inline reduzidas ainda requerem originais se disponíveis.
+- Repositório público: transferir somente material cuja distribuição seja autorizada. Próximo passo: publicar pacote por Git autenticado e verificar manifesto no clone; recuperar originais dos stacks superiores; mapear por nó e regenerar painel estratégico pelo gerador existente. Sem mudanças de estratégia, frequências ou release.
+
+
+---
+
+## Histórico dos checkpoints anteriores (superados nos totais e lacunas)
+
 # Painel de acervo — 2026-11-28
 
 Este painel é o inventário documental dos lotes recebidos, complementar ao [painel de nós preflop](PREFLOP_DASHBOARD.md). Não altera a política do release R10p-01. O [registro de intake](../charts/INTAKE_REGISTRY_20261128.json) identifica cada uma das 236 imagens por caminho esperado e lote. Os IDs de intake não são números de print estratégico; não atribuir novos números globais até resolver o histórico por nó.
