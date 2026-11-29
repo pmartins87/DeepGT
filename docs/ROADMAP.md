@@ -106,3 +106,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ## DeepGTX — roadmap independente nesta branch
 Ver gates X0–X5 e critérios de parada em [DEEPGTX.md](DEEPGTX.md). X0 PASS estático; X1 em progresso, oito raízes draft; X2/X3/X4/X5 pendentes. Preservar 154 rotas e postflop R10Q; concluir mapeamento, extração, testes e cobertura antes de declarar estratégia integrada. Não mudar branch R10Q.
+
+### DeepGTX — revisão de otimização
+X1: 52 HU mapeados, 26 calls avaliados; X2: 12 casos diagnósticos publicados, 14 aguardam revisão, T3o introduzido em 4 BB bloqueia proposta local. Gates de integração inalterados; revisar HU pendentes e 224 cenários 3-handed estimados. [Evidência](DEEPGTX_OPTIMIZATION.md).
