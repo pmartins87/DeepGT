@@ -145,3 +145,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ## DeepGTX — checkpoint vigente nesta branch
 [Escopo, evidência e gates](DEEPGTX.md). Parent R10Q congelado; scaffold 11 buckets, 2476/2477 seções herdadas idênticas; 154 rotas altas preservadas. 280 imagens recentes e 47320 registros de classe processados como evidência, 12 raízes comparadas, oito drafts isolados, zero novas rotas ativas. Próxima etapa: resolver mapeamento e extração dos 276 nós baixos estimados. Sem homologação.
+
+### DeepGTX — checkpoint HU e otimização
+52 histórias HU distintas, 26 calls contra all-in avaliados; 10 PASS proxy (um bloqueado T3o), 14 em revisão, 2 controles 100% sem realocação. 2028 classes em 12 casos de estudo publicados; zero rotas baixas ativas. R10Q e scaffold intactos. [Política e auditoria](DEEPGTX_OPTIMIZATION.md).
