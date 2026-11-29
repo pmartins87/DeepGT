@@ -41,3 +41,5 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 DeepGTX checkpoint: [política de otimização obrigatória e revisão HU](docs/DEEPGTX_OPTIMIZATION.md). 52 nós HU mapeados, 26 calls avaliados; não homologado, zero novas rotas ativas.
 
 DeepGTX checkpoint vigente: [276 cenários baixos mapeados, 173 calls avaliados e 56 drafts de call](docs/DEEPGTX_OPTIMIZATION.md). Critério uniforme para o range inteiro; nenhuma exceção por mão de exemplo. Nenhuma rota baixa ativa; parent congelado.
+
+Checkpoint DeepGTX V2: [135 matrizes de estudo, 141 lacunas explícitas, 276 cenários classificados](docs/DEEPGTX_GEOMETRY_V2.md). Revisão geral de raster encerrada. Sem integração nativa; R10Q congelado.
