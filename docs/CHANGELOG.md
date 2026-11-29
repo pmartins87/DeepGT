@@ -127,3 +127,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 ## 2026-11-28 — DeepGTX otimização obrigatória
 - Confirmados 11 buckets contínuos e método histórico para calls contra all-in, com revisão contextual e dados brutos preservados.
 - 52 nós HU mapeados; 26 estudos de realocação; 10 PASS proxy, 14 revisão, dois controles 100%; novo T3o HU 4 BB bloqueado. 2028 classes draft/controle publicadas. Nenhuma mudança executável. [Relatório](DEEPGTX_OPTIMIZATION.md).
+
+## 2026-11-28 — DeepGTX revisão integral
+- Revogado gate por mão ilustrativa; método histórico aplicado uniformemente. Mapas documentais 224 3H + 52 HU, 173 calls avaliados, 29.237 classes, 56 drafts em 163 seções (56.784 checks modelados), 117 pendências. Dados completos locais; auditoria/tokens/seletores remotos. Sem mudança executável. [Relatório](DEEPGTX_OPTIMIZATION.md).
