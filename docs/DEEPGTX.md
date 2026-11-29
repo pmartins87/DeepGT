@@ -47,3 +47,6 @@ Próxima ação: corrigir extração HU 10/12/15/17 e completar mapeamento por n
 
 ## Checkpoint vigente — revisão geométrica V2
 [Relatório, dados e critérios](DEEPGTX_GEOMETRY_V2.md). Revisão delimitada concluída: 280 imagens, 276 nós, 173 calls (81 drafts) + 103 outros nós (54 drafts), total 135 matrizes V2 e 141 lacunas. 418 seções isoladas, 105.951 verificações modeladas, 18.413 células conhecidas e 4.402 desconhecidas. Não misturar automaticamente drafts antigos com V2. Encerrar revisão geral de raster; próximos gates modelo offline de roteamento/fallback e regressão, com revisão localizada somente sob evidência nova. Nenhuma rota baixa ativa. R10Q e scaffold intactos.
+
+## Checkpoint vigente — primeira implementação integrada
+[Implementação e revisão posterior](DEEPGTX_IMPLEMENTATION.md). Decisão: implementar tudo primeiro com dados disponíveis, revisar depois e corrigir pontualmente. DeepGTX é o nome do produto, sem V2. 430 rotas (154 herdadas, 276 novas), 11 buckets, 272 novos nós com dados, 4 sem suporte. 3.338 seções; R10Q congelado, postflop e rotas superiores preservados. X0–X3 implementados estruturalmente; X4 revisão offline e X5 consolidação pendentes.
