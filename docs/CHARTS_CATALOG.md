@@ -65,3 +65,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### DeepGTX — intake e primeira tranche
 [Acervo](ACERVO_CHARTS.md), [auditoria de 280 imagens](../charts/deepgtx/raster_images_audit.csv), [12 raízes, 2028 classes](../charts/deepgtx/root_raster_draft.csv), [auditoria](../charts/deepgtx/root_audit.json), [8 raízes draft isoladas](../charts/deepgtx/ROOTS_DRAFT.txt). 154 charts altas herdadas sem alteração. 276 cenários novos estimados, sem integração. [Gates](DEEPGTX.md).
+
+### DeepGTX — HU baixo
+[52 nós HU e legendas](../charts/deepgtx/HU_LOW_NODE_MAP.json), [26 calls auditados](../charts/deepgtx/HU_CALL_OPTIMIZATION_AUDIT.json), [2028 classes draft/controles](../charts/deepgtx/HU_CALL_OPTIMIZATION_DRAFT.csv). Estado estratégico não homologado; [política](DEEPGTX_OPTIMIZATION.md).
