@@ -34935,8 +34935,6 @@ When IsRiver && HandIsHeadsup && nhandsti = 990 Return 1 Force
 When IsRiver && HandIsHeadsup Return (nhandslo + 0.5*nhandsti)/(990 + 4*nhandshi) Force
 When Others Return f$HandPower/(1 + 4*prlos) Force
 
-
-// DeepGTX scaffold: low-stack buckets only. No lower-stack chart is dispatched before source verification.
 ##f$GT_Stack_17##
 me_re_GTInitialStack > 15 && me_re_GTInitialStack <= 17
 
