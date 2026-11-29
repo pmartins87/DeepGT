@@ -1,3 +1,45 @@
+# DeepGTX — otimização integral dos ranges e checkpoint de 28/11/2026
+
+## Política vigente (substitui critérios específicos do checkpoint anterior)
+O usuário esclareceu que uma mão citada anteriormente era apenas exemplo de uma deficiência geral, não uma exceção estratégica a ser codificada. Nenhuma mão recebe veto, tratamento ou gate individual em função do exemplo. Avaliar todas as 169 classes em cada nó. Manter a metodologia histórica de realocação dos calls contra all-in pelo ranking de equity HU contra mão uniforme e pela massa de call da fonte; preservar as outras ações conforme a fonte. Essa ordenação é proxy experimental, não prova de EV contextual ou de equilíbrio. Frequência agregada é alvo do método, não permissão para inventar alcance. Fonte bruta separada de estimativas e drafts. Reavaliar riscos de modo geral e contextual, sem regra por nome de mão. R10Q congelado; postflop e charts altas intocados; 11 buckets contínuos.
+
+## Mapeamento
+[224 nós 3-handed](../charts/deepgtx/3H_LOW_NODE_MAP.json) e [52 HU](../charts/deepgtx/HU_LOW_NODE_MAP.json): 276 cenários estimados identificados, 4 recapturas excluídas da contagem de cenários. Prefixos ocultos reconstruídos de menus e árvore; 4 BB processado é provisório. Não equivale a prova de roteamento. Ramo HU 4 BB após limp não exibido segundo relato permanece lacuna da fonte.
+
+| Stack | 3-handed | HU | Calls elegíveis |
+|---:|---:|---:|---:|
+| 17 | 30 | 10 | 24 |
+| 15 | 22 | 8 | 18 |
+| 12 | 44 | 8 | 33 |
+| 10 | 32 | 8 | 25 |
+| 8 | 32 | 8 | 25 |
+| 6 | 28 | 4 | 21 |
+| 4 | 18 | 2 | 13 |
+| 2 | 18 | 4 | 14 |
+| Total | 224 | 52 | 173 |
+
+## Estudo de todos os 173 calls
+[Auditoria por nó](../charts/deepgtx/LOW_ALLIN_CALL_AUDIT.csv) · [56 matrizes compactas](../charts/deepgtx/LOW_ALLIN_CALL_DRAFT_TOKENS.csv) · [163 seções de estudo isoladas](../charts/deepgtx/LOW_ALLIN_CALL_DRAFT.txt). 147 3-handed + 26 HU; 29.237 classes avaliadas. Caminho, stack, ID e frequência alvo de todos os 173 conferidos contra os mapas publicados. Ranking histórico 169 classes: charts/optimized_high_stack/ranking_equity_HU.csv, blob eb8a7396409f3b7266db5cb637d85608550b5d37. CSV bruto de raster SHA256 5f9b026c9ae6d432994d8aec23c18d22ddb0d12741c3e3a357f5f940c0c16690. Alocação ordenada no suporte conhecido, duas leituras (32/96 de 2048 amostras; tolerância de cor não-call da etapa anterior), massa de reach aproximada pela fração colorida e multiplicidade; comparação com legenda, teste de conservação de massa, monotonicidade e não regressão no objetivo de ranking em massa igual. Isso não comprova ganho de EV. Critério diagnóstico preexistente: ambas leituras dentro de 0,5 pp, mesmo suporte e diferença de alocação <=5 pp. Não é homologação individual. Nenhum veto por mão.
+
+| Estado | 3-handed | HU | Total |
+|---|---:|---:|---:|
+| P — draft proxy estável | 42 | 10 | 52 |
+| E — endpoint 100% estável no suporte conhecido, não realocar | 3 | 1 | 4 |
+| R — revisão de leitura/estabilidade | 79 | 14 | 93 |
+| U — endpoint com suporte/extração incertos | 16 | 1 | 17 |
+| G — fonte processada/geometria a revisar | 7 | 0 | 7 |
+| Total | 147 | 26 | 173 |
+
+56 seletores offline: 8.854 células resolvidas no modelo, 610 desconhecidas, 52 misturas de fronteira, 56.784 verificações modeladas de partição/limite; readback remoto idêntico, blob 861e73e9213cc69aa46fdb5f2a351655a2c17f18. Nenhuma rota ativa. O valor -1 significa falta de decisão. Tokens em ordem do ranking histórico, C/F puros, ? desconhecido, [n] probabilidade call em milionésimos. Rascunhos anteriores de oito raízes (não-call all-in) preservados. 64 funções seletoras em rascunho no total (8 raízes + 56 calls); não contar como integração.
+
+Pacote local `DeepGTX_estudo_allin_20261128.zip`, SHA256 ba6dd556ab9c0864d01f5c723f573926034412b3bab70767d35dab70176703b0: auditoria, 29.237 linhas de dados por classe, tokens, resumo e script executado. ZIP íntegro. Dados por classe completos e script ainda não publicados remotamente neste checkpoint; mapa, auditoria, tokens e funções publicados. Originais binários também pendentes de publicação. A auditoria HU anterior foi marcada como histórica; status atual no arquivo unificado.
+
+## Próximo passo e critério de parada
+X1 mapeamento documental completo, mas extração ainda parcial: fazer uma rodada delimitada de melhoria raster em lote para R/U/G (117 casos), verificando cores, altura de reach, geometria e legendas; separar casos realmente não identificáveis, sem insistência infinita nem ajuste artificial para bater a legenda. Revisar 103 nós de outros tipos de ação e as 12 raízes previamente estudadas, evitar duplicação. X2 gerar seletores faltantes somente a partir de dados suficientes. X3 integrar em simulador offline com roteamento e fallback herdados; X4 preservar regressão >17 e postflop, parser/replay e medição de cobertura. A falta de dados é fallback legítimo; não alterar fold válido. Scaffold e parent continuam intactos. Sem promoção operacional.
+
+---
+
+## Histórico anterior (superado na política e nos totais)
 # DeepGTX — política de otimização e revisão HU (28/11/2026)
 Decisão explícita: todas as charts novas devem passar pela avaliação de otimização, aplicando o método histórico de calls contra all-in quando elegível. R10Q congelado, 154 charts acima de 17 BB e postflop preservados. Não inserir legado em stacks ímpares: os 11 intervalos contínuos existentes cobrem todos os stacks positivos; 1→2, 3→4, 5→6, 7→8, 9→10. Fallback apenas por falta de nó/célula confiável ou contexto inválido, não por stack ímpar.
 
