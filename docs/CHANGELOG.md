@@ -137,3 +137,7 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 ## 2026-11-28 — DeepGTX primeira implementação integrada
 - Aproveitados todos os dados já disponíveis; 276 rotas e seletores baixos adicionados, 154 altos preservados. 430 rotas, 11 buckets, 3.338 seções. 135 matrizes estáveis preliminarmente, 137 provisórias, 4 sem suporte.
 - Ordem de trabalho revisada por instrução explícita: implementação primeiro, revisão posterior e correções pontuais. Nome único DeepGTX. [Relatório](DEEPGTX_IMPLEMENTATION.md).
+
+## 2026-11-29 — DeepGTX X4-01 (somente offline)
+- Corrigido despacho dos nós baixos para check quando o seletor retorna fold sem preço a pagar; nove rotas afetadas no modelo. Sem alteração de matrizes, postflop, R10Q ou charts altas.
+- Código: `217f337c0f96373438eb1911f47f87b336a31e10`, blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`. [Evidência e limitações](DEEPGTX_IMPLEMENTATION.md).
