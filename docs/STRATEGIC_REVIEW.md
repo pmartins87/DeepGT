@@ -50,3 +50,6 @@ Stage 1 R10m acima de 17 BB: 93 calls candidatos pelo ranking HU absoluto; vers�
 
 ## R10Q — candidato offline (2026-11-28)
 R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [especificação, testes e gates](DEEPGT_R10Q.md). Blob 857049402c7560909bc6dc193fc25d2a3dd96008; parent e14cda316d775b536acd449ee6a0a643602dbd50. Microbets flop/turn/river HU e 3-way, proxy HandPower k=5 e preço <=20%; nuts river com prova exata; flush/FD relativo. 3.483 verificações aritméticas e diff estático, sem homologação nativa. Não promover. Próximo gate: parser/replay offline, verificar PrWin/empates, nuts, fronteiras de preço, contribuição de flush e regressão. Roadmap anterior permanece.
+
+## DeepGTX — decisão vinculante nesta branch
+Avaliar otimização em todos os buckets, reaplicar ranking HU absoluto e massa de call original nos calls contra all-in quando suportado; não modificar o R10Q ou as charts altas herdadas. Novo caso T3o introduzido pelo ranking em HU 4 BB bloqueado para revisão contextual; não banir mão em toda geometria de pote indiscriminadamente. [Critérios, conflito e auditoria](DEEPGTX_OPTIMIZATION.md). Sem promoção.
