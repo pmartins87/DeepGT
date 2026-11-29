@@ -123,3 +123,7 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 ## 2026-11-28 — DeepGTX independente
 - Fork lógico de R10Q exato em branch deepgtx, sem alterar parent. Scaffold com oito helpers baixos e f$GT_StackBucket; 26 fronteiras modeladas PASS; 2476/2477 seções herdadas idênticas.
 - Evidência raster dos 280 arquivos recentes; 12 raízes comparadas; 63 seções draft isoladas para 8 raízes, 4980 checks modelados. 4 raízes HU em revisão. Nenhuma nova rota ativa. [Escopo e gates](DEEPGTX.md).
+
+## 2026-11-28 — DeepGTX otimização obrigatória
+- Confirmados 11 buckets contínuos e método histórico para calls contra all-in, com revisão contextual e dados brutos preservados.
+- 52 nós HU mapeados; 26 estudos de realocação; 10 PASS proxy, 14 revisão, dois controles 100%; novo T3o HU 4 BB bloqueado. 2028 classes draft/controle publicadas. Nenhuma mudança executável. [Relatório](DEEPGTX_OPTIMIZATION.md).
