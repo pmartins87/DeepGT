@@ -91,3 +91,6 @@ Normalização exclusivamente offline nos nós novos: fold explícito com Amount
 
 ### DeepGTX — X4-03 (2026-11-29)
 Revisão localizada de classificadores concluída no modelo: 67 guardas alteradas apenas em f$GTX_LowChartNode; seis novos históricos sem homólogo alto permanecem exatos. Candidato offline blob `0cc568f0e5d5904863529e1ee07d3d55626b40f2`; 276 estados canônicos, 284 perturbações e 201 controles de histórico, sem colisão no modelo. Preservados R10Q, charts, ações e postflop. X4-04 assimetria/ante; parser/replay nativo pendente. [Evidência](DEEPGTX_IMPLEMENTATION.md).
+
+### DeepGTX — X4-04 (2026-11-29)
+Auditoria estática de stack/ante concluída: 276 estados nominais, 1552 perturbações assimétricas, 552 variantes de ante; 111 falhas no limiar de shove e 70 calls parciais fora da igualdade no modelo. Preservar ES/snapshot e ante aproximado autorizados, sem relaxar histórico ou criar charts de potes laterais. Código permanece `0cc568f0e5d5904863529e1ee07d3d55626b40f2`; validação nativa pendente. X4-05 histórico, contadores e RNG. [Evidência](DEEPGTX_IMPLEMENTATION.md).
