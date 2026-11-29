@@ -53,3 +53,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ## DeepGTX — decisão vinculante nesta branch
 Avaliar otimização em todos os buckets, reaplicar ranking HU absoluto e massa de call original nos calls contra all-in quando suportado; não modificar o R10Q ou as charts altas herdadas. Novo caso T3o introduzido pelo ranking em HU 4 BB bloqueado para revisão contextual; não banir mão em toda geometria de pote indiscriminadamente. [Critérios, conflito e auditoria](DEEPGTX_OPTIMIZATION.md). Sem promoção.
+
+## DeepGTX — esclarecimento vigente
+A mão citada pelo usuário era exemplo de uma deficiência geral, não regra de veto. Revogar gate específico anterior; aplicar o método histórico a todos os calls elegíveis, avaliando todas as classes sem exceções nominativas. Fonte bruta e ranking experimental preservados; sem prova de EV. [Política e estudo integral](DEEPGTX_OPTIMIZATION.md).
