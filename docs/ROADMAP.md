@@ -109,3 +109,6 @@ Ver gates X0–X5 e critérios de parada em [DEEPGTX.md](DEEPGTX.md). X0 PASS es
 
 ### DeepGTX — revisão de otimização
 X1: 52 HU mapeados, 26 calls avaliados; X2: 12 casos diagnósticos publicados, 14 aguardam revisão, T3o introduzido em 4 BB bloqueia proposta local. Gates de integração inalterados; revisar HU pendentes e 224 cenários 3-handed estimados. [Evidência](DEEPGTX_OPTIMIZATION.md).
+
+### DeepGTX — checkpoint atual
+X1 mapeamento: 276/276 estimados (224 3H + 52 HU); 173 calls em estudo, 56 drafts estáveis no proxy e 117 em revisão. X2 parcial: 56 seletores de call + 8 raízes isolados. Uma rodada de correção delimitada para R/U/G e revisão dos demais 103 nós; não perseguir exemplo individual. X3 integração offline, X4 regressão/parser/replay, X5 consolidação pendentes. [Relatório vigente](DEEPGTX_OPTIMIZATION.md).
