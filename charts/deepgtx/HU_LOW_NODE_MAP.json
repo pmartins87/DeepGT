@@ -1,0 +1,1032 @@
+{
+  "date": "2026-11-28",
+  "source": "visual review of all low-stack HU menu crops; action legends rounded by application",
+  "ranking_blob": "eb8a7396409f3b7266db5cb637d85608550b5d37",
+  "distinct_nodes": 52,
+  "captures": 53,
+  "call_vs_allin_nodes": 26,
+  "missing": [
+    {
+      "stack": 4,
+      "sequence": "SB limp",
+      "hero": "BB",
+      "status": "SOURCE_NOT_DISPLAYED_USER_REPORT"
+    },
+    {
+      "stack": 4,
+      "sequence": "SB limp → BB shove 4",
+      "hero": "SB",
+      "status": "CONDITIONAL_ON_MISSING_PARENT"
+    }
+  ],
+  "rows": [
+    {
+      "intake_id": "I20261128-031",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192147_GTO Ranges+.jpg",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": 2,
+      "legend_pct": {
+        "fold": 6.33,
+        "call_check_limp": 63.49,
+        "raise": 28.25,
+        "shove": 1.89
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-032",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192152_GTO Ranges+.jpg",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": 2.5,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 61.07,
+        "raise": 16.75,
+        "shove": 22.09
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-033",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192158_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5",
+      "hero": "SB",
+      "call_increment_bb": 1.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 35.7,
+        "call_check_limp": 56.5,
+        "raise": 0,
+        "shove": 7.76
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-034",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192206_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5 → SB shove 17",
+      "hero": "BB",
+      "call_increment_bb": 14.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 64.52,
+        "call_check_limp": 35.47,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-035",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192215_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB shove 17",
+      "hero": "SB",
+      "call_increment_bb": 16,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 80.87,
+        "call_check_limp": 19.12,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-036",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192224_GTO Ranges+.jpg",
+      "sequence": "SB raise 2",
+      "hero": "BB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": 6,
+      "legend_pct": {
+        "fold": 17.21,
+        "call_check_limp": 56.12,
+        "raise": 7.66,
+        "shove": 18.94
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-037",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192228_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB raise 6",
+      "hero": "SB",
+      "call_increment_bb": 4,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 59.53,
+        "call_check_limp": 11.57,
+        "raise": 0,
+        "shove": 28.87
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-038",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192234_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB raise 6 → SB shove 17",
+      "hero": "BB",
+      "call_increment_bb": 11,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 23.01,
+        "call_check_limp": 76.98,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-039",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192240_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB shove 17",
+      "hero": "SB",
+      "call_increment_bb": 15,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 65.01,
+        "call_check_limp": 34.98,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-040",
+      "stack": 17,
+      "scope": "HU",
+      "path": "sources/17bb/intake/HU/Screenshot_20261128_192245_GTO Ranges+.jpg",
+      "sequence": "SB shove 17",
+      "hero": "BB",
+      "call_increment_bb": 16,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 76.29,
+        "call_check_limp": 23.7,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-063",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193422_GTO Ranges+.jpg",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": 2,
+      "legend_pct": {
+        "fold": 7.51,
+        "call_check_limp": 63.23,
+        "raise": 24.21,
+        "shove": 5.04
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-064",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193447_GTO Ranges+.jpg",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": 2.5,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 60.16,
+        "raise": 15.58,
+        "shove": 24.2
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-065",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193452_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5",
+      "hero": "SB",
+      "call_increment_bb": 1.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 36.3,
+        "call_check_limp": 54.89,
+        "raise": 0,
+        "shove": 8.79
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-066",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193458_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5 → SB shove 15",
+      "hero": "BB",
+      "call_increment_bb": 12.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 60.53,
+        "call_check_limp": 39.46,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-067",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193506_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB shove 15",
+      "hero": "SB",
+      "call_increment_bb": 14,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 78.36,
+        "call_check_limp": 21.63,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-068",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193512_GTO Ranges+.jpg",
+      "sequence": "SB raise 2",
+      "hero": "BB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 18.89,
+        "call_check_limp": 53.04,
+        "raise": 0,
+        "shove": 28.04
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-069",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193517_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB shove 15",
+      "hero": "SB",
+      "call_increment_bb": 13,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 62.72,
+        "call_check_limp": 37.28,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-070",
+      "stack": 15,
+      "scope": "HU",
+      "path": "sources/15bb/intake/HU/Screenshot_20261128_193524_GTO Ranges+.jpg",
+      "sequence": "SB shove 15",
+      "hero": "BB",
+      "call_increment_bb": 14,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 74.42,
+        "call_check_limp": 25.58,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-115",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195532_GTO Ranges+.jpg",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": 2,
+      "legend_pct": {
+        "fold": 9.93,
+        "call_check_limp": 68.56,
+        "raise": 10.08,
+        "shove": 11.4
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-116",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195539_GTO Ranges+.jpg",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": 2.5,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 56.88,
+        "raise": 15.82,
+        "shove": 27.25
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-117",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195550_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5",
+      "hero": "SB",
+      "call_increment_bb": 1.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 37.22,
+        "call_check_limp": 52.2,
+        "raise": 0,
+        "shove": 10.54
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-118",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195625_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5 → SB shove 12",
+      "hero": "BB",
+      "call_increment_bb": 9.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 52.91,
+        "call_check_limp": 47.09,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-119",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195634_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB shove 12",
+      "hero": "SB",
+      "call_increment_bb": 11,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 74.53,
+        "call_check_limp": 25.47,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-120",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195642_GTO Ranges+.jpg",
+      "sequence": "SB raise 2",
+      "hero": "BB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 18.84,
+        "call_check_limp": 49.07,
+        "raise": 0,
+        "shove": 32.07
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-121",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195648_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB shove 12",
+      "hero": "SB",
+      "call_increment_bb": 10,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 54.21,
+        "call_check_limp": 45.79,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-122",
+      "stack": 12,
+      "scope": "HU",
+      "path": "sources/12bb/intake/HU/Screenshot_20261128_195655_GTO Ranges+.jpg",
+      "sequence": "SB shove 12",
+      "hero": "BB",
+      "call_increment_bb": 11,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 69.09,
+        "call_check_limp": 30.91,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-153",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200817_GTO Ranges+.jpg",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": 2,
+      "legend_pct": {
+        "fold": 15.37,
+        "call_check_limp": 56.79,
+        "raise": 3.59,
+        "shove": 24.17
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-154",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200825_GTO Ranges+.jpg",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": 2.5,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 53.46,
+        "raise": 17.06,
+        "shove": 29.41
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-155",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200830_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5",
+      "hero": "SB",
+      "call_increment_bb": 1.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 38.46,
+        "call_check_limp": 48.77,
+        "raise": 0,
+        "shove": 12.72
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-156",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200834_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5 → SB shove 10",
+      "hero": "BB",
+      "call_increment_bb": 7.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 44.06,
+        "call_check_limp": 55.93,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-157",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200838_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB shove 10",
+      "hero": "SB",
+      "call_increment_bb": 9,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 71.05,
+        "call_check_limp": 28.94,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-158",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200844_GTO Ranges+.jpg",
+      "sequence": "SB raise 2",
+      "hero": "BB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 20.41,
+        "call_check_limp": 44.19,
+        "raise": 0,
+        "shove": 35.33
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-159",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200849_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB shove 10",
+      "hero": "SB",
+      "call_increment_bb": 8,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 45.84,
+        "call_check_limp": 54.16,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-160",
+      "stack": 10,
+      "scope": "HU",
+      "path": "sources/10bb/intake/HU/Screenshot_20261128_200853_GTO Ranges+.jpg",
+      "sequence": "SB shove 10",
+      "hero": "BB",
+      "call_increment_bb": 9,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 64.14,
+        "call_check_limp": 35.85,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-193",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202139_GTO Ranges+.jpg",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": 2,
+      "legend_pct": {
+        "fold": 23.9,
+        "call_check_limp": 31,
+        "raise": 0.38,
+        "shove": 44.68
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-194",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202147_GTO Ranges+.jpg",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": 2.5,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 49.08,
+        "raise": 19.35,
+        "shove": 31.53
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-195",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202152_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5",
+      "hero": "SB",
+      "call_increment_bb": 1.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 37.62,
+        "call_check_limp": 46.11,
+        "raise": 0,
+        "shove": 16.25
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-196",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202157_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB raise 2.5 → SB shove 8",
+      "hero": "BB",
+      "call_increment_bb": 5.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 34.07,
+        "call_check_limp": 65.94,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-197",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202205_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB shove 8",
+      "hero": "SB",
+      "call_increment_bb": 7,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 67.77,
+        "call_check_limp": 32.23,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-198",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202211_GTO Ranges+.jpg",
+      "sequence": "SB raise 2",
+      "hero": "BB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 28.22,
+        "call_check_limp": 30.99,
+        "raise": 0,
+        "shove": 40.78
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-199",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202215_GTO Ranges+.jpg",
+      "sequence": "SB raise 2 → BB shove 8",
+      "hero": "SB",
+      "call_increment_bb": 6,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 31.85,
+        "call_check_limp": 68.15,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-200",
+      "stack": 8,
+      "scope": "HU",
+      "path": "sources/8bb/intake/HU/Screenshot_20261128_202223_GTO Ranges+.jpg",
+      "sequence": "SB shove 8",
+      "hero": "BB",
+      "call_increment_bb": 7,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 55.88,
+        "call_check_limp": 44.13,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-265",
+      "stack": 6,
+      "scope": "HU",
+      "path": "sources/6bb/intake/HU/Screenshot_20261128_205002_GTO Ranges+.jpg",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 26.35,
+        "call_check_limp": 13.99,
+        "raise": 0,
+        "shove": 59.66
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-266",
+      "stack": 6,
+      "scope": "HU",
+      "path": "sources/6bb/intake/HU/Screenshot_20261128_205012_GTO Ranges+.jpg",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 53.62,
+        "raise": 0,
+        "shove": 46.36
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-267",
+      "stack": 6,
+      "scope": "HU",
+      "path": "sources/6bb/intake/HU/Screenshot_20261128_205016_GTO Ranges+.jpg",
+      "sequence": "SB limp → BB shove 6",
+      "hero": "SB",
+      "call_increment_bb": 5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 64.95,
+        "call_check_limp": 35.06,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-268",
+      "stack": 6,
+      "scope": "HU",
+      "path": "sources/6bb/intake/HU/Screenshot_20261128_205022_GTO Ranges+.jpg",
+      "sequence": "SB shove 6",
+      "hero": "BB",
+      "call_increment_bb": 5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 44.71,
+        "call_check_limp": 55.29,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-269",
+      "stack": 4,
+      "scope": "HU",
+      "path": "sources/4bb/intake/HU/Screenshot_20261128_205338_GTO Ranges+.webp",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 26.1,
+        "call_check_limp": 0.03,
+        "raise": 0,
+        "shove": 73.86
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-270",
+      "stack": 4,
+      "scope": "HU",
+      "path": "sources/4bb/intake/HU/Screenshot_20261128_205344_GTO Ranges+.webp",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 26.1,
+        "call_check_limp": 0.03,
+        "raise": 0,
+        "shove": 73.86
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "duplicate_scenario_of": "I20261128-269",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-271",
+      "stack": 4,
+      "scope": "HU",
+      "path": "sources/4bb/intake/HU/Screenshot_20261128_205412_GTO Ranges+.webp",
+      "sequence": "SB shove 4",
+      "hero": "BB",
+      "call_increment_bb": 3,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 25.95,
+        "call_check_limp": 74.06,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-272",
+      "stack": 2,
+      "scope": "HU",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205452_GTO Ranges+.webp",
+      "sequence": "Pote não aberto",
+      "hero": "SB",
+      "call_increment_bb": 0.5,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 10.44,
+        "call_check_limp": 0.83,
+        "raise": 0,
+        "shove": 88.73
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-273",
+      "stack": 2,
+      "scope": "HU",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205459_GTO Ranges+.webp",
+      "sequence": "SB limp",
+      "hero": "BB",
+      "call_increment_bb": 0,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 5.63,
+        "raise": 0,
+        "shove": 94.35
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "KEEP_SOURCE_UNLESS_EVIDENCE",
+      "notes": null
+    },
+    {
+      "intake_id": "I20261128-274",
+      "stack": 2,
+      "scope": "HU",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205510_GTO Ranges+.webp",
+      "sequence": "SB limp → BB shove 2",
+      "hero": "SB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 100,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": "100% aggregate is not proof of support for gray cells."
+    },
+    {
+      "intake_id": "I20261128-275",
+      "stack": 2,
+      "scope": "HU",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205518_GTO Ranges+.webp",
+      "sequence": "SB shove 2",
+      "hero": "BB",
+      "call_increment_bb": 1,
+      "normal_raise_total_bb": null,
+      "legend_pct": {
+        "fold": 0,
+        "call_check_limp": 100,
+        "raise": 0,
+        "shove": 0
+      },
+      "history_status": "VISUALLY_REVIEWED_HU_MENU",
+      "optimization_eligibility": "CALL_VS_ALLIN_BINARY",
+      "notes": "100% aggregate is not proof of support for gray cells."
+    }
+  ]
+}
