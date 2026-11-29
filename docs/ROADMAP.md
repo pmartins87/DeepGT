@@ -121,3 +121,6 @@ Implementar integralmente primeiro, depois revisar e corrigir pontualmente. X0�
 
 ### DeepGTX — revisão X4 iniciada (2026-11-29)
 X0–X3 mantidos estruturalmente concluídos; X4-01 fold gratuito corrigido e regressão de seletores modelada PASS (nove nós). X4 ainda aberto: revisar classificação de sizing adversário, estados fora da árvore, contadores, histórico e gates nativos. X5 pendente. [Relatório](DEEPGTX_IMPLEMENTATION.md). Nenhum teste de mesa real.
+
+### DeepGTX — X4-02 (2026-11-29)
+Inventário de sizing concluído: 61/276 rotas baixas com igualdade numérica de contribuição adversária, 72 com igualdade própria (11 em ambas). Diff R10Q confirmado: 2472/2477 seções intactas, 5 modificadas, 861 novas, nenhuma removida; 26/26 fronteiras modeladas, ASCII. Código permanece no blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`. Próximo subgate: revisão localizada por família de sizing/histórico, sem generalização indiscriminada; gates nativos e X5 pendentes. [Evidência](DEEPGTX_IMPLEMENTATION.md).
