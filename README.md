@@ -34,3 +34,6 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 
 ## DeepGT R10Q — candidato offline (28/11/2026)
 [R10Q](src/DeepGT_R10Q_OFFLINE.txt) · [Especificação, testes e gates](docs/DEEPGT_R10Q.md). R10P permanece congelada. Não homologado; parser/replay offline e demais gates pendentes.
+
+## DeepGTX — variante independente (checkpoint vigente)
+[**DeepGTX: escopo, status, roadmap e gates**](docs/DEEPGTX.md) · [Scaffold offline](src/DeepGTX_OFFLINE.txt) · [Acervo](docs/ACERVO_CHARTS.md) · [Auditoria de imagens](charts/deepgtx/raster_images_audit.csv) · [Rascunho de raízes](charts/deepgtx/ROOTS_DRAFT.txt). Parent R10Q congelado. O scaffold implementa 11 buckets, mas ainda usa fallback nos stacks baixos; não é candidato integrado final. 280 imagens recentes processadas como evidência, 12 raízes estimadas, oito rascunhos isolados. Não promover.
