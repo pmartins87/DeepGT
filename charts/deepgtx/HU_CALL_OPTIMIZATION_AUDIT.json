@@ -22,7 +22,8 @@
       "raw_T3o_call": 0.086957,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-035",
@@ -37,7 +38,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-038",
@@ -52,7 +54,8 @@
       "raw_T3o_call": 0.059701,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-039",
@@ -67,7 +70,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-040",
@@ -82,7 +86,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-066",
@@ -97,7 +102,8 @@
       "raw_T3o_call": 0.16,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-067",
@@ -112,7 +118,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-069",
@@ -127,7 +134,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-070",
@@ -142,7 +150,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-118",
@@ -157,7 +166,8 @@
       "raw_T3o_call": 0.023256,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-119",
@@ -172,7 +182,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-121",
@@ -187,7 +198,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-122",
@@ -202,7 +214,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-156",
@@ -217,7 +230,8 @@
       "raw_T3o_call": 0.023256,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-157",
@@ -232,7 +246,8 @@
       "raw_T3o_call": 0.016575,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-159",
@@ -247,7 +262,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-160",
@@ -262,7 +278,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-196",
@@ -277,7 +294,8 @@
       "raw_T3o_call": 0.036697,
       "draft_T3o_call": 0,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-197",
@@ -292,7 +310,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-199",
@@ -307,7 +326,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-200",
@@ -322,7 +342,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-267",
@@ -337,7 +358,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "REVIEW_REQUIRED",
-      "strategic_status": "REVIEW_REQUIRED"
+      "strategic_status": "REVIEW_REQUIRED",
+      "historical_strategic_status": "REVIEW_REQUIRED"
     },
     {
       "id": "I20261128-268",
@@ -352,7 +374,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "DRAFT_ONLY"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "DRAFT_ONLY"
     },
     {
       "id": "I20261128-271",
@@ -367,7 +390,8 @@
       "raw_T3o_call": 0,
       "draft_T3o_call": 0.38211,
       "proxy_status": "DRAFT_PROXY_PASS",
-      "strategic_status": "BLOCKED_NEW_T3O_CALL_CONFLICT"
+      "strategic_status": "DRAFT_ONLY",
+      "historical_strategic_status": "BLOCKED_NEW_T3O_CALL_CONFLICT"
     },
     {
       "id": "I20261128-274",
@@ -382,7 +406,8 @@
       "raw_T3o_call": null,
       "draft_T3o_call": null,
       "proxy_status": "NO_REALLOCATION_100PCT_SOURCE",
-      "strategic_status": "REVIEW_UNKNOWN_SUPPORT"
+      "strategic_status": "ENDPOINT_SUPPORT_REVIEW",
+      "historical_strategic_status": "REVIEW_UNKNOWN_SUPPORT"
     },
     {
       "id": "I20261128-275",
@@ -397,7 +422,21 @@
       "raw_T3o_call": 1,
       "draft_T3o_call": 1,
       "proxy_status": "NO_REALLOCATION_100PCT_SOURCE",
-      "strategic_status": "SOURCE_ALL_CALL_CONTEXT_NO_REALLOCATION"
+      "strategic_status": "SOURCE_ENDPOINT_DRAFT_ONLY",
+      "historical_strategic_status": "SOURCE_ALL_CALL_CONTEXT_NO_REALLOCATION"
     }
-  ]
+  ],
+  "current_policy": "No individual hand veto; apply uniform all-class ranking and source confidence criteria. Historical named-hand fields retained for provenance only; do not use as gates.",
+  "superseded_by": "LOW_ALLIN_CALL_AUDIT.csv",
+  "proxy_status_counts_historical": {
+    "DRAFT_PROXY_PASS": 10,
+    "REVIEW_REQUIRED": 14,
+    "NO_REALLOCATION_100PCT_SOURCE": 2
+  },
+  "current_status_counts": {
+    "REVIEW_REQUIRED": 14,
+    "DRAFT_ONLY": 10,
+    "ENDPOINT_SUPPORT_REVIEW": 1,
+    "SOURCE_ENDPOINT_DRAFT_ONLY": 1
+  }
 }
