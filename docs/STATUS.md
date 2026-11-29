@@ -151,3 +151,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ### DeepGTX — checkpoint atual de todos os buckets baixos
 276 nós mapeados documentalmente; 173 calls avaliados (29.237 classes), 56 drafts (52 P, 4 E), 117 revisão (93 R, 17 U, 7 G). 163 seções de estudo, 56.784 checks modelados. Exemplo de mão não é regra; gate anterior revogado. 64 seletores draft incluindo raízes anteriores. Zero novas rotas ativas; scaffold e R10Q intactos. [Relatório vigente](DEEPGTX_OPTIMIZATION.md).
+
+## Checkpoint vigente — revisão geométrica V2
+[Relatório, dados e critérios](DEEPGTX_GEOMETRY_V2.md). Revisão delimitada concluída: 280 imagens, 276 nós, 173 calls (81 drafts) + 103 outros nós (54 drafts), total 135 matrizes V2 e 141 lacunas. 418 seções isoladas, 105.951 verificações modeladas, 18.413 células conhecidas e 4.402 desconhecidas. Não misturar automaticamente drafts antigos com V2. Encerrar revisão geral de raster; próximos gates modelo offline de roteamento/fallback e regressão, com revisão localizada somente sob evidência nova. Nenhuma rota baixa ativa. R10Q e scaffold intactos.
