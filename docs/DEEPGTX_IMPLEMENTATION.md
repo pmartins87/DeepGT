@@ -1,0 +1,32 @@
+# DeepGTX — primeira implementação integrada (28/11/2026)
+
+## Decisão vigente do usuário
+Construir primeiro toda a estratégia com os dados disponíveis; depois revisar o comportamento integrado e corrigir pontualmente. Repetir a metodologia histórica dos stacks altos nos inferiores. O produto se chama **DeepGTX**, sem sufixo de versão. Nomes V1/V2 nos artefatos históricos de extração são identificadores internos de proveniência, não versões do produto. R10Q congelado; postflop, charts superiores e fallback herdados; 11 buckets contínuos. Nenhuma exceção por mão.
+
+## Implementação
+- Código: [DeepGTX_OFFLINE.txt](../src/DeepGTX_OFFLINE.txt), commit `bf462f3a7e6b7d0ef3ffd3dfba9d4ecafafe4612`, blob `a0c5c2b160a3cbcbe538d39ac87e7514d98de983`.
+- Parent R10Q congelado: blob `857049402c7560909bc6dc193fc25d2a3dd96008`.
+- 154 rotas superiores preservadas; 276 novas rotas numeradas 155–430. Total 430. 31 sizings normais adicionais, inferidos de filhos explícitos na árvore.
+- [Matrizes de todos os nós baixos](../charts/deepgtx/LOW_MATRIX_TOKENS.csv): 135 estáveis preliminarmente, 137 provisórias com suporte legível, 4 sem suporte legível. 30.813 classes com dados, 15.831 desconhecidas. 169 classes por matriz. 173 calls contra all-in seguem ranking histórico com massa alvo da legenda no suporte observado; demais 103 nós preservam a estimativa de ações da fonte. Dados provisórios são aproveitados na primeira implementação, não homologados. Cinza/desconhecido continua retornando -1, nunca convertido em fold.
+- [Manifesto de implementação e confiança](../charts/deepgtx/LOW_IMPLEMENTATION_MANIFEST.json), [manifesto das rotas](../charts/deepgtx/LOW_ROUTE_MANIFEST.json). Quatro nós sem suporte (I20261128-226, 276, 277, 279) têm rota e seletor, mas nenhum resultado GTO identificável: fallback. HU 4 BB após limp continua não exibido na fonte, e eventual continuação permanece indisponível.
+- Roteador baixo usa snapshot, RNG por decisão, origem, posição, índice, nó anterior, ação própria, número de raises, último agressor e geometria herdados. Para novos nós, provas de contribuição normal e all-in explicitadas; tamanhos normais da fonte, sem extrapolação automática. Ação não identificável, sizing ilegal ou estado fora da árvore retorna ao fallback existente. Não promete cobertura universal de stacks desiguais, antes ou históricos não observados.
+- 3.338 seções únicas. Comparado ao R10Q: 2.473/2.477 seções herdadas textualmente idênticas; quatro alteradas exclusivamente na infraestrutura preflop (f$GT_StackBucket, f$GT_ChartNode, f$GT_RoutedActionRaw, f$GT_RaiseSize); 861 adicionadas, zero removidas. Todas as 154 regras/seletores altos e seus sizings verificados intactos, callbacks e postflop intactos. Em relação ao scaffold: 853 novas seções, três funções de despacho alteradas.
+- Verificação estática/modelada: 633 verificações de prefixos, unicidade das 276 assinaturas canônicas, 73.622 verificações de partição das matrizes e 220.927 verificações modeladas de seleção nas fronteiras. ASCII, referências locais novas, integridade e readback remoto conferidos. Nenhum teste nativo/parser/replay executado; cobertura em execução, compatibilidade dos símbolos e correção estratégica das estimativas ainda não verificadas. Não confundir implementação estrutural com homologação.
+
+| Stack BB | Total de rotas | Com dados em ao menos uma célula |
+|---:|---:|---:|
+| 25 | 56 | 56 herdadas |
+| 23 | 56 | 56 herdadas |
+| 20 | 42 | 42 herdadas |
+| 17 | 40 | 40 |
+| 15 | 30 | 30 |
+| 12 | 52 | 52 |
+| 10 | 40 | 40 |
+| 8 | 40 | 40 |
+| 6 | 32 | 32 |
+| 4 | 20 | 16 |
+| 2 | 22 | 22 |
+| Total | 430 | 426 |
+
+## Próximas etapas
+X0–X3: primeira implementação estrutural concluída, com ressalvas de fonte e sem homologação. X4: revisão pós-implementação em ambiente offline autorizado, parser, replay e comparação com árvore original, foco em colisões/off-tree, semântica dos callbacks, legalidade de sizings, cobertura e diferenças pontuais de frequência. X5: consolidar após correções necessárias. Não repetir extração geral sem causa demonstrada; não criar outra versão do produto a cada checkpoint. Arquivo das imagens originais no GitHub e dados brutos completos continuam pendentes. Uso em mesas reais não homologado.
