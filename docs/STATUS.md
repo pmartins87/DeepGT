@@ -157,3 +157,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ## DeepGTX — estado vigente
 Primeira implementação integrada publicada: 430 rotas, 11 buckets, 3.338 seções, 272 novos nós com dados, 4 sem suporte. 220.927 verificações modeladas de seletores. R10Q congelado, postflop e 154 rotas altas preservados. [Relatório vigente](DEEPGTX_IMPLEMENTATION.md). Parser/replay offline e correções pontuais pendentes.
+
+## DeepGTX — 2026-11-29 (branch deepgtx)
+Código candidato offline atual: blob `9ee1ec9d24bdf169abf4e4f5b4aa8bbce612b280`, commit `217f337c0f96373438eb1911f47f87b336a31e10`. 430 rotas, 11 buckets, 3.338 seções. X4 em andamento: normalização de fold gratuito nos nós baixos corrigida, regressão modelada PASS, ainda sem parser/replay nativo. [Evidência](DEEPGTX_IMPLEMENTATION.md).
