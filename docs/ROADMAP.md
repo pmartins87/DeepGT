@@ -100,3 +100,6 @@ Universalização upstream concluída como candidata offline R10p UNIV01; [audit
 
 ### R10p-01 — checkpoint de integração
 Rebase autorizado concluído; diff estático de herança e overlay PASS. R10p UNIV01 é a base da nova candidata; R10o-01 congelado. Próximo gate: parser/replay offline, fixtures de preço/ante/posições, stack inicial e medição de cobertura. [Relatório](DEEPGT_R10P_01.md).
+
+### 2026-11-28 — trilha documental independente
+[Acervo](ACERVO_CHARTS.md): completar upload de originais, capturas 6/4/2 e mapeamento dos novos lotes. Critério de saída documental: originais verificáveis por SHA-256, histórico e topologia por nó, registro e painel sincronizados. Não é gate de promoção ou mudança do escopo estratégico vigente.
