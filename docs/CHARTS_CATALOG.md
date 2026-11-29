@@ -65,3 +65,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### Acervo de 17/15/12/10/8/4/2 BB — 2026-11-28
 [Inventário documental](ACERVO_CHARTS.md) · [registro individual](../charts/INTAKE_REGISTRY_20261128.json). 236 imagens recentes identificadas por caminho/lote, separadas das 154 charts históricas mapeadas por nó. Sem numeração estratégica nova enquanto históricos não forem resolvidos. Binários e manifesto individual prontos no pacote local, upload pendente. Não são frequências extraídas ou charts homologadas. Escopo atual >17 BB não se altera.
+
+### Complemento 6 BB e HU 2/4 BB
+39 arquivos novos registrados no intake; 6 BB 28 3-handed + 4 HU; HU 2 BB 4 nós; HU 4 BB 2 nós e uma captura repetida da raiz. Ramo após limp HU 4 indisponível conforme relato, não preencher artificialmente. [Acervo e pendências](ACERVO_CHARTS.md). 429 imagens históricas, 428 cenários estimados. Sem promoção ou alteração das frequências.
