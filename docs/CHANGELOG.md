@@ -120,3 +120,6 @@ DeepGT R10p-01 offline, explicitly authorized 2026-11-28. Exact R10p UNIV01 base
 ## 2026-11-28 — acervo documental separado do release
 - Criados ACERVO_CHARTS.md e INTAKE_REGISTRY_20261128.json com 236 entradas individuais, proveniência dos lotes e lacunas. 272 arquivos preservados no pacote local; publicação binária ainda pendente.
 - 154 nós históricos e escopo R10p-01 preservados. Sem alteração estratégica, gate ou numeração dos prints anteriores.
+
+## 2026-11-28 — complemento documental 6 BB e HU 2/4 BB
+- 39 imagens adicionadas ao intake, com hashes e históricos; uma captura repetida da raiz 4 BB. 6 BB e HU 2 BB sem lacunas identificadas; ramo limp HU 4 indisponível conforme relato. Binários pendentes. Nenhuma mudança estratégica.
