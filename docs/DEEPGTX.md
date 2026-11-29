@@ -50,3 +50,6 @@ Próxima ação: corrigir extração HU 10/12/15/17 e completar mapeamento por n
 
 ## Checkpoint vigente — primeira implementação integrada
 [Implementação e revisão posterior](DEEPGTX_IMPLEMENTATION.md). Decisão: implementar tudo primeiro com dados disponíveis, revisar depois e corrigir pontualmente. DeepGTX é o nome do produto, sem V2. 430 rotas (154 herdadas, 276 novas), 11 buckets, 272 novos nós com dados, 4 sem suporte. 3.338 seções; R10Q congelado, postflop e rotas superiores preservados. X0–X3 implementados estruturalmente; X4 revisão offline e X5 consolidação pendentes.
+
+## Checkpoint vigente — revisão funcional X4-01
+Primeira correção integrada publicada; nove nós com fold gratuito normalizados para check apenas no despacho dos nós baixos. 204.568 avaliações modeladas dos seletores, 918 mudanças esperadas, fallback desconhecido preservado. X4 em andamento; X5 pendente. [Relatório e blob atual](DEEPGTX_IMPLEMENTATION.md). R10Q intacto. A seção scaffold e checkpoints anteriores são históricos.
