@@ -68,3 +68,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### Complemento 6 BB e HU 2/4 BB
 39 arquivos novos registrados no intake; 6 BB 28 3-handed + 4 HU; HU 2 BB 4 nós; HU 4 BB 2 nós e uma captura repetida da raiz. Ramo após limp HU 4 indisponível conforme relato, não preencher artificialmente. [Acervo e pendências](ACERVO_CHARTS.md). 429 imagens históricas, 428 cenários estimados. Sem promoção ou alteração das frequências.
+
+### Fechamento documental 4 BB 3-handed
+2 nós novos + 3 recapturas (I20261128-276..280). 18 cenários 3-handed de 4 BB identificados; HU limp não exibido na fonte segundo relato. Call 100% em matriz cinza não autoriza imputação de 169 frequências. 434 arquivos históricos, 430 cenários estimados. [Acervo vigente](ACERVO_CHARTS.md). Nenhuma extração ou codificação estratégica nesta etapa.
