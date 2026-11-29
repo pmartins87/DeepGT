@@ -103,3 +103,6 @@ Rebase autorizado concluído; diff estático de herança e overlay PASS. R10p UN
 
 ### 2026-11-28 — trilha documental independente
 [Acervo](ACERVO_CHARTS.md): completar upload de originais, capturas 6/4/2 e mapeamento dos novos lotes. Critério de saída documental: originais verificáveis por SHA-256, histórico e topologia por nó, registro e painel sincronizados. Não é gate de promoção ou mudança do escopo estratégico vigente.
+
+### Fechamento documental de captura 4 BB
+18 cenários 3-handed identificados; únicos nós de captura conhecidos não acessíveis são o ramo HU 4 BB após SB limp e eventual continuação. Gate documental ainda aberto: recuperar originais altos e versões nativas, transferir os binários, validar hashes e mapear os nós. [Painel vigente](ACERVO_CHARTS.md). Não implica promoção estratégica.
