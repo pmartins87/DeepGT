@@ -58,3 +58,6 @@ Política preflop de charts e thresholds inalterada; fallback agora R10p UNIV01.
 
 ### DeepGTX — confirmação de buckets e otimização
 Manter intervalos contínuos (1→2, 3→4, 5→6, 7→8, 9→10); não criar lacunas artificiais. Avaliar otimização por nó, ranking histórico para calls vs all-in com suporte e frequência confiáveis. [Política e revisão](DEEPGTX_OPTIMIZATION.md). R10Q intacto.
+
+### DeepGTX — aplicação integral
+Mantidos buckets e herança R10Q. Nenhum veto por exemplo de mão; aplicar ranking histórico a todas as classes suportadas nos calls vs all-in. Fallback apenas quando dados/contexto/ação inválidos ou ausentes. [Política vigente](DEEPGTX_OPTIMIZATION.md).
