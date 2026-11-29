@@ -43,3 +43,5 @@ DeepGTX checkpoint: [política de otimização obrigatória e revisão HU](docs/
 DeepGTX checkpoint vigente: [276 cenários baixos mapeados, 173 calls avaliados e 56 drafts de call](docs/DEEPGTX_OPTIMIZATION.md). Critério uniforme para o range inteiro; nenhuma exceção por mão de exemplo. Nenhuma rota baixa ativa; parent congelado.
 
 Checkpoint DeepGTX V2: [135 matrizes de estudo, 141 lacunas explícitas, 276 cenários classificados](docs/DEEPGTX_GEOMETRY_V2.md). Revisão geral de raster encerrada. Sem integração nativa; R10Q congelado.
+
+DeepGTX — [primeira implementação integrada](docs/DEEPGTX_IMPLEMENTATION.md) · [código candidato](src/DeepGTX_OFFLINE.txt). 430 rotas preflop, 11 buckets. R10Q e postflop preservados. Revisão e testes offline nativos pendentes. DeepGTX é o nome único do produto.
