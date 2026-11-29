@@ -73,3 +73,6 @@ R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [espec
 
 ### DeepGTX — escopo vinculante somente nesta branch
 Decisão do usuário: R10Q congelado; DeepGTX independente com preflop GTO prioritário em 11 buckets e legado apenas como fallback nos estados sem chart válida. Acima de 17 BB e postflop exatamente R10Q. Reusar snapshot, RNG e classificadores; não presumir frequências a partir de cinza ou fonte processada. Gates e limitações em [DEEPGTX.md](DEEPGTX.md).
+
+### DeepGTX — otimização obrigatória
+Revisar todas as charts; aplicar método histórico de calls vs all-in, preservar dados brutos e bloquear conflitos de frequência/ranking/risco antes de integração. 11 buckets contínuos, sem legado intercalado. [Política específica](DEEPGTX_OPTIMIZATION.md).
