@@ -62,3 +62,6 @@ O catálogo de 154 charts e todas as 1142 seções de chart/list/study transferi
 
 ### R10p-01
 154 charts e 1142 seções chart/list/study preservadas byte a byte; nenhuma modificação de registry ou fontes. [Relatório](DEEPGT_R10P_01.md).
+
+### Acervo de 17/15/12/10/8/4/2 BB — 2026-11-28
+[Inventário documental](ACERVO_CHARTS.md) · [registro individual](../charts/INTAKE_REGISTRY_20261128.json). 236 imagens recentes identificadas por caminho/lote, separadas das 154 charts históricas mapeadas por nó. Sem numeração estratégica nova enquanto históricos não forem resolvidos. Binários e manifesto individual prontos no pacote local, upload pendente. Não são frequências extraídas ou charts homologadas. Escopo atual >17 BB não se altera.
