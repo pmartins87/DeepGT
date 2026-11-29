@@ -4,16 +4,16 @@
   "purpose": "source intake only; not strategic nodes or verified remote images",
   "historical_registry": "charts/PREFLOP_REGISTRY.json",
   "historical_registered": 154,
-  "received_images_total": 429,
-  "local_images": 275,
+  "received_images_total": 434,
+  "local_images": 280,
   "local_text_ranges": 36,
-  "unique_image_hashes": 275,
+  "unique_image_hashes": 280,
   "remote_binary_status": "NOT_UPLOADED",
   "individual_manifest_path": "sources/intake_20261128_manifest.csv",
   "individual_manifest_sha256": "a9933db2e86738e624b8e01abfc51dfdf567f44d66743e39b8b6f0eefd582324",
   "counts": {
     "2": 22,
-    "4": 19,
+    "4": 24,
     "6": 32,
     "8": 40,
     "10": 40,
@@ -2293,7 +2293,7 @@
       "intake_id": "I20261128-201",
       "stack": 10,
       "scope": "3-handed",
-      "path": "sources/10bb/intake/3-handed/Screenshot_20261128_202007_GTO Ranges+.jpg",
+      "path": "sources/10bb/intake/3-handed/Screenshot_20261128_202007_GTO Ranges+.webp",
       "archive": "inline_chat",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
       "sequence": "BTN limp → SB fold",
@@ -2301,13 +2301,15 @@
       "sha256": "3c2206d0f8112319ac3248378df85ed817f5c13718d8c3914179950e9415ab34",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/10bb/intake/3-handed/Screenshot_20261128_202007_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-202",
       "stack": 10,
       "scope": "3-handed",
-      "path": "sources/10bb/intake/3-handed/Screenshot_20261128_202027_GTO Ranges+.jpg",
+      "path": "sources/10bb/intake/3-handed/Screenshot_20261128_202027_GTO Ranges+.webp",
       "archive": "inline_chat",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
       "sequence": "BTN limp → SB fold → BB shove 10",
@@ -2315,7 +2317,9 @@
       "sha256": "b4ddd5131be79922e7114066d518f70efec7ee0a1274b61c47855d4ef251e1d5",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/10bb/intake/3-handed/Screenshot_20261128_202027_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-203",
@@ -2433,9 +2437,12 @@
       "archive": "GTO Charts Stack 2 e 4.zip",
       "quality": "processed_webp_not_original",
       "declared_folder": "BTN CALL - SB ALLIN - BB",
-      "history_status": "FOLDER_LABEL_UNVERIFIED",
+      "history_status": "MATCHED_TO_NEW_CAPTURE",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "sequence": "BTN limp → SB shove 4",
+      "hero": "BB",
+      "preferred_capture_id": "I20261128-278"
     },
     {
       "intake_id": "I20261128-213",
@@ -2469,9 +2476,13 @@
       "archive": "GTO Charts Stack 2 e 4.zip",
       "quality": "processed_webp_not_original",
       "declared_folder": "BTN CALL - SB ALLIN - BB FOLD - BTN",
-      "history_status": "FOLDER_LABEL_UNVERIFIED",
+      "history_status": "MATCHED_TO_NEW_CAPTURE",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "sequence": "BTN limp → SB call 0.5 → BB shove 4",
+      "hero": "BTN",
+      "preferred_capture_id": "I20261128-279",
+      "notes": "Original folder label was incorrect; actual history is BTN limp, SB call, BB shove, BTN decision. Preserve legacy file path for provenance."
     },
     {
       "intake_id": "I20261128-216",
@@ -2553,9 +2564,12 @@
       "archive": "GTO Charts Stack 2 e 4.zip",
       "quality": "processed_webp_not_original",
       "declared_folder": "BTN CALL - SB CALL - BB ALLIN - BTN FOLD - SB",
-      "history_status": "FOLDER_LABEL_UNVERIFIED",
+      "history_status": "MATCHED_TO_NEW_CAPTURE",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "sequence": "BTN limp → SB call 0.5 → BB shove 4 → BTN fold",
+      "hero": "SB",
+      "preferred_capture_id": "I20261128-280"
     },
     {
       "intake_id": "I20261128-223",
@@ -3177,7 +3191,7 @@
       "intake_id": "I20261128-269",
       "stack": 4,
       "scope": "HU",
-      "path": "sources/4bb/intake/HU/Screenshot_20261128_205338_GTO Ranges+.jpg",
+      "path": "sources/4bb/intake/HU/Screenshot_20261128_205338_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "ea93f692e697776b77f333c9dfbc663b5d03c2d5e06f56c5f1cdba205160b445",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3185,13 +3199,15 @@
       "hero": "SB",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/4bb/intake/HU/Screenshot_20261128_205338_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-270",
       "stack": 4,
       "scope": "HU",
-      "path": "sources/4bb/intake/HU/Screenshot_20261128_205344_GTO Ranges+.jpg",
+      "path": "sources/4bb/intake/HU/Screenshot_20261128_205344_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "83a910dbf405b4f19f4662b6482f223f400a27ef3cd29eefb537e573d8821f22",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3201,13 +3217,15 @@
       "remote_binary_status": "PENDING_UPLOAD",
       "strategy_status": "NOT_CODED",
       "duplicate_scenario_of": "I20261128-269",
-      "notes": "SB root duplicate, selected limp; user reports no BB continuation."
+      "notes": "SB root duplicate, selected limp; user reports no BB continuation.",
+      "previous_intake_path": "sources/4bb/intake/HU/Screenshot_20261128_205344_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-271",
       "stack": 4,
       "scope": "HU",
-      "path": "sources/4bb/intake/HU/Screenshot_20261128_205412_GTO Ranges+.jpg",
+      "path": "sources/4bb/intake/HU/Screenshot_20261128_205412_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "61af136c16934d0718342eb4ba60ea641816e2f326ca28a8b8db8098e251cc53",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3215,13 +3233,15 @@
       "hero": "BB",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/4bb/intake/HU/Screenshot_20261128_205412_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-272",
       "stack": 2,
       "scope": "HU",
-      "path": "sources/2bb/intake/HU/Screenshot_20261128_205452_GTO Ranges+.jpg",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205452_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "61742f5ebadbc485c400fd6030bb1a73359f57654659b2242ebd821aaeae289f",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3229,13 +3249,15 @@
       "hero": "SB",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/2bb/intake/HU/Screenshot_20261128_205452_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-273",
       "stack": 2,
       "scope": "HU",
-      "path": "sources/2bb/intake/HU/Screenshot_20261128_205459_GTO Ranges+.jpg",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205459_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "5c401803ac4226fd60d96faf4a787cde4ac09c0b9cd019ebdb36fb5b8fcc688f",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3243,13 +3265,15 @@
       "hero": "BB",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/2bb/intake/HU/Screenshot_20261128_205459_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-274",
       "stack": 2,
       "scope": "HU",
-      "path": "sources/2bb/intake/HU/Screenshot_20261128_205510_GTO Ranges+.jpg",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205510_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "bcf6b9f1c7580f4e04077ce88cfa12e431cd64da5ae00982816afeea490fe364",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3257,13 +3281,15 @@
       "hero": "SB",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/2bb/intake/HU/Screenshot_20261128_205510_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
     },
     {
       "intake_id": "I20261128-275",
       "stack": 2,
       "scope": "HU",
-      "path": "sources/2bb/intake/HU/Screenshot_20261128_205518_GTO Ranges+.jpg",
+      "path": "sources/2bb/intake/HU/Screenshot_20261128_205518_GTO Ranges+.webp",
       "archive": "inline_chat",
       "sha256": "a2bf2d307415691e11d1a65edd7c2753ee36955b02dbc45da634f0126636b5a9",
       "quality": "chat_image_709x1536_original_resolution_unconfirmed",
@@ -3271,12 +3297,120 @@
       "hero": "BB",
       "history_status": "VISIBLE_HISTORY",
       "remote_binary_status": "PENDING_UPLOAD",
-      "strategy_status": "NOT_CODED"
+      "strategy_status": "NOT_CODED",
+      "previous_intake_path": "sources/2bb/intake/HU/Screenshot_20261128_205518_GTO Ranges+.jpg",
+      "actual_format": "WEBP"
+    },
+    {
+      "intake_id": "I20261128-276",
+      "stack": 4,
+      "scope": "3-handed",
+      "path": "sources/4bb/intake/3-handed/Screenshot_20261128_205909_GTO Ranges+.webp",
+      "archive": "inline_chat",
+      "sha256": "a4a20b37443f1e500bda2e184efd13602ff8f20e42eca7deecd9820e06ac9e96",
+      "actual_format": "WEBP",
+      "quality": "chat_image_709x1536_original_resolution_unconfirmed",
+      "sequence": "BTN limp → SB shove 4 → BB call 3",
+      "hero": "BTN",
+      "legend_pct": {
+        "fold": 0,
+        "call": 100
+      },
+      "history_status": "VISIBLE_TAIL_PREFIX_INFERRED",
+      "remote_binary_status": "PENDING_UPLOAD",
+      "strategy_status": "NOT_CODED",
+      "notes": "Prefix inferred from BTN 3 and SB/BB action menus; matrix entirely grey, conditional per-hand frequencies not established."
+    },
+    {
+      "intake_id": "I20261128-277",
+      "stack": 4,
+      "scope": "3-handed",
+      "path": "sources/4bb/intake/3-handed/Screenshot_20261128_205918_GTO Ranges+.webp",
+      "archive": "inline_chat",
+      "sha256": "592689b16dcf38e0f32dec263b166f99ee1ad8c90a736d50492865f62f73a514",
+      "actual_format": "WEBP",
+      "quality": "chat_image_709x1536_original_resolution_unconfirmed",
+      "sequence": "BTN limp → SB shove 4 → BB fold",
+      "hero": "BTN",
+      "legend_pct": {
+        "fold": 0,
+        "call": 100
+      },
+      "history_status": "VISIBLE_TAIL_PREFIX_INFERRED",
+      "remote_binary_status": "PENDING_UPLOAD",
+      "strategy_status": "NOT_CODED",
+      "notes": "Prefix inferred from BTN 3 and SB/BB action menus; matrix entirely grey, conditional per-hand frequencies not established."
+    },
+    {
+      "intake_id": "I20261128-278",
+      "stack": 4,
+      "scope": "3-handed",
+      "path": "sources/4bb/intake/3-handed/Screenshot_20261128_205950_GTO Ranges+.webp",
+      "archive": "inline_chat",
+      "sha256": "0addd596c29662727002ac624cdc382ba655eb06d7669b0e1a11ac413f0e628e",
+      "actual_format": "WEBP",
+      "quality": "chat_image_709x1536_original_resolution_unconfirmed",
+      "sequence": "BTN limp → SB shove 4",
+      "hero": "BB",
+      "legend_pct": {
+        "fold": 60.97,
+        "call": 39.03
+      },
+      "history_status": "VISIBLE_TAIL_PREFIX_INFERRED",
+      "remote_binary_status": "PENDING_UPLOAD",
+      "strategy_status": "NOT_CODED",
+      "duplicate_scenario_of": "I20261128-212",
+      "preferred_capture": true,
+      "notes": "Matches existing processed screenshot legend and history."
+    },
+    {
+      "intake_id": "I20261128-279",
+      "stack": 4,
+      "scope": "3-handed",
+      "path": "sources/4bb/intake/3-handed/Screenshot_20261128_210020_GTO Ranges+.webp",
+      "archive": "inline_chat",
+      "sha256": "456a6522c41ef407bda8b8665c9bb62614094537b248f327ca65fca19c8f3066",
+      "actual_format": "WEBP",
+      "quality": "chat_image_709x1536_original_resolution_unconfirmed",
+      "sequence": "BTN limp → SB call 0.5 → BB shove 4",
+      "hero": "BTN",
+      "legend_pct": {
+        "fold": 0,
+        "call": 100
+      },
+      "history_status": "VISIBLE_TAIL_PREFIX_INFERRED",
+      "remote_binary_status": "PENDING_UPLOAD",
+      "strategy_status": "NOT_CODED",
+      "duplicate_scenario_of": "I20261128-215",
+      "preferred_capture": true,
+      "notes": "BB check/shove menu and BTN/SB call 3 establish prior limps by inference. Matrix almost entirely grey; do not impute individual frequencies."
+    },
+    {
+      "intake_id": "I20261128-280",
+      "stack": 4,
+      "scope": "3-handed",
+      "path": "sources/4bb/intake/3-handed/Screenshot_20261128_210030_GTO Ranges+.webp",
+      "archive": "inline_chat",
+      "sha256": "fcac6c5d246314f0677a798db5e4a8c5e41500ff4616ea4a76e6fd733a6b7bf4",
+      "actual_format": "WEBP",
+      "quality": "chat_image_709x1536_original_resolution_unconfirmed",
+      "sequence": "BTN limp → SB call 0.5 → BB shove 4 → BTN fold",
+      "hero": "SB",
+      "legend_pct": {
+        "fold": 38.14,
+        "call": 61.86
+      },
+      "history_status": "VISIBLE_TAIL_PREFIX_INFERRED",
+      "remote_binary_status": "PENDING_UPLOAD",
+      "strategy_status": "NOT_CODED",
+      "duplicate_scenario_of": "I20261128-222",
+      "preferred_capture": true,
+      "notes": "Matches existing processed screenshot history and legend."
     }
   ],
   "gaps": {
     "2": "HU 4/4 received; earlier 18 3-handed capture audit not equivalent to node validation.",
-    "4": "HU root and BB vs open shove received; user reports app does not display BB response to SB limp (0.03%); continuation if BB jams unknown. Prior 3-handed gaps unchanged. Replace processed images with originals.",
+    "4": "18 distinct 3-handed scenarios identified; two missing nodes received, mislabeled third confirmed. HU root and BB vs open shove received; app reportedly does not display BB response after SB limp (0.03%); continuation if BB jams unknown. Native-resolution originals of processed and inline images remain pending.",
     "6": "No missing branch identified in 28 3-handed + 4 HU visual audit."
   },
   "notes": [
@@ -3284,12 +3418,28 @@
     "36 text ranges preserved locally, not verified frequencies.",
     "Capture audit for 17/15/12/10/8 was reported in conversation; exact per-node mapping and frequency audit pending.",
     "Originals 25/23/20 not available in this session. No strategy or high-stack registry changes.",
-    "Supplement: 39 source files, 38 distinct new histories, one repeated 4 BB HU root. No invented missing nodes. Original binaries not uploaded."
+    "Supplement: 39 source files, 38 distinct new histories, one repeated 4 BB HU root. No invented missing nodes. Original binaries not uploaded.",
+    "Final 4 BB 3-handed supplement: 5 files, 2 new nodes, 3 re-captures; I20261128-215 mislabeled legacy path corrected semantically. Nine inline extensions corrected to actual WEBP without byte changes; previous packages remain historical. No new strategic IDs or frequency extraction."
   ],
-  "known_duplicate_scenario_captures": 1,
-  "received_scenarios_estimate": 428,
+  "known_duplicate_scenario_captures": 4,
+  "received_scenarios_estimate": 430,
   "supplement_manifest": {
     "path": "sources/intake_20261128_lote2_manifest.csv",
     "sha256": "8739148f0b8b77976245c4acd1f595de368268b2a94d2d72d8d3c773231a138d"
+  },
+  "consolidated_package": {
+    "name": "DeepGT_acervo_consolidado_20261128.zip",
+    "size_bytes": 119691702,
+    "sha256": "5299bb313f52b60938f907be450cb30a66c82d238f3df4a99f7887a8f5205dc4",
+    "manifest_path": "sources/intake_20261128_consolidated_manifest.csv",
+    "manifest_sha256": "22ee23221b8b28a3970ec0972a5f9c3afa94f1ddbbdefb63ec88e5994a237209",
+    "image_files": 280,
+    "text_files": 36,
+    "formats": {
+      "JPEG": 250,
+      "WEBP": 30
+    },
+    "remote_status": "NOT_UPLOADED",
+    "supersedes_local_packages": true
   }
 }
