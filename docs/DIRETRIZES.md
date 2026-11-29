@@ -70,3 +70,6 @@ Base exata UNIV01 e overlay R10o-01 integralmente preservado. Provas portáveis 
 
 ## R10Q — candidato offline (2026-11-28)
 R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [especificação, testes e gates](DEEPGT_R10Q.md). Blob 857049402c7560909bc6dc193fc25d2a3dd96008; parent e14cda316d775b536acd449ee6a0a643602dbd50. Microbets flop/turn/river HU e 3-way, proxy HandPower k=5 e preço <=20%; nuts river com prova exata; flush/FD relativo. 3.483 verificações aritméticas e diff estático, sem homologação nativa. Não promover. Próximo gate: parser/replay offline, verificar PrWin/empates, nuts, fronteiras de preço, contribuição de flush e regressão. Roadmap anterior permanece.
+
+### DeepGTX — escopo vinculante somente nesta branch
+Decisão do usuário: R10Q congelado; DeepGTX independente com preflop GTO prioritário em 11 buckets e legado apenas como fallback nos estados sem chart válida. Acima de 17 BB e postflop exatamente R10Q. Reusar snapshot, RNG e classificadores; não presumir frequências a partir de cinza ou fonte processada. Gates e limitações em [DEEPGTX.md](DEEPGTX.md).
