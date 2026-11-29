@@ -1,0 +1,834 @@
+// DeepGTX root drafts, source-derived raster estimates, NOT ROUTED or native-validated.
+// Do not paste into a deployed formula. Independent offline research only.
+##list_GTX_Draft_BTN_17_Fold##
+K3s K2s Q4s Q3s Q2s J6s J5s J4s J3s J2s T6s T5s T4s T3s T2s 95s 94s 93s 92s K8o Q8o J8o T8o 98o 85s 84s 83s 82s K7o Q7o J7o T7o 97o 87o 75s 74s 73s 72s K6o Q6o J6o T6o 96o 86o 76o 64s 63s 62s K5o Q5o J5o T5o 95o 85o 75o 65o 54s 53s 52s K4o Q4o J4o T4o 94o 84o 74o 64o 54o 43s 42s A3o K3o Q3o J3o T3o 93o 83o 73o 63o 53o 43o 32s A2o K2o Q2o J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_BTN_17_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_17_Fold Return true Force
+When hand$Q5suited && f$GT_Random < 0.532468 Return true Force
+When $Q9o && f$GT_Random < 0.481013 Return true Force
+When $J9o && f$GT_Random < 0.896104 Return true Force
+When $T9o && f$GT_Random < 0.415584 Return true Force
+When hand$96suited && f$GT_Random < 0.820513 Return true Force
+When $A6o && f$GT_Random < 0.384615 Return true Force
+When $A4o && f$GT_Random < 0.935065 Return true Force
+When hand$22 && f$GT_Random < 0.320513 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_17_Limp##
+When !f$GT_RandomReady Return false Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_17_Raise##
+AA AKs AQs AJs ATs A9s A8s A7s A4s A3s A2s AKo KK KQs KJs KTs K9s K8s K7s K6s K5s K4s AQo QQ Q9s Q8s Q7s Q6s AJo KJo QJo JJ J9s J8s J7s KTo QTo JTo TT T9s T8s T7s K9o 99 98s 97s A8o 88 87s 86s A7o 77 76s 66 65s A5o 55
+
+##f$chart_GTX_Draft_BTN_17_Raise##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_17_Raise Return true Force
+When hand$A6suited && f$GT_Random < 0.848101 Return true Force
+When hand$A5suited && f$GT_Random < 0.207792 Return true Force
+When $KQo && f$GT_Random < 0.7625 Return true Force
+When hand$QJsuited && f$GT_Random < 0.607595 Return true Force
+When hand$QTsuited && f$GT_Random < 0.692308 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.532468 && f$GT_Random <= 1 Return true Force
+When hand$JTsuited && f$GT_Random < 0.779221 Return true Force
+When $ATo && f$GT_Random < 0.8625 Return true Force
+When $A9o && f$GT_Random < 0.3875 Return true Force
+When $Q9o && f$GT_Random >= 0.481013 && f$GT_Random < 0.987342 Return true Force
+When $J9o && f$GT_Random >= 0.896104 && f$GT_Random <= 1 Return true Force
+When $T9o && f$GT_Random >= 0.415584 && f$GT_Random < 0.987013 Return true Force
+When hand$96suited && f$GT_Random >= 0.820513 && f$GT_Random < 0.987179 Return true Force
+When $A6o && f$GT_Random >= 0.384615 && f$GT_Random <= 1 Return true Force
+When $A4o && f$GT_Random >= 0.935065 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_17_Shove##
+44 33
+
+##f$chart_GTX_Draft_BTN_17_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_17_Shove Return true Force
+When hand$A6suited && f$GT_Random >= 0.848101 && f$GT_Random <= 1 Return true Force
+When hand$A5suited && f$GT_Random >= 0.207792 && f$GT_Random <= 1 Return true Force
+When $KQo && f$GT_Random >= 0.7625 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random >= 0.607595 && f$GT_Random <= 1 Return true Force
+When hand$QTsuited && f$GT_Random >= 0.692308 && f$GT_Random <= 1 Return true Force
+When hand$JTsuited && f$GT_Random >= 0.779221 && f$GT_Random <= 1 Return true Force
+When $ATo && f$GT_Random >= 0.8625 && f$GT_Random <= 1 Return true Force
+When $A9o && f$GT_Random >= 0.3875 && f$GT_Random <= 1 Return true Force
+When $Q9o && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When $T9o && f$GT_Random >= 0.987013 && f$GT_Random <= 1 Return true Force
+When hand$96suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$22 && f$GT_Random >= 0.320513 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_BTN_17_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_BTN_17_Fold Return 0 Force
+When f$chart_GTX_Draft_BTN_17_Limp Return 1 Force
+When f$chart_GTX_Draft_BTN_17_Raise Return 2 Force
+When f$chart_GTX_Draft_BTN_17_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_BTN_15_Fold##
+K3s K2s Q5s Q4s Q3s Q2s J6s J5s J4s J3s J2s T6s T5s T4s T3s T2s 96s 95s 94s 93s 92s K8o Q8o J8o T8o 98o 85s 84s 83s 82s K7o Q7o J7o T7o 97o 87o 75s 74s 73s 72s K6o Q6o J6o T6o 96o 86o 76o 65s 64s 63s 62s K5o Q5o J5o T5o 95o 85o 75o 65o 54s 53s 52s K4o Q4o J4o T4o 94o 84o 74o 64o 54o 43s 42s A3o K3o Q3o J3o T3o 93o 83o 73o 63o 53o 43o 32s A2o K2o Q2o J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_BTN_15_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_15_Fold Return true Force
+When hand$K4suited && f$GT_Random < 0.87013 Return true Force
+When hand$Q7suited && f$GT_Random < 0.155844 Return true Force
+When hand$Q6suited && f$GT_Random < 0.584416 Return true Force
+When hand$J7suited && f$GT_Random < 0.371795 Return true Force
+When hand$T7suited && f$GT_Random < 0.371795 Return true Force
+When $Q9o && f$GT_Random < 0.858974 Return true Force
+When $J9o && f$GT_Random < 0.987342 Return true Force
+When $T9o && f$GT_Random < 0.376623 Return true Force
+When hand$76suited && f$GT_Random < 0.337662 Return true Force
+When $A4o && f$GT_Random < 0.194805 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_15_Limp##
+When !f$GT_RandomReady Return false Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_15_Raise##
+AA AKs AQs AJs ATs A9s A8s A7s AKo KK KQs KJs KTs K9s K8s K7s K6s K5s QQ Q9s Q8s QJo JJ J8s KTo QTo JTo TT T8s K9o 99 98s 97s 88 87s 86s 77 A6o 66 A5o
+
+##f$chart_GTX_Draft_BTN_15_Raise##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_15_Raise Return true Force
+When hand$A2suited && f$GT_Random < 0.666667 Return true Force
+When hand$K4suited && f$GT_Random >= 0.87013 && f$GT_Random <= 1 Return true Force
+When $AQo && f$GT_Random < 0.974684 Return true Force
+When $KQo && f$GT_Random < 0.555556 Return true Force
+When hand$QJsuited && f$GT_Random < 0.43038 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.155844 && f$GT_Random <= 1 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.584416 && f$GT_Random <= 1 Return true Force
+When $AJo && f$GT_Random < 0.9625 Return true Force
+When $KJo && f$GT_Random < 0.641975 Return true Force
+When hand$J9suited && f$GT_Random < 0.961039 Return true Force
+When hand$J7suited && f$GT_Random >= 0.371795 && f$GT_Random < 0.987179 Return true Force
+When $ATo && f$GT_Random < 0.177215 Return true Force
+When hand$T7suited && f$GT_Random >= 0.371795 && f$GT_Random < 0.987179 Return true Force
+When $Q9o && f$GT_Random >= 0.858974 && f$GT_Random <= 1 Return true Force
+When $T9o && f$GT_Random >= 0.376623 && f$GT_Random <= 1 Return true Force
+When $A7o && f$GT_Random < 0.974684 Return true Force
+When hand$76suited && f$GT_Random >= 0.337662 && f$GT_Random <= 1 Return true Force
+When hand$55 && f$GT_Random < 0.435897 Return true Force
+When $A4o && f$GT_Random >= 0.194805 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_15_Shove##
+A6s A5s A4s A3s QTs JTs T9s A9o A8o 44 33 22
+
+##f$chart_GTX_Draft_BTN_15_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_15_Shove Return true Force
+When hand$A2suited && f$GT_Random >= 0.666667 && f$GT_Random <= 1 Return true Force
+When $AQo && f$GT_Random >= 0.974684 && f$GT_Random <= 1 Return true Force
+When $KQo && f$GT_Random >= 0.555556 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random >= 0.43038 && f$GT_Random <= 1 Return true Force
+When $AJo && f$GT_Random >= 0.9625 && f$GT_Random <= 1 Return true Force
+When $KJo && f$GT_Random >= 0.641975 && f$GT_Random <= 1 Return true Force
+When hand$J9suited && f$GT_Random >= 0.961039 && f$GT_Random <= 1 Return true Force
+When hand$J7suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When $ATo && f$GT_Random >= 0.177215 && f$GT_Random <= 1 Return true Force
+When hand$T7suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When $J9o && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When $A7o && f$GT_Random >= 0.974684 && f$GT_Random <= 1 Return true Force
+When hand$55 && f$GT_Random >= 0.435897 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_BTN_15_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_BTN_15_Fold Return 0 Force
+When f$chart_GTX_Draft_BTN_15_Limp Return 1 Force
+When f$chart_GTX_Draft_BTN_15_Raise Return 2 Force
+When f$chart_GTX_Draft_BTN_15_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_BTN_12_Fold##
+K3s K2s Q4s Q3s Q2s J6s J5s J4s J3s J2s T6s T5s T4s T3s T2s 96s 95s 94s 93s 92s K8o Q8o J8o T8o 98o 85s 84s 83s 82s K7o Q7o J7o T7o 97o 87o 75s 74s 73s 72s K6o Q6o J6o T6o 96o 86o 76o 64s 63s 62s K5o Q5o J5o T5o 95o 85o 75o 65o 53s 52s K4o Q4o J4o T4o 94o 84o 74o 64o 54o 43s 42s K3o Q3o J3o T3o 93o 83o 73o 63o 53o 43o 32s K2o Q2o J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_BTN_12_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_12_Fold Return true Force
+When hand$K4suited && f$GT_Random < 0.987342 Return true Force
+When hand$Q7suited && f$GT_Random < 0.320513 Return true Force
+When hand$Q6suited && f$GT_Random < 0.696203 Return true Force
+When hand$Q5suited && f$GT_Random < 0.810127 Return true Force
+When hand$J7suited && f$GT_Random < 0.217949 Return true Force
+When hand$T7suited && f$GT_Random < 0.641026 Return true Force
+When $Q9o && f$GT_Random < 0.858974 Return true Force
+When $J9o && f$GT_Random < 0.571429 Return true Force
+When $T9o && f$GT_Random < 0.87013 Return true Force
+When hand$97suited && f$GT_Random < 0.294872 Return true Force
+When hand$86suited && f$GT_Random < 0.779221 Return true Force
+When hand$76suited && f$GT_Random < 0.884615 Return true Force
+When hand$65suited && f$GT_Random < 0.810127 Return true Force
+When hand$54suited && f$GT_Random < 0.924051 Return true Force
+When $A2o && f$GT_Random < 0.518987 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_12_Limp##
+When !f$GT_RandomReady Return false Force
+When hand$AA && f$GT_Random < 0.487179 Return true Force
+When hand$AKsuited && f$GT_Random < 0.225 Return true Force
+When hand$AQsuited && f$GT_Random < 0.076923 Return true Force
+When hand$AJsuited && f$GT_Random < 0.025641 Return true Force
+When hand$ATsuited && f$GT_Random < 0.078947 Return true Force
+When hand$A9suited && f$GT_Random < 0.090909 Return true Force
+When hand$A8suited && f$GT_Random < 0.025316 Return true Force
+When hand$A7suited && f$GT_Random < 0.118421 Return true Force
+When hand$A6suited && f$GT_Random < 0.064103 Return true Force
+When hand$A5suited && f$GT_Random < 0.220779 Return true Force
+When hand$KK && f$GT_Random < 0.253165 Return true Force
+When hand$KJsuited && f$GT_Random < 0.025641 Return true Force
+When hand$KTsuited && f$GT_Random < 0.012987 Return true Force
+When hand$K9suited && f$GT_Random < 0.217949 Return true Force
+When hand$K8suited && f$GT_Random < 0.253165 Return true Force
+When hand$K7suited && f$GT_Random < 0.602564 Return true Force
+When hand$K6suited && f$GT_Random < 0.649351 Return true Force
+When hand$K5suited && f$GT_Random < 0.269231 Return true Force
+When hand$K4suited && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When hand$QQ && f$GT_Random < 0.151899 Return true Force
+When hand$QJsuited && f$GT_Random < 0.153846 Return true Force
+When hand$Q9suited && f$GT_Random < 0.192308 Return true Force
+When hand$Q8suited && f$GT_Random < 0.358974 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.320513 && f$GT_Random < 0.487179 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.696203 && f$GT_Random < 0.759494 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.810127 && f$GT_Random < 0.822785 Return true Force
+When $QJo && f$GT_Random < 0.1 Return true Force
+When hand$JJ && f$GT_Random < 0.153846 Return true Force
+When hand$J8suited && f$GT_Random < 0.423077 Return true Force
+When hand$J7suited && f$GT_Random >= 0.217949 && f$GT_Random < 0.346154 Return true Force
+When $KTo && f$GT_Random < 0.15 Return true Force
+When $QTo && f$GT_Random < 0.177215 Return true Force
+When $JTo && f$GT_Random < 0.077922 Return true Force
+When hand$TT && f$GT_Random < 0.064935 Return true Force
+When hand$T8suited && f$GT_Random < 0.075949 Return true Force
+When hand$T7suited && f$GT_Random >= 0.641026 && f$GT_Random < 0.730769 Return true Force
+When $K9o && f$GT_Random < 0.063291 Return true Force
+When $J9o && f$GT_Random >= 0.571429 && f$GT_Random < 0.675325 Return true Force
+When $T9o && f$GT_Random >= 0.87013 && f$GT_Random < 0.961039 Return true Force
+When hand$99 && f$GT_Random < 0.064935 Return true Force
+When hand$98suited && f$GT_Random < 0.012821 Return true Force
+When hand$97suited && f$GT_Random >= 0.294872 && f$GT_Random < 0.74359 Return true Force
+When hand$88 && f$GT_Random < 0.012821 Return true Force
+When hand$87suited && f$GT_Random < 0.179487 Return true Force
+When hand$86suited && f$GT_Random >= 0.779221 && f$GT_Random < 0.909091 Return true Force
+When hand$77 && f$GT_Random < 0.038961 Return true Force
+When hand$76suited && f$GT_Random >= 0.884615 && f$GT_Random <= 1 Return true Force
+When hand$65suited && f$GT_Random >= 0.810127 && f$GT_Random <= 1 Return true Force
+When hand$54suited && f$GT_Random >= 0.924051 && f$GT_Random <= 1 Return true Force
+When $A4o && f$GT_Random < 0.075949 Return true Force
+When $A3o && f$GT_Random < 0.24359 Return true Force
+When $A2o && f$GT_Random >= 0.518987 && f$GT_Random < 0.56962 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_12_Raise##
+KQs
+
+##f$chart_GTX_Draft_BTN_12_Raise##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_12_Raise Return true Force
+When hand$AA && f$GT_Random >= 0.487179 && f$GT_Random <= 1 Return true Force
+When hand$AKsuited && f$GT_Random >= 0.225 && f$GT_Random < 0.9875 Return true Force
+When hand$AQsuited && f$GT_Random >= 0.076923 && f$GT_Random <= 1 Return true Force
+When hand$AJsuited && f$GT_Random >= 0.025641 && f$GT_Random <= 1 Return true Force
+When hand$ATsuited && f$GT_Random >= 0.078947 && f$GT_Random <= 1 Return true Force
+When hand$A9suited && f$GT_Random >= 0.090909 && f$GT_Random < 0.597403 Return true Force
+When hand$A7suited && f$GT_Random >= 0.118421 && f$GT_Random < 0.289474 Return true Force
+When hand$A6suited && f$GT_Random >= 0.064103 && f$GT_Random < 0.782051 Return true Force
+When hand$A5suited && f$GT_Random >= 0.220779 && f$GT_Random < 0.376623 Return true Force
+When $AKo && f$GT_Random < 0.227848 Return true Force
+When hand$KK && f$GT_Random >= 0.253165 && f$GT_Random < 0.987342 Return true Force
+When hand$KJsuited && f$GT_Random >= 0.025641 && f$GT_Random <= 1 Return true Force
+When hand$KTsuited && f$GT_Random >= 0.012987 && f$GT_Random < 0.077922 Return true Force
+When hand$K8suited && f$GT_Random >= 0.253165 && f$GT_Random <= 1 Return true Force
+When hand$K7suited && f$GT_Random >= 0.602564 && f$GT_Random <= 1 Return true Force
+When hand$K6suited && f$GT_Random >= 0.649351 && f$GT_Random <= 1 Return true Force
+When hand$K5suited && f$GT_Random >= 0.269231 && f$GT_Random <= 1 Return true Force
+When hand$QQ && f$GT_Random >= 0.151899 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random >= 0.153846 && f$GT_Random < 0.551282 Return true Force
+When hand$Q8suited && f$GT_Random >= 0.358974 && f$GT_Random < 0.987179 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.487179 && f$GT_Random <= 1 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.759494 && f$GT_Random <= 1 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.822785 && f$GT_Random < 0.987342 Return true Force
+When $KJo && f$GT_Random < 0.037037 Return true Force
+When hand$JJ && f$GT_Random >= 0.153846 && f$GT_Random < 0.987179 Return true Force
+When hand$J8suited && f$GT_Random >= 0.423077 && f$GT_Random <= 1 Return true Force
+When hand$J7suited && f$GT_Random >= 0.346154 && f$GT_Random < 0.987179 Return true Force
+When $KTo && f$GT_Random >= 0.15 && f$GT_Random < 0.45 Return true Force
+When $QTo && f$GT_Random >= 0.177215 && f$GT_Random < 0.886076 Return true Force
+When $JTo && f$GT_Random >= 0.077922 && f$GT_Random < 0.350649 Return true Force
+When hand$TT && f$GT_Random >= 0.064935 && f$GT_Random <= 1 Return true Force
+When hand$T7suited && f$GT_Random >= 0.730769 && f$GT_Random <= 1 Return true Force
+When $K9o && f$GT_Random >= 0.063291 && f$GT_Random <= 1 Return true Force
+When $Q9o && f$GT_Random >= 0.858974 && f$GT_Random <= 1 Return true Force
+When $J9o && f$GT_Random >= 0.675325 && f$GT_Random <= 1 Return true Force
+When $T9o && f$GT_Random >= 0.961039 && f$GT_Random <= 1 Return true Force
+When hand$99 && f$GT_Random >= 0.064935 && f$GT_Random <= 1 Return true Force
+When hand$97suited && f$GT_Random >= 0.74359 && f$GT_Random <= 1 Return true Force
+When hand$88 && f$GT_Random >= 0.012821 && f$GT_Random < 0.833333 Return true Force
+When hand$86suited && f$GT_Random >= 0.909091 && f$GT_Random <= 1 Return true Force
+When hand$77 && f$GT_Random >= 0.038961 && f$GT_Random < 0.090909 Return true Force
+When $A4o && f$GT_Random >= 0.075949 && f$GT_Random < 0.35443 Return true Force
+When $A3o && f$GT_Random >= 0.24359 && f$GT_Random < 0.987179 Return true Force
+When $A2o && f$GT_Random >= 0.56962 && f$GT_Random < 0.987342 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_12_Shove##
+A4s A3s A2s AQo KQo QTs AJo JTs J9s ATo T9s A9o A8o A7o A6o 66 A5o 55 44 33 22
+
+##f$chart_GTX_Draft_BTN_12_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_12_Shove Return true Force
+When hand$AKsuited && f$GT_Random >= 0.9875 && f$GT_Random <= 1 Return true Force
+When hand$A9suited && f$GT_Random >= 0.597403 && f$GT_Random <= 1 Return true Force
+When hand$A8suited && f$GT_Random >= 0.025316 && f$GT_Random <= 1 Return true Force
+When hand$A7suited && f$GT_Random >= 0.289474 && f$GT_Random <= 1 Return true Force
+When hand$A6suited && f$GT_Random >= 0.782051 && f$GT_Random <= 1 Return true Force
+When hand$A5suited && f$GT_Random >= 0.376623 && f$GT_Random <= 1 Return true Force
+When $AKo && f$GT_Random >= 0.227848 && f$GT_Random <= 1 Return true Force
+When hand$KK && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When hand$KTsuited && f$GT_Random >= 0.077922 && f$GT_Random <= 1 Return true Force
+When hand$K9suited && f$GT_Random >= 0.217949 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random >= 0.551282 && f$GT_Random <= 1 Return true Force
+When hand$Q9suited && f$GT_Random >= 0.192308 && f$GT_Random <= 1 Return true Force
+When hand$Q8suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When $KJo && f$GT_Random >= 0.037037 && f$GT_Random <= 1 Return true Force
+When $QJo && f$GT_Random >= 0.1 && f$GT_Random <= 1 Return true Force
+When hand$JJ && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$J7suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When $KTo && f$GT_Random >= 0.45 && f$GT_Random <= 1 Return true Force
+When $QTo && f$GT_Random >= 0.886076 && f$GT_Random <= 1 Return true Force
+When $JTo && f$GT_Random >= 0.350649 && f$GT_Random <= 1 Return true Force
+When hand$T8suited && f$GT_Random >= 0.075949 && f$GT_Random <= 1 Return true Force
+When hand$98suited && f$GT_Random >= 0.012821 && f$GT_Random <= 1 Return true Force
+When hand$88 && f$GT_Random >= 0.833333 && f$GT_Random <= 1 Return true Force
+When hand$87suited && f$GT_Random >= 0.179487 && f$GT_Random <= 1 Return true Force
+When hand$77 && f$GT_Random >= 0.090909 && f$GT_Random <= 1 Return true Force
+When $A4o && f$GT_Random >= 0.35443 && f$GT_Random <= 1 Return true Force
+When $A3o && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When $A2o && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_BTN_12_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_BTN_12_Fold Return 0 Force
+When f$chart_GTX_Draft_BTN_12_Limp Return 1 Force
+When f$chart_GTX_Draft_BTN_12_Raise Return 2 Force
+When f$chart_GTX_Draft_BTN_12_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_BTN_10_Fold##
+K2s Q4s Q3s Q2s J5s J4s J3s J2s T6s T5s T4s T3s T2s 96s 95s 94s 93s 92s Q8o T8o 98o 85s 84s 83s 82s K7o Q7o J7o T7o 97o 87o 75s 74s 73s 72s K6o Q6o J6o T6o 96o 86o 76o 64s 63s 62s K5o Q5o J5o T5o 95o 85o 75o 65o 53s 52s K4o Q4o J4o T4o 94o 84o 74o 64o 54o 43s 42s K3o Q3o J3o T3o 93o 83o 73o 63o 53o 43o 32s K2o Q2o J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_BTN_10_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_10_Fold Return true Force
+When hand$K3suited && f$GT_Random < 0.717949 Return true Force
+When hand$Q6suited && f$GT_Random < 0.282051 Return true Force
+When hand$Q5suited && f$GT_Random < 0.525641 Return true Force
+When hand$J6suited && f$GT_Random < 0.961039 Return true Force
+When hand$T7suited && f$GT_Random < 0.205128 Return true Force
+When $Q9o && f$GT_Random < 0.9875 Return true Force
+When $J9o && f$GT_Random < 0.75641 Return true Force
+When $T9o && f$GT_Random < 0.910256 Return true Force
+When $K8o && f$GT_Random < 0.860759 Return true Force
+When $J8o && f$GT_Random < 0.987342 Return true Force
+When hand$86suited && f$GT_Random < 0.734177 Return true Force
+When hand$65suited && f$GT_Random < 0.632911 Return true Force
+When hand$54suited && f$GT_Random < 0.797468 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_10_Limp##
+AA
+
+##f$chart_GTX_Draft_BTN_10_Limp##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_10_Limp Return true Force
+When hand$A7suited && f$GT_Random < 0.090909 Return true Force
+When hand$A6suited && f$GT_Random < 0.051282 Return true Force
+When hand$A5suited && f$GT_Random < 0.064103 Return true Force
+When hand$KK && f$GT_Random < 0.512821 Return true Force
+When hand$KTsuited && f$GT_Random < 0.155844 Return true Force
+When hand$K8suited && f$GT_Random < 0.177215 Return true Force
+When hand$K7suited && f$GT_Random < 0.115385 Return true Force
+When hand$K6suited && f$GT_Random < 0.329114 Return true Force
+When hand$K5suited && f$GT_Random < 0.897436 Return true Force
+When hand$K4suited && f$GT_Random < 0.487179 Return true Force
+When hand$K3suited && f$GT_Random >= 0.717949 && f$GT_Random < 0.910256 Return true Force
+When hand$QQ && f$GT_Random < 0.291139 Return true Force
+When hand$Q8suited && f$GT_Random < 0.897436 Return true Force
+When hand$Q7suited && f$GT_Random < 0.435897 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.282051 && f$GT_Random < 0.564103 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.525641 && f$GT_Random < 0.576923 Return true Force
+When hand$JJ && f$GT_Random < 0.227848 Return true Force
+When hand$J8suited && f$GT_Random < 0.481013 Return true Force
+When hand$J7suited && f$GT_Random < 0.346154 Return true Force
+When $QTo && f$GT_Random < 0.269231 Return true Force
+When $JTo && f$GT_Random < 0.12987 Return true Force
+When hand$TT && f$GT_Random < 0.153846 Return true Force
+When hand$T7suited && f$GT_Random >= 0.205128 && f$GT_Random < 0.858974 Return true Force
+When $K9o && f$GT_Random < 0.316456 Return true Force
+When $Q9o && f$GT_Random >= 0.9875 && f$GT_Random <= 1 Return true Force
+When $J9o && f$GT_Random >= 0.75641 && f$GT_Random < 0.871795 Return true Force
+When $T9o && f$GT_Random >= 0.910256 && f$GT_Random <= 1 Return true Force
+When hand$99 && f$GT_Random < 0.012821 Return true Force
+When hand$97suited && f$GT_Random < 0.320513 Return true Force
+When hand$88 && f$GT_Random < 0.012987 Return true Force
+When hand$86suited && f$GT_Random >= 0.734177 && f$GT_Random <= 1 Return true Force
+When hand$76suited && f$GT_Random < 0.139241 Return true Force
+When hand$65suited && f$GT_Random >= 0.632911 && f$GT_Random <= 1 Return true Force
+When hand$54suited && f$GT_Random >= 0.797468 && f$GT_Random <= 1 Return true Force
+When $A2o && f$GT_Random < 0.324675 Return true Force
+When hand$22 && f$GT_Random < 0.012821 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_10_Raise##
+AKs
+
+##f$chart_GTX_Draft_BTN_10_Raise##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_10_Raise Return true Force
+When hand$AQsuited && f$GT_Random < 0.708861 Return true Force
+When hand$AJsuited && f$GT_Random < 0.282051 Return true Force
+When hand$A8suited && f$GT_Random < 0.220779 Return true Force
+When hand$A7suited && f$GT_Random >= 0.090909 && f$GT_Random < 0.207792 Return true Force
+When hand$A6suited && f$GT_Random >= 0.051282 && f$GT_Random < 0.461538 Return true Force
+When hand$A5suited && f$GT_Random >= 0.064103 && f$GT_Random < 0.333333 Return true Force
+When hand$KK && f$GT_Random >= 0.512821 && f$GT_Random <= 1 Return true Force
+When hand$KQsuited && f$GT_Random < 0.35 Return true Force
+When hand$KJsuited && f$GT_Random < 0.24359 Return true Force
+When hand$KTsuited && f$GT_Random >= 0.155844 && f$GT_Random < 0.506494 Return true Force
+When hand$K5suited && f$GT_Random >= 0.897436 && f$GT_Random <= 1 Return true Force
+When hand$K4suited && f$GT_Random >= 0.487179 && f$GT_Random <= 1 Return true Force
+When hand$K3suited && f$GT_Random >= 0.910256 && f$GT_Random <= 1 Return true Force
+When hand$QQ && f$GT_Random >= 0.291139 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random < 0.282051 Return true Force
+When hand$Q8suited && f$GT_Random >= 0.897436 && f$GT_Random < 0.948718 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.435897 && f$GT_Random <= 1 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.564103 && f$GT_Random < 0.987179 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.576923 && f$GT_Random <= 1 Return true Force
+When hand$JJ && f$GT_Random >= 0.227848 && f$GT_Random < 0.987342 Return true Force
+When hand$J7suited && f$GT_Random >= 0.346154 && f$GT_Random <= 1 Return true Force
+When hand$J6suited && f$GT_Random >= 0.961039 && f$GT_Random <= 1 Return true Force
+When $QTo && f$GT_Random >= 0.269231 && f$GT_Random < 0.525641 Return true Force
+When $JTo && f$GT_Random >= 0.12987 && f$GT_Random < 0.207792 Return true Force
+When hand$TT && f$GT_Random >= 0.153846 && f$GT_Random <= 1 Return true Force
+When hand$T7suited && f$GT_Random >= 0.858974 && f$GT_Random < 0.987179 Return true Force
+When $K9o && f$GT_Random >= 0.316456 && f$GT_Random <= 1 Return true Force
+When $J9o && f$GT_Random >= 0.871795 && f$GT_Random < 0.987179 Return true Force
+When hand$99 && f$GT_Random >= 0.012821 && f$GT_Random < 0.24359 Return true Force
+When $K8o && f$GT_Random >= 0.860759 && f$GT_Random < 0.987342 Return true Force
+When hand$88 && f$GT_Random >= 0.012987 && f$GT_Random < 0.038961 Return true Force
+When $A2o && f$GT_Random >= 0.324675 && f$GT_Random < 0.506494 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_10_Shove##
+ATs A9s A4s A3s A2s AKo K9s AQo KQo QTs Q9s AJo KJo QJo JTs J9s ATo KTo T9s T8s A9o 98s A8o 87s A7o 77 A6o 66 A5o 55 A4o 44 A3o 33
+
+##f$chart_GTX_Draft_BTN_10_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_10_Shove Return true Force
+When hand$AQsuited && f$GT_Random >= 0.708861 && f$GT_Random <= 1 Return true Force
+When hand$AJsuited && f$GT_Random >= 0.282051 && f$GT_Random <= 1 Return true Force
+When hand$A8suited && f$GT_Random >= 0.220779 && f$GT_Random <= 1 Return true Force
+When hand$A7suited && f$GT_Random >= 0.207792 && f$GT_Random <= 1 Return true Force
+When hand$A6suited && f$GT_Random >= 0.461538 && f$GT_Random <= 1 Return true Force
+When hand$A5suited && f$GT_Random >= 0.333333 && f$GT_Random <= 1 Return true Force
+When hand$KQsuited && f$GT_Random >= 0.35 && f$GT_Random <= 1 Return true Force
+When hand$KJsuited && f$GT_Random >= 0.24359 && f$GT_Random <= 1 Return true Force
+When hand$KTsuited && f$GT_Random >= 0.506494 && f$GT_Random <= 1 Return true Force
+When hand$K8suited && f$GT_Random >= 0.177215 && f$GT_Random <= 1 Return true Force
+When hand$K7suited && f$GT_Random >= 0.115385 && f$GT_Random <= 1 Return true Force
+When hand$K6suited && f$GT_Random >= 0.329114 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random >= 0.282051 && f$GT_Random <= 1 Return true Force
+When hand$Q8suited && f$GT_Random >= 0.948718 && f$GT_Random <= 1 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$JJ && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When hand$J8suited && f$GT_Random >= 0.481013 && f$GT_Random <= 1 Return true Force
+When $QTo && f$GT_Random >= 0.525641 && f$GT_Random <= 1 Return true Force
+When $JTo && f$GT_Random >= 0.207792 && f$GT_Random <= 1 Return true Force
+When hand$T7suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When $J9o && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$99 && f$GT_Random >= 0.24359 && f$GT_Random <= 1 Return true Force
+When hand$97suited && f$GT_Random >= 0.320513 && f$GT_Random <= 1 Return true Force
+When $K8o && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When $J8o && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When hand$88 && f$GT_Random >= 0.038961 && f$GT_Random <= 1 Return true Force
+When hand$76suited && f$GT_Random >= 0.139241 && f$GT_Random <= 1 Return true Force
+When $A2o && f$GT_Random >= 0.506494 && f$GT_Random <= 1 Return true Force
+When hand$22 && f$GT_Random >= 0.012821 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_BTN_10_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_BTN_10_Fold Return 0 Force
+When f$chart_GTX_Draft_BTN_10_Limp Return 1 Force
+When f$chart_GTX_Draft_BTN_10_Raise Return 2 Force
+When f$chart_GTX_Draft_BTN_10_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_BTN_8_Fold##
+Q4s Q3s Q2s J6s J5s J4s J3s J2s T6s T5s T4s T3s T2s 96s 95s 94s 93s 92s Q8o J8o T8o 98o 85s 84s 83s 82s K7o Q7o J7o T7o 97o 87o 75s 74s 73s 72s K6o Q6o J6o T6o 96o 86o 76o 64s 63s 62s K5o Q5o J5o T5o 95o 85o 75o 65o 53s 52s K4o Q4o J4o T4o 94o 84o 74o 64o 54o 43s 42s K3o Q3o J3o T3o 93o 83o 73o 63o 53o 43o 32s K2o Q2o J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_BTN_8_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_8_Fold Return true Force
+When hand$K3suited && f$GT_Random < 0.417722 Return true Force
+When hand$K2suited && f$GT_Random < 0.924051 Return true Force
+When hand$Q7suited && f$GT_Random < 0.493671 Return true Force
+When hand$Q6suited && f$GT_Random < 0.556962 Return true Force
+When hand$Q5suited && f$GT_Random < 0.949367 Return true Force
+When hand$J7suited && f$GT_Random < 0.455696 Return true Force
+When hand$T7suited && f$GT_Random < 0.012821 Return true Force
+When $Q9o && f$GT_Random < 0.9375 Return true Force
+When $J9o && f$GT_Random < 0.962025 Return true Force
+When $T9o && f$GT_Random < 0.871795 Return true Force
+When $K8o && f$GT_Random < 0.9625 Return true Force
+When hand$86suited && f$GT_Random < 0.012821 Return true Force
+When hand$65suited && f$GT_Random < 0.683544 Return true Force
+When hand$54suited && f$GT_Random < 0.898734 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_8_Limp##
+When !f$GT_RandomReady Return false Force
+When hand$AA && f$GT_Random < 0.74359 Return true Force
+When hand$KK && f$GT_Random < 0.538462 Return true Force
+When hand$K8suited && f$GT_Random < 0.025641 Return true Force
+When hand$K5suited && f$GT_Random < 0.012821 Return true Force
+When hand$K4suited && f$GT_Random < 0.628205 Return true Force
+When hand$K3suited && f$GT_Random >= 0.417722 && f$GT_Random <= 1 Return true Force
+When hand$K2suited && f$GT_Random >= 0.924051 && f$GT_Random <= 1 Return true Force
+When hand$QQ && f$GT_Random < 0.012658 Return true Force
+When hand$Q8suited && f$GT_Random < 0.012821 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.493671 && f$GT_Random <= 1 Return true Force
+When hand$Q6suited && f$GT_Random >= 0.556962 && f$GT_Random <= 1 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.949367 && f$GT_Random <= 1 Return true Force
+When hand$JTsuited && f$GT_Random < 0.289474 Return true Force
+When hand$J8suited && f$GT_Random < 0.051948 Return true Force
+When hand$J7suited && f$GT_Random >= 0.455696 && f$GT_Random <= 1 Return true Force
+When $JTo && f$GT_Random < 0.012821 Return true Force
+When hand$T8suited && f$GT_Random < 0.051282 Return true Force
+When hand$T7suited && f$GT_Random >= 0.012821 && f$GT_Random < 0.076923 Return true Force
+When $K9o && f$GT_Random < 0.125 Return true Force
+When $Q9o && f$GT_Random >= 0.9375 && f$GT_Random <= 1 Return true Force
+When $J9o && f$GT_Random >= 0.962025 && f$GT_Random <= 1 Return true Force
+When $T9o && f$GT_Random >= 0.871795 && f$GT_Random <= 1 Return true Force
+When hand$98suited && f$GT_Random < 0.025641 Return true Force
+When $K8o && f$GT_Random >= 0.9625 && f$GT_Random <= 1 Return true Force
+When hand$86suited && f$GT_Random >= 0.012821 && f$GT_Random < 0.217949 Return true Force
+When hand$65suited && f$GT_Random >= 0.683544 && f$GT_Random < 0.898734 Return true Force
+When hand$54suited && f$GT_Random >= 0.898734 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_8_Raise##
+When !f$GT_RandomReady Return false Force
+When hand$AA && f$GT_Random >= 0.74359 && f$GT_Random < 0.846154 Return true Force
+When hand$QQ && f$GT_Random >= 0.012658 && f$GT_Random < 0.037975 Return true Force
+When hand$Q9suited && f$GT_Random < 0.052632 Return true Force
+When hand$JTsuited && f$GT_Random >= 0.289474 && f$GT_Random < 0.302632 Return true Force
+When hand$J9suited && f$GT_Random < 0.103896 Return true Force
+When hand$J8suited && f$GT_Random >= 0.051948 && f$GT_Random < 0.142857 Return true Force
+When $A2o && f$GT_Random < 0.0375 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_8_Shove##
+AKs AQs AJs ATs A9s A8s A7s A6s A5s A4s A3s A2s AKo KQs KJs KTs K9s K7s K6s AQo KQo QJs QTs AJo KJo QJo JJ ATo KTo QTo TT T9s A9o 99 97s A8o 88 87s A7o 77 76s A6o 66 A5o 55 A4o 44 A3o 33 22
+
+##f$chart_GTX_Draft_BTN_8_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_8_Shove Return true Force
+When hand$AA && f$GT_Random >= 0.846154 && f$GT_Random <= 1 Return true Force
+When hand$KK && f$GT_Random >= 0.538462 && f$GT_Random <= 1 Return true Force
+When hand$K8suited && f$GT_Random >= 0.025641 && f$GT_Random <= 1 Return true Force
+When hand$K5suited && f$GT_Random >= 0.012821 && f$GT_Random <= 1 Return true Force
+When hand$K4suited && f$GT_Random >= 0.628205 && f$GT_Random <= 1 Return true Force
+When hand$QQ && f$GT_Random >= 0.037975 && f$GT_Random <= 1 Return true Force
+When hand$Q9suited && f$GT_Random >= 0.052632 && f$GT_Random <= 1 Return true Force
+When hand$Q8suited && f$GT_Random >= 0.012821 && f$GT_Random <= 1 Return true Force
+When hand$JTsuited && f$GT_Random >= 0.302632 && f$GT_Random <= 1 Return true Force
+When hand$J9suited && f$GT_Random >= 0.103896 && f$GT_Random <= 1 Return true Force
+When hand$J8suited && f$GT_Random >= 0.142857 && f$GT_Random <= 1 Return true Force
+When $JTo && f$GT_Random >= 0.012821 && f$GT_Random <= 1 Return true Force
+When hand$T8suited && f$GT_Random >= 0.051282 && f$GT_Random <= 1 Return true Force
+When hand$T7suited && f$GT_Random >= 0.076923 && f$GT_Random <= 1 Return true Force
+When $K9o && f$GT_Random >= 0.125 && f$GT_Random <= 1 Return true Force
+When hand$98suited && f$GT_Random >= 0.025641 && f$GT_Random <= 1 Return true Force
+When hand$86suited && f$GT_Random >= 0.217949 && f$GT_Random <= 1 Return true Force
+When hand$65suited && f$GT_Random >= 0.898734 && f$GT_Random <= 1 Return true Force
+When $A2o && f$GT_Random >= 0.0375 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_BTN_8_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_BTN_8_Fold Return 0 Force
+When f$chart_GTX_Draft_BTN_8_Limp Return 1 Force
+When f$chart_GTX_Draft_BTN_8_Raise Return 2 Force
+When f$chart_GTX_Draft_BTN_8_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_HUSB_8_Fold##
+72s 62s T4o 94o 84o 74o 64o J3o T3o 93o 83o 73o 63o 53o 43o 32s J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_HUSB_8_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_HUSB_8_Fold Return true Force
+When $T5o && f$GT_Random < 0.923077 Return true Force
+When $95o && f$GT_Random < 0.653846 Return true Force
+When $85o && f$GT_Random < 0.538462 Return true Force
+When $75o && f$GT_Random < 0.367089 Return true Force
+When $65o && f$GT_Random < 0.141026 Return true Force
+When $54o && f$GT_Random < 0.582278 Return true Force
+When hand$42suited && f$GT_Random < 0.721519 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_HUSB_8_Limp##
+AA AKs KK KQs QQ QJs QTs Q9s JJ JTs J9s J8s J3s J2s TT T9s T3s T2s 99 94s 93s 92s 88 84s 83s 82s J7o T7o 97o 77 73s J6o T6o 96o 86o 66 63s Q5o J5o 52s Q4o J4o 43s Q3o Q2o
+
+##f$chart_GTX_Draft_HUSB_8_Limp##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_HUSB_8_Limp Return true Force
+When hand$AQsuited && f$GT_Random < 0.886076 Return true Force
+When hand$AJsuited && f$GT_Random < 0.974359 Return true Force
+When hand$ATsuited && f$GT_Random < 0.933333 Return true Force
+When hand$A5suited && f$GT_Random < 0.797468 Return true Force
+When hand$A4suited && f$GT_Random < 0.075949 Return true Force
+When hand$KJsuited && f$GT_Random < 0.974359 Return true Force
+When hand$KTsuited && f$GT_Random < 0.987013 Return true Force
+When hand$K9suited && f$GT_Random < 0.407895 Return true Force
+When hand$K6suited && f$GT_Random < 0.730769 Return true Force
+When hand$Q8suited && f$GT_Random < 0.987179 Return true Force
+When hand$Q7suited && f$GT_Random < 0.531646 Return true Force
+When hand$Q2suited && f$GT_Random < 0.115385 Return true Force
+When $QJo && f$GT_Random < 0.12987 Return true Force
+When $JTo && f$GT_Random < 0.064103 Return true Force
+When hand$T8suited && f$GT_Random < 0.481013 Return true Force
+When hand$T5suited && f$GT_Random < 0.620253 Return true Force
+When hand$T4suited && f$GT_Random < 0.898734 Return true Force
+When hand$98suited && f$GT_Random < 0.666667 Return true Force
+When hand$95suited && f$GT_Random < 0.179487 Return true Force
+When $J8o && f$GT_Random < 0.316456 Return true Force
+When $T8o && f$GT_Random < 0.532468 Return true Force
+When $98o && f$GT_Random < 0.358974 Return true Force
+When $87o && f$GT_Random < 0.320513 Return true Force
+When hand$74suited && f$GT_Random < 0.679487 Return true Force
+When $Q6o && f$GT_Random < 0.012658 Return true Force
+When $76o && f$GT_Random < 0.392405 Return true Force
+When $T5o && f$GT_Random >= 0.923077 && f$GT_Random <= 1 Return true Force
+When $95o && f$GT_Random >= 0.653846 && f$GT_Random <= 1 Return true Force
+When $85o && f$GT_Random >= 0.538462 && f$GT_Random <= 1 Return true Force
+When $75o && f$GT_Random >= 0.367089 && f$GT_Random <= 1 Return true Force
+When $65o && f$GT_Random >= 0.141026 && f$GT_Random <= 1 Return true Force
+When hand$55 && f$GT_Random < 0.607595 Return true Force
+When hand$53suited && f$GT_Random < 0.164557 Return true Force
+When $54o && f$GT_Random >= 0.582278 && f$GT_Random <= 1 Return true Force
+When hand$42suited && f$GT_Random >= 0.721519 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_HUSB_8_Raise##
+When !f$GT_RandomReady Return false Force
+When hand$AQsuited && f$GT_Random >= 0.886076 && f$GT_Random <= 1 Return true Force
+When hand$AJsuited && f$GT_Random >= 0.974359 && f$GT_Random < 0.987179 Return true Force
+When hand$ATsuited && f$GT_Random >= 0.933333 && f$GT_Random <= 1 Return true Force
+When hand$A8suited && f$GT_Random < 0.088608 Return true Force
+When hand$KJsuited && f$GT_Random >= 0.974359 && f$GT_Random <= 1 Return true Force
+When hand$K9suited && f$GT_Random >= 0.407895 && f$GT_Random < 0.473684 Return true Force
+When hand$K8suited && f$GT_Random < 0.025316 Return true Force
+When hand$Q8suited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.531646 && f$GT_Random < 0.556962 Return true Force
+When hand$98suited && f$GT_Random >= 0.666667 && f$GT_Random < 0.717949 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_HUSB_8_Shove##
+A9s A7s A6s A3s A2s AKo K7s K5s K4s K3s K2s AQo KQo Q6s Q5s Q4s Q3s AJo KJo J7s J6s J5s J4s ATo KTo QTo T7s T6s A9o K9o Q9o J9o T9o 97s 96s A8o K8o Q8o 87s 86s 85s A7o K7o Q7o 76s 75s A6o K6o 65s 64s A5o K5o 54s A4o K4o 44 A3o K3o 33 A2o K2o 22
+
+##f$chart_GTX_Draft_HUSB_8_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_HUSB_8_Shove Return true Force
+When hand$AJsuited && f$GT_Random >= 0.987179 && f$GT_Random <= 1 Return true Force
+When hand$A8suited && f$GT_Random >= 0.088608 && f$GT_Random <= 1 Return true Force
+When hand$A5suited && f$GT_Random >= 0.797468 && f$GT_Random <= 1 Return true Force
+When hand$A4suited && f$GT_Random >= 0.075949 && f$GT_Random <= 1 Return true Force
+When hand$KTsuited && f$GT_Random >= 0.987013 && f$GT_Random <= 1 Return true Force
+When hand$K9suited && f$GT_Random >= 0.473684 && f$GT_Random <= 1 Return true Force
+When hand$K8suited && f$GT_Random >= 0.025316 && f$GT_Random <= 1 Return true Force
+When hand$K6suited && f$GT_Random >= 0.730769 && f$GT_Random <= 1 Return true Force
+When hand$Q7suited && f$GT_Random >= 0.556962 && f$GT_Random <= 1 Return true Force
+When hand$Q2suited && f$GT_Random >= 0.115385 && f$GT_Random <= 1 Return true Force
+When $QJo && f$GT_Random >= 0.12987 && f$GT_Random <= 1 Return true Force
+When $JTo && f$GT_Random >= 0.064103 && f$GT_Random <= 1 Return true Force
+When hand$T8suited && f$GT_Random >= 0.481013 && f$GT_Random <= 1 Return true Force
+When hand$T5suited && f$GT_Random >= 0.620253 && f$GT_Random <= 1 Return true Force
+When hand$T4suited && f$GT_Random >= 0.898734 && f$GT_Random <= 1 Return true Force
+When hand$98suited && f$GT_Random >= 0.717949 && f$GT_Random <= 1 Return true Force
+When hand$95suited && f$GT_Random >= 0.179487 && f$GT_Random <= 1 Return true Force
+When $J8o && f$GT_Random >= 0.316456 && f$GT_Random <= 1 Return true Force
+When $T8o && f$GT_Random >= 0.532468 && f$GT_Random <= 1 Return true Force
+When $98o && f$GT_Random >= 0.358974 && f$GT_Random <= 1 Return true Force
+When $87o && f$GT_Random >= 0.320513 && f$GT_Random <= 1 Return true Force
+When hand$74suited && f$GT_Random >= 0.679487 && f$GT_Random <= 1 Return true Force
+When $Q6o && f$GT_Random >= 0.012658 && f$GT_Random <= 1 Return true Force
+When $76o && f$GT_Random >= 0.392405 && f$GT_Random <= 1 Return true Force
+When hand$55 && f$GT_Random >= 0.607595 && f$GT_Random <= 1 Return true Force
+When hand$53suited && f$GT_Random >= 0.164557 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_HUSB_8_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_HUSB_8_Fold Return 0 Force
+When f$chart_GTX_Draft_HUSB_8_Limp Return 1 Force
+When f$chart_GTX_Draft_HUSB_8_Raise Return 2 Force
+When f$chart_GTX_Draft_HUSB_8_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_BTN_6_Fold##
+Q5s Q4s Q3s Q2s J6s J5s J4s J3s J2s T6s T5s T4s T3s T2s J9o 96s 95s 94s 93s 92s Q8o J8o T8o 98o 85s 84s 83s 82s Q7o J7o T7o 97o 87o 75s 74s 73s 72s Q6o J6o T6o 96o 86o 76o 64s 63s 62s K5o Q5o J5o T5o 95o 85o 75o 65o 54s 53s 52s K4o Q4o J4o T4o 94o 84o 74o 64o 54o 43s 42s K3o Q3o J3o T3o 93o 83o 73o 63o 53o 43o 32s K2o Q2o J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_BTN_6_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_6_Fold Return true Force
+When hand$J7suited && f$GT_Random < 0.269231 Return true Force
+When $T9o && f$GT_Random < 0.184211 Return true Force
+When hand$86suited && f$GT_Random < 0.026667 Return true Force
+When $K6o && f$GT_Random < 0.975309 Return true Force
+When hand$65suited && f$GT_Random < 0.423077 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_6_Limp##
+When !f$GT_RandomReady Return false Force
+When hand$QQ && f$GT_Random < 0.037975 Return true Force
+When hand$J7suited && f$GT_Random >= 0.269231 && f$GT_Random < 0.282051 Return true Force
+When $K6o && f$GT_Random >= 0.975309 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_BTN_6_Raise##
+When !f$GT_RandomReady Return false Force
+When hand$AA && f$GT_Random < 0.050633 Return true Force
+When hand$J7suited && f$GT_Random >= 0.282051 && f$GT_Random < 0.384615 Return true Force
+When hand$97suited && f$GT_Random < 0.051948 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_BTN_6_Shove##
+AKs AQs AJs ATs A9s A8s A7s A6s A5s A4s A3s A2s AKo KK KQs KJs KTs K9s K8s K7s K6s K5s K4s K3s K2s AQo KQo QJs QTs Q9s Q8s Q7s Q6s AJo KJo QJo JJ JTs J9s J8s ATo KTo QTo JTo TT T9s T8s T7s A9o K9o Q9o 99 98s A8o K8o 88 87s A7o K7o 77 76s A6o 66 A5o 55 A4o 44 A3o 33 A2o 22
+
+##f$chart_GTX_Draft_BTN_6_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_BTN_6_Shove Return true Force
+When hand$AA && f$GT_Random >= 0.050633 && f$GT_Random <= 1 Return true Force
+When hand$QQ && f$GT_Random >= 0.037975 && f$GT_Random <= 1 Return true Force
+When hand$J7suited && f$GT_Random >= 0.384615 && f$GT_Random <= 1 Return true Force
+When $T9o && f$GT_Random >= 0.184211 && f$GT_Random <= 1 Return true Force
+When hand$97suited && f$GT_Random >= 0.051948 && f$GT_Random <= 1 Return true Force
+When hand$86suited && f$GT_Random >= 0.026667 && f$GT_Random <= 1 Return true Force
+When hand$65suited && f$GT_Random >= 0.423077 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_BTN_6_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_BTN_6_Fold Return 0 Force
+When f$chart_GTX_Draft_BTN_6_Limp Return 1 Force
+When f$chart_GTX_Draft_BTN_6_Raise Return 2 Force
+When f$chart_GTX_Draft_BTN_6_Shove Return 3 Force
+When Others Return -1 Force
+
+##list_GTX_Draft_HUSB_6_Fold##
+72s 62s 95o T4o 94o 84o 74o 64o 54o 42s T3o 93o 83o 73o 63o 53o 43o 32s J2o T2o 92o 82o 72o 62o 52o 42o 32o
+
+##f$chart_GTX_Draft_HUSB_6_Fold##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_HUSB_6_Fold Return true Force
+When hand$83suited && f$GT_Random < 0.518987 Return true Force
+When hand$82suited && f$GT_Random < 0.177215 Return true Force
+When $96o && f$GT_Random < 0.166667 Return true Force
+When $86o && f$GT_Random < 0.151899 Return true Force
+When hand$63suited && f$GT_Random < 0.987342 Return true Force
+When $T5o && f$GT_Random < 0.807692 Return true Force
+When $85o && f$GT_Random < 0.936709 Return true Force
+When $75o && f$GT_Random < 0.56962 Return true Force
+When $65o && f$GT_Random < 0.936709 Return true Force
+When hand$52suited && f$GT_Random < 0.316456 Return true Force
+When $J3o && f$GT_Random < 0.594937 Return true Force
+When Others Return false Force
+
+##list_GTX_Draft_HUSB_6_Limp##
+AA KK QQ JJ TT T2s 99 94s 93s 92s 88 84s 73s T6o J5o J4o 43s
+
+##f$chart_GTX_Draft_HUSB_6_Limp##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_HUSB_6_Limp Return true Force
+When hand$A5suited && f$GT_Random < 0.153846 Return true Force
+When hand$QJsuited && f$GT_Random < 0.441558 Return true Force
+When hand$QTsuited && f$GT_Random < 0.289474 Return true Force
+When hand$Q5suited && f$GT_Random < 0.448718 Return true Force
+When hand$JTsuited && f$GT_Random < 0.74026 Return true Force
+When hand$J9suited && f$GT_Random < 0.12987 Return true Force
+When hand$J8suited && f$GT_Random < 0.077922 Return true Force
+When hand$J7suited && f$GT_Random < 0.628205 Return true Force
+When hand$T9suited && f$GT_Random < 0.688312 Return true Force
+When hand$T8suited && f$GT_Random < 0.371795 Return true Force
+When hand$T3suited && f$GT_Random < 0.589744 Return true Force
+When hand$83suited && f$GT_Random >= 0.518987 && f$GT_Random <= 1 Return true Force
+When hand$82suited && f$GT_Random >= 0.177215 && f$GT_Random <= 1 Return true Force
+When $97o && f$GT_Random < 0.168831 Return true Force
+When hand$77 && f$GT_Random < 0.628205 Return true Force
+When hand$74suited && f$GT_Random < 0.589744 Return true Force
+When $96o && f$GT_Random >= 0.166667 && f$GT_Random <= 1 Return true Force
+When $86o && f$GT_Random >= 0.151899 && f$GT_Random <= 1 Return true Force
+When $76o && f$GT_Random < 0.294872 Return true Force
+When hand$66 && f$GT_Random < 0.607595 Return true Force
+When hand$63suited && f$GT_Random >= 0.987342 && f$GT_Random <= 1 Return true Force
+When $T5o && f$GT_Random >= 0.807692 && f$GT_Random <= 1 Return true Force
+When $85o && f$GT_Random >= 0.936709 && f$GT_Random <= 1 Return true Force
+When $75o && f$GT_Random >= 0.56962 && f$GT_Random <= 1 Return true Force
+When $65o && f$GT_Random >= 0.936709 && f$GT_Random <= 1 Return true Force
+When hand$53suited && f$GT_Random < 0.038462 Return true Force
+When hand$52suited && f$GT_Random >= 0.316456 && f$GT_Random <= 1 Return true Force
+When $J3o && f$GT_Random >= 0.594937 && f$GT_Random <= 1 Return true Force
+When $Q2o && f$GT_Random < 0.278481 Return true Force
+When Others Return false Force
+
+##f$chart_GTX_Draft_HUSB_6_Raise##
+When !f$GT_RandomReady Return false Force
+When Others Return false Force
+
+##list_GTX_Draft_HUSB_6_Shove##
+AKs AQs AJs ATs A9s A8s A7s A6s A4s A3s A2s AKo KQs KJs KTs K9s K8s K7s K6s K5s K4s K3s K2s AQo KQo Q9s Q8s Q7s Q6s Q4s Q3s Q2s AJo KJo QJo J6s J5s J4s J3s J2s ATo KTo QTo JTo T7s T6s T5s T4s A9o K9o Q9o J9o T9o 98s 97s 96s 95s A8o K8o Q8o J8o T8o 98o 87s 86s 85s A7o K7o Q7o J7o T7o 87o 76s 75s A6o K6o Q6o J6o 65s 64s A5o K5o Q5o 55 54s A4o K4o Q4o 44 A3o K3o Q3o 33 A2o K2o 22
+
+##f$chart_GTX_Draft_HUSB_6_Shove##
+When !f$GT_RandomReady Return false Force
+When list_GTX_Draft_HUSB_6_Shove Return true Force
+When hand$A5suited && f$GT_Random >= 0.153846 && f$GT_Random <= 1 Return true Force
+When hand$QJsuited && f$GT_Random >= 0.441558 && f$GT_Random <= 1 Return true Force
+When hand$QTsuited && f$GT_Random >= 0.289474 && f$GT_Random <= 1 Return true Force
+When hand$Q5suited && f$GT_Random >= 0.448718 && f$GT_Random <= 1 Return true Force
+When hand$JTsuited && f$GT_Random >= 0.74026 && f$GT_Random <= 1 Return true Force
+When hand$J9suited && f$GT_Random >= 0.12987 && f$GT_Random <= 1 Return true Force
+When hand$J8suited && f$GT_Random >= 0.077922 && f$GT_Random <= 1 Return true Force
+When hand$J7suited && f$GT_Random >= 0.628205 && f$GT_Random <= 1 Return true Force
+When hand$T9suited && f$GT_Random >= 0.688312 && f$GT_Random <= 1 Return true Force
+When hand$T8suited && f$GT_Random >= 0.371795 && f$GT_Random <= 1 Return true Force
+When hand$T3suited && f$GT_Random >= 0.589744 && f$GT_Random <= 1 Return true Force
+When $97o && f$GT_Random >= 0.168831 && f$GT_Random <= 1 Return true Force
+When hand$77 && f$GT_Random >= 0.628205 && f$GT_Random <= 1 Return true Force
+When hand$74suited && f$GT_Random >= 0.589744 && f$GT_Random <= 1 Return true Force
+When $76o && f$GT_Random >= 0.294872 && f$GT_Random <= 1 Return true Force
+When hand$66 && f$GT_Random >= 0.607595 && f$GT_Random <= 1 Return true Force
+When hand$53suited && f$GT_Random >= 0.038462 && f$GT_Random <= 1 Return true Force
+When $Q2o && f$GT_Random >= 0.278481 && f$GT_Random <= 1 Return true Force
+When Others Return false Force
+
+##f$GTX_Draft_HUSB_6_Action##
+When !f$GT_RandomReady Return -1 Force
+When f$chart_GTX_Draft_HUSB_6_Fold Return 0 Force
+When f$chart_GTX_Draft_HUSB_6_Limp Return 1 Force
+When f$chart_GTX_Draft_HUSB_6_Raise Return 2 Force
+When f$chart_GTX_Draft_HUSB_6_Shove Return 3 Force
+When Others Return -1 Force
+
