@@ -34,3 +34,8 @@ O bloqueio de fonte exata foi resolvido. [Novo candidato](src/DeepGT_R10o_01_OFF
 
 ## DeepGT R10Q — candidato offline (28/11/2026)
 [R10Q](src/DeepGT_R10Q_OFFLINE.txt) · [Especificação, testes e gates](docs/DEEPGT_R10Q.md). R10P permanece congelada. Não homologado; parser/replay offline e demais gates pendentes.
+
+
+## R10r - checkpoint offline (2026-11-30)
+
+[Audit and gates](https://github.com/pmartins87/DeepGT/blob/audit/r10r-offline-20261130/docs/R10R_20261130.md) | [Candidate](https://github.com/pmartins87/DeepGT/blob/audit/r10r-offline-20261130/src/DeepGT_R10r.txt). Bounded source-gap TP defense, nominal partial-BB proof, first-action chart snapshot guard. Original ranges, chart frequencies and 50% commitment preserved. 3174 expression-model checks passed; native offline parser/replay and bounded regression pending. No live promotion.
