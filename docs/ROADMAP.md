@@ -136,3 +136,8 @@ Auditoria estática de histórico/RNG: 430 rotas, zero incompatibilidade estrutu
 
 ### DeepGTX — ordem de conclusão reafirmada pelo usuário (2026-11-29)
 Concluir implementação das charts de estudo antes de solicitar qualquer teste nativo ao usuário. X4-06 é o próximo gate prioritário: distinguir ausência de reach na fonte de erro de leitura, verificar consistência das matrizes disponíveis e documentar lacunas reais. 276 rotas baixas existentes; 139 matrizes com 169 células conhecidas, 133 parcialmente conhecidas, 4 vazias. As quatro vazias (396/404/405/407; I20261128-226/276/277/279) são BTN após limp 4 BB, legenda Call 100%, sem suporte legível no raster V2; raiz I20261128-236 tem legenda limp 0,02%. A legenda não identifica por si só o suporte individual; não preencher com frequência inventada. Originais/ZIP consolidado anteriormente recebidos não estão disponíveis no runtime atual nem arquivados no GitHub; recuperar antes de concluir. A ausência de reach legítima não é uma chart faltante. HU 4 BB após limp não exibido na fonte continua lacuna distinta. Sem alteração executável; não solicitar teste nativo até fechamento do escopo de estudo. [Relatório](DEEPGTX_IMPLEMENTATION.md).
+
+
+## R10r - checkpoint offline (2026-11-30)
+
+[Audit and gates](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/docs/R10R_20261130.md) | [DeepGTX R10r candidate](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/src/DeepGTX_R10r.txt). Bounded source-gap TP defense, nominal partial-BB proof, first-action chart snapshot guard. Original ranges, chart frequencies and 50% commitment preserved. 3174 expression-model checks passed; native offline parser/replay and bounded regression pending. No live promotion.
