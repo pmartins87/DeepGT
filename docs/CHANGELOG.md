@@ -158,3 +158,8 @@ Auditoria estática de histórico/RNG: 430 rotas, zero incompatibilidade estrutu
 ## R10r - checkpoint offline (2026-11-30)
 
 [Audit and gates](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/docs/R10R_20261130.md) | [DeepGTX R10r candidate](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/src/DeepGTX_R10r.txt). Bounded source-gap TP defense, nominal partial-BB proof, first-action chart snapshot guard. Original ranges, chart frequencies and 50% commitment preserved. 3174 expression-model checks passed; native offline parser/replay and bounded regression pending. No live promotion.
+
+
+## R10r - complementary checkpoint (2026-11-30)
+
+[Current audit](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/docs/R10R_20261130.md) | [Current candidate](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/src/DeepGTX_R10r.txt). Same R10r filename; current SHA256 `dd8c91ef84506620be40300f459deb160f3f491ffc7d63fba4256f1a87829c16`, blob `29dc8889e038c957642cf72254603e5c8d874982`; prior bytes preserved in Git history. Microbet readiness sum tolerance 0.995..1.005; existing score/20% cap unchanged. 3wBBvSB source-gap TP call/call on no-completion rivers, including lower paired card: call up to 100%; explicit source paths and prior AQ/AK preserved. 3658 expression-model checks PASS, native offline load/replay J8/Q7 and prior fixtures pending. No promotion or commitment change.
