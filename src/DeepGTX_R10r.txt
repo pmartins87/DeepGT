@@ -5,6 +5,11 @@
 //**************************************************************************************************************************************
 ##notes##
 // DeepGTX_R10r.txt
+// R10R COMPLEMENT - 2026-11-30; same version by user instruction.
+// MicroScore readiness accepts probability sums within 0.005 of unity; individual bounds retained.
+// 3wBBvSB TP after flop/turn calls: source-gap CALL through 100% on no-completion rivers,
+// including a newly paired lower board card. Explicit source branches retain priority.
+// Prior AQ/AK, preflop, commitment, ranges and sizing unchanged. Offline replay pending.
 // R10R OFFLINE STUDY - 2026-11-30. Preserve the supplied R10Q/GTX parents.
 // Source-gap river defense: two audited histories, top-3 kickers, caps 100/75/50.
 // Explicit source-owned actions, commitment, handlists and all-in policy unchanged.
@@ -34943,7 +34948,8 @@ When nopponentsplaying != 1 && nopponentsplaying != 2 Return false Force
 When IsRiver && !f$R10Q_ExactRiverCounts Return false Force
 When IsRiver && HandIsHeadsup Return true Force
 When prwin < 0 || prwin > 1 || prtie < 0 || prtie > 1 || prlos < 0 || prlos > 1 Return false Force
-When prwin + prtie + prlos < 0.999999 || prwin + prtie + prlos > 1.000001 Return false Force
+// Allow small numerical / concurrent-read discrepancies; reject materially inconsistent data.
+When prwin + prtie + prlos < 0.995 || prwin + prtie + prlos > 1.005 Return false Force
 When Others Return true Force
 
 ##f$R10Q_MicroScore##
@@ -51853,14 +51859,20 @@ When Others Return 0 Force
 
 ##f$R10R_TPRiverGapCall##
 // Offline study extension only. First river bet, one opponent; no new raises.
-// Narrow histories: 3wSBvBB paired-high-TP delay bet/call; 3wBTNvBB call/call.
-// Top 3 kickers; no four-flush/one-card straight/new pair or board-only value.
+// Narrow histories: 3wSBvBB delay bet/call; 3wBTNvBB and 3wBBvSB call/call.
+// Prior top-3 kicker limits preserved; 3wBBvSB no-completion branch accepts any TP kicker.
+// No four-flush, one-card straight or board-only value; low river pair allowed only in new branch.
 // Use actual capped chip price with matched pot; thresholds are gap-fill, not source quotes.
 When !IsRiver || !HandIsHeadsup || nopponentsplaying != 1 || !f$R10Q_ExactRiverCounts || nhandslo <= 0 Return false Force
 When !f$R10Q_LegalCall || bblind <= 0 || f$bblind_BKP <= 0 || f$PotERROR || potcommon <= 0 || currentbet != 0 || didbetsize || didraisround4 || BotCalledOnRiver Return false Force
 When headsupchair < 0 || headsupchair > 9 || headsupchair = userchair || currentbet_headsupchair <= 0 || potplayer != currentbet_headsupchair || call > currentbet_headsupchair || (call != balance && call != currentbet_headsupchair) Return false Force
-When !f$hand_JustTopPair || f$NumberOfBetterKickers < 0 || f$NumberOfBetterKickers > 2 || npcbits = 0 || pokerval <= pokervalcommon || f$hand_dead || f$hand_zombie Return false Force
-When OneCardFlushPossible || OneCardStraightPossible || TwoPairOnBoard || f$river_Paired || user_plan_call_on_noncpl_turn_and_river Return false Force
+When !f$hand_JustTopPair || npcbits = 0 || pokerval <= pokervalcommon || f$hand_dead || f$hand_zombie Return false Force
+When OneCardFlushPossible || OneCardStraightPossible || TwoPairOnBoard || user_plan_call_on_noncpl_turn_and_river Return false Force
+// 3wBBvSB TP Q3/Q4 source gap: the MP/BP third-barrel fold does not own current TP.
+// A lower board pair alone does not disable this no-completion call-down.
+When f$game_3wBBvSB && f$Init_Villain && BotCalledOnFlop && !BotRaisedOnFlop && BotCalledOnTurn && !BotRaisedOnTurn && !f$river_Completed && (!f$river_Paired || RiverCard < TopPairRank) Return (call <= potcommon) Force
+// Prior two R10R histories retain their original kicker and river-pair exclusions.
+When f$NumberOfBetterKickers < 0 || f$NumberOfBetterKickers > 2 || f$river_Paired Return false Force
 When !(f$game_3wSBvBB && Position = First && f$Init_GotRaised_Or_Isolated && TopPairRank >= 11 && (FirstFlopCard = SecondFlopCard || FirstFlopCard = ThirdFlopCard || SecondFlopCard = ThirdFlopCard) && BotCheckedOnFlop && !BotCalledOnFlop && !BotRaisedOnFlop && BotRaisedOnTurn && BotCalledOnTurn && BotCheckedOnRiver) && !(f$game_3wBTNvBB && Position = Last && f$Init_Villain && !PairOnBoard && BotCalledOnFlop && !BotRaisedOnFlop && BotCalledOnTurn && !BotRaisedOnTurn) Return false Force
 When (FlushPossible && !FlushPossibleOnTurn) || (StraightPossible && !StraightPossibleOnTurn) Return (2*call <= potcommon) Force
 When f$river_Completed Return (4*call <= 3*potcommon) Force
