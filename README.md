@@ -45,3 +45,8 @@ DeepGTX checkpoint vigente: [276 cenários baixos mapeados, 173 calls avaliados 
 Checkpoint DeepGTX V2: [135 matrizes de estudo, 141 lacunas explícitas, 276 cenários classificados](docs/DEEPGTX_GEOMETRY_V2.md). Revisão geral de raster encerrada. Sem integração nativa; R10Q congelado.
 
 DeepGTX — [primeira implementação integrada](docs/DEEPGTX_IMPLEMENTATION.md) · [código candidato](src/DeepGTX_OFFLINE.txt). 430 rotas preflop, 11 buckets. R10Q e postflop preservados. Revisão e testes offline nativos pendentes. DeepGTX é o nome único do produto.
+
+
+## R10r - checkpoint offline (2026-11-30)
+
+[Audit and gates](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/docs/R10R_20261130.md) | [DeepGTX R10r candidate](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/src/DeepGTX_R10r.txt). Bounded source-gap TP defense, nominal partial-BB proof, first-action chart snapshot guard. Original ranges, chart frequencies and 50% commitment preserved. 3174 expression-model checks passed; native offline parser/replay and bounded regression pending. No live promotion.
