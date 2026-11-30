@@ -65,3 +65,8 @@ Auditoria estática de stack/ante concluída: 276 estados nominais, 1552 perturb
 
 ### DeepGTX — X4-05 (2026-11-29)
 Auditoria estática de histórico/RNG: 430 rotas, zero incompatibilidade estrutural de predecessor; 276 seletores baixos com readiness e sem sorteio direto. 5057 casos de bookkeeping modelados sem falha nas asserções. Sem mudança de código (`0cc568f0e5d5904863529e1ee07d3d55626b40f2`); confirmação de ação, cache e ciclo nativo ainda não demonstrados. Próximo X4-06 ranges/frequências. [Evidência](DEEPGTX_IMPLEMENTATION.md).
+
+
+## R10r - checkpoint offline (2026-11-30)
+
+[Audit and gates](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/docs/R10R_20261130.md) | [DeepGTX_R10r.txt](https://github.com/pmartins87/DeepGT/blob/audit/deepgtx-r10r-20261130/src/DeepGTX_R10r.txt). User-authorized bounded river source-gap defense (AQ/AK) and nominal short-BB proof; first-action GT snapshot refresh/rejection; charts and frequencies frozen; 50% commitment unchanged. Exact supplied parent preserved; candidate SHA256 `39eddba0f4f146dba4109e8f2ac85a56d8e98b74530fae3a60c9aa56131cbef5`, blob `1dc050847c90721a30712176ac898251ef6dd976`. 3174 package expression checks PASS; no native parser/replay yet. Next gate: native offline load, targeted AQ/AK and 96s/Q6s replay, source-fold/board/price controls, RNG and historical snapshot continuity, then bounded regression. No live promotion. See audit for precise scope and limitations.
