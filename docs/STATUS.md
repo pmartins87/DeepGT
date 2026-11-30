@@ -142,3 +142,8 @@ DeepGT R10p-01 offline, explicitly authorized 2026-11-28. Exact R10p UNIV01 base
 
 ## R10Q — candidato offline (2026-11-28)
 R10P congelada. R10Q autorizada e criada em branch de auditoria separada: [especificação, testes e gates](DEEPGT_R10Q.md). Blob 857049402c7560909bc6dc193fc25d2a3dd96008; parent e14cda316d775b536acd449ee6a0a643602dbd50. Microbets flop/turn/river HU e 3-way, proxy HandPower k=5 e preço <=20%; nuts river com prova exata; flush/FD relativo. 3.483 verificações aritméticas e diff estático, sem homologação nativa. Não promover. Próximo gate: parser/replay offline, verificar PrWin/empates, nuts, fronteiras de preço, contribuição de flush e regressão. Roadmap anterior permanece.
+
+
+## R10r - checkpoint offline (2026-11-30)
+
+[Audit and gates](https://github.com/pmartins87/DeepGT/blob/audit/r10r-offline-20261130/docs/R10R_20261130.md) | [DeepGT_R10r.txt](https://github.com/pmartins87/DeepGT/blob/audit/r10r-offline-20261130/src/DeepGT_R10r.txt). User-authorized bounded river source-gap defense (AQ/AK) and nominal short-BB proof; first-action GT snapshot refresh/rejection; charts and frequencies frozen; 50% commitment unchanged. Exact supplied parent preserved; candidate SHA256 `05e3fbd9eac1c06ca9b88397f71c42c79b09d0265d7a4c85b0c7a0f220f13300`, blob `af1a5f02bb1ae0a161653a865c5219937fdb5249`. 3174 package expression checks PASS; no native parser/replay yet. Next gate: native offline load, targeted AQ/AK and 96s/Q6s replay, source-fold/board/price controls, RNG and historical snapshot continuity, then bounded regression. No live promotion. See audit for precise scope and limitations.
