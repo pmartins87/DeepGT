@@ -1,0 +1,27 @@
+{
+  "stage": "R10S Consolidated 02A P1-C history narrowing offline",
+  "parent_blob": "a8e06b6a41509e7ecbc96693be130796face92e2",
+  "parent_sha256": "e26ee126d2ce71f55fff0f4f44ce77d69626f56f1312aa92bb54709af0862db3",
+  "sha256": "8e69709c75d5cd6775a17daf4eb8958e0c4fa1012ed29ca9effc17006a78855d",
+  "operations": [
+    {
+      "before": "// R10S CONSOLIDATED 02: P1-C, 3wSBvBB source doc6 paragraphs 69-76. Local completed-turn check and bounded safe-river XR; no global CleanRiver change, no new helper, no sizing change. Static candidate only; native validation pending.\r\n",
+      "after": "// R10S CONSOLIDATED 02: P1-C, 3wSBvBB source doc6 paragraphs 69-76. Local completed-turn check and bounded safe-river XR; no global CleanRiver change, no new helper, no sizing change. Static candidate only; native validation pending.\r\n// R10S CONSOLIDATED 02A: B100 flag also requires exactly one recorded turn raise/betsize attempt (OH DoBetPot registers betsize). Exclude ambiguous multiple aggression; no native replay.\r\n"
+    },
+    {
+      "before": "When IsRiver && f$game_3wSBvBB && HandIsHeadsup && Position = First && TurnCardIsOvercardToBoard && f$turn_Completed && BotCheckedOnFlop && !BotCalledOnFlop && !BotRaisedOnFlop && ((user_DC12AR_3wSBvBB_2P_OC_2xCPL_LP_XC && f$pot_Limped && f$turn_SuperCompleted && BotCheckedOnTurn && BotCalledOnTurn && !BotRaisedOnTurn) || (user_DC12A_3wSBvBB_2P_CPL_B100_XR_River && !f$turn_SuperCompleted && BotRaisedOnTurn && !BotCheckedOnTurn && !BotCalledOnTurn)) && (f$hand_TwoPairsOrBetter && pokerval > pokervalcommon) && !BotCalledOnRiver && !didraisround4 && !didbetsizeround4 && currentbet = 0 && BotCheckedOnRiver && ismyturn && f$AmountToCall_BKP > 0 && call > 0 && call < balance && (myturnbits BitAnd 8) != 0 && nopponentsallin = 0 && !f$river_Paired && !OneCardFlushPossible && !OneCardStraightPossible && (!FlushPossible || FlushPossibleOnTurn) &&\r\n",
+      "after": "When IsRiver && f$game_3wSBvBB && HandIsHeadsup && Position = First && TurnCardIsOvercardToBoard && f$turn_Completed && BotCheckedOnFlop && !BotCalledOnFlop && !BotRaisedOnFlop && ((user_DC12AR_3wSBvBB_2P_OC_2xCPL_LP_XC && f$pot_Limped && f$turn_SuperCompleted && BotCheckedOnTurn && BotCalledOnTurn && !BotRaisedOnTurn) || (user_DC12A_3wSBvBB_2P_CPL_B100_XR_River && !f$turn_SuperCompleted && (didraisround3 + didbetsizeround3 = 1) && !BotCheckedOnTurn && !BotCalledOnTurn)) && (f$hand_TwoPairsOrBetter && pokerval > pokervalcommon) && !BotCalledOnRiver && !didraisround4 && !didbetsizeround4 && currentbet = 0 && BotCheckedOnRiver && ismyturn && f$AmountToCall_BKP > 0 && call > 0 && call < balance && (myturnbits BitAnd 8) != 0 && nopponentsallin = 0 && !f$river_Paired && !OneCardFlushPossible && !OneCardStraightPossible && (!FlushPossible || FlushPossibleOnTurn) &&\r\n"
+    },
+    {
+      "before": "When IsRiver && f$game_3wSBvBB && HandIsHeadsup && Position = First && TurnCardIsOvercardToBoard && f$turn_Completed && BotCheckedOnFlop && !BotCalledOnFlop && !BotRaisedOnFlop && ((user_DC12AR_3wSBvBB_2P_OC_2xCPL_LP_XC && f$pot_Limped && f$turn_SuperCompleted && BotCheckedOnTurn && BotCalledOnTurn && !BotRaisedOnTurn) || (user_DC12A_3wSBvBB_2P_CPL_B100_XR_River && !f$turn_SuperCompleted && BotRaisedOnTurn && !BotCheckedOnTurn && !BotCalledOnTurn)) && (f$hand_TwoPairsOrBetter && pokerval > pokervalcommon) && !BotCalledOnRiver && !didraisround4 && !didbetsizeround4 && currentbet = 0 && !BotCheckedOnRiver && ismyturn && f$AmountToCall_BKP = 0 && call = 0 && (myturnbits BitAnd 4) != 0 Check Force\r\n",
+      "after": "When IsRiver && f$game_3wSBvBB && HandIsHeadsup && Position = First && TurnCardIsOvercardToBoard && f$turn_Completed && BotCheckedOnFlop && !BotCalledOnFlop && !BotRaisedOnFlop && ((user_DC12AR_3wSBvBB_2P_OC_2xCPL_LP_XC && f$pot_Limped && f$turn_SuperCompleted && BotCheckedOnTurn && BotCalledOnTurn && !BotRaisedOnTurn) || (user_DC12A_3wSBvBB_2P_CPL_B100_XR_River && !f$turn_SuperCompleted && (didraisround3 + didbetsizeround3 = 1) && !BotCheckedOnTurn && !BotCalledOnTurn)) && (f$hand_TwoPairsOrBetter && pokerval > pokervalcommon) && !BotCalledOnRiver && !didraisround4 && !didbetsizeround4 && currentbet = 0 && !BotCheckedOnRiver && ismyturn && f$AmountToCall_BKP = 0 && call = 0 && (myturnbits BitAnd 4) != 0 Check Force\r\n"
+    }
+  ],
+  "checks": {
+    "counterCases": 16,
+    "admittedCounterCases": 2,
+    "reverseExact": true,
+    "native": false
+  },
+  "limitation": "History counters record registered action, not independent monetary execution proof; ambiguous repeated attempts excluded locally. B100 flag is planned size, actual execution pending offline."
+}
