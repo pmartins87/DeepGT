@@ -1,0 +1,4 @@
+'use strict';
+// node r10s_consolidated_02_rebuild.js parent.txt manifest.json output.txt
+const fs=require('node:fs'), crypto=require('node:crypto'), assert=require('node:assert/strict');
+const [parent,mp,out]=process.argv.slice(2); assert(parent&&mp&&out); const m=JSON.parse(fs.readFileSync(mp,'utf8')); const bytes=fs.readFileSync(parent);const sha=b=>crypto.createHash('sha256').update(b).digest('hex');assert.equal(sha(bytes),m.parent_sha256);let s=bytes.toString('ascii');assert(Buffer.from(s,'ascii').equals(bytes)); for(const op of m.operations){assert.equal(s.split(op.before).length,2);s=s.replace(op.before,()=>op.after);}const b=Buffer.from(s,'ascii');assert.equal(sha(b),m.sha256);fs.writeFileSync(out,b,{flag:'wx'}); console.log('PASS exact parent, three unique local operations, exact output hash; static only');
