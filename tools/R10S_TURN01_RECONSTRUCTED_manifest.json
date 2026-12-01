@@ -1,0 +1,73 @@
+{
+  "variant": "DeepGT",
+  "status": "RECONSTRUCTED_OFFLINE_ONLY_NOT_ORIGINAL_NOT_NATIVE_VALIDATED",
+  "originalTurnSha": "b217c2366cfdc03011c795addb10e7bf6583aa9c2b9124ae25138f6237d4d0bf",
+  "parentSha": "6b5fafcacc16ba68bcd35838f7c9550b65bdd797a2609bf5c3d6a8cd5a8e7cd9",
+  "parentBlob": "2620cb4e8535d4840c36af38fd4f188ed7cd4a66",
+  "newSha": "e62fd62a69ec48fb40b7fd18fbd0410ade5f5a676bb702045448386917a9d9d3",
+  "blob": "da4b35dbe2b52d3050833ffcef49f90658b5382c",
+  "bytes": 2207660,
+  "sectionsBefore": 2488,
+  "sectionsAfter": 2489,
+  "modified": [
+    "notes",
+    "f$move_turn_Call_vs_Normal_Cbet"
+  ],
+  "added": [
+    "f$R10S_T01_TurnTPContinuation"
+  ],
+  "lists": 917,
+  "scriptPath": "tools/r10s_turn01_reconstruct_20261201.js",
+  "scriptBlob": "97d16bf44cb496e1f4b27e2b9a6d285085558c7e",
+  "model": {
+    "grid": 1152,
+    "eligible": 28,
+    "above52": 16,
+    "singleNegativeControls": 54,
+    "positiveControls": 2,
+    "fixtureK7": "model pass; unprinted native fields assumed",
+    "fixtureT4Actual150": "model excluded",
+    "t4prices": [
+      {
+        "pct": 25,
+        "pass": true
+      },
+      {
+        "pct": 50,
+        "pass": true
+      },
+      {
+        "pct": 52,
+        "pass": true
+      },
+      {
+        "pct": 60,
+        "pass": true
+      },
+      {
+        "pct": 66,
+        "pass": true
+      },
+      {
+        "pct": 75,
+        "pass": true
+      },
+      {
+        "pct": 76,
+        "pass": false
+      },
+      {
+        "pct": 100,
+        "pass": false
+      },
+      {
+        "pct": 150,
+        "pass": false
+      }
+    ]
+  },
+  "artifactPath": "src/DeepGT_R10s_TURN01_RECONSTRUCTED_OFFLINE.txt",
+  "artifactCommit": "9a827be6bc4415472e77a521e3cb3835e2ed7a55",
+  "scriptCommit": "96c9ec655641f6a0bcda8b0bf7f24888700d3248",
+  "readbackVerified": true
+}
