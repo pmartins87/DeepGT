@@ -1,0 +1,72 @@
+{
+  "variant": "DeepGTX",
+  "status": "RECONSTRUCTED_OFFLINE_ONLY_NOT_ORIGINAL_NOT_NATIVE_VALIDATED",
+  "originalTurnSha": "e041f8ac948c0fe01ac958772ae45071df31c0a7a4ac62ab937aabe76005c78d",
+  "parentSha": "396d0002cb5e24802551491abc8e22d30278c5475e0a9f7338aeabaf521b8667",
+  "parentBlob": "922340dc9e03e26b42f5360b1def5a40ed59efef",
+  "newSha": "781b04c8c36948fe389431dbc80770a7f454198306f0fc09fb2821e1dfc799bb",
+  "blob": "bce52a32fefcb70d3e0b045174085a9be3b22489",
+  "bytes": 3046553,
+  "sectionsBefore": 3349,
+  "sectionsAfter": 3350,
+  "modified": [
+    "notes",
+    "f$move_turn_Call_vs_Normal_Cbet"
+  ],
+  "added": [
+    "f$R10S_T01_TurnTPContinuation"
+  ],
+  "lists": 1491,
+  "scriptPath": "tools/r10s_turn01_reconstruct_20261201.js",
+  "scriptBlob": "97d16bf44cb496e1f4b27e2b9a6d285085558c7e",
+  "model": {
+    "grid": 1152,
+    "eligible": 28,
+    "above52": 16,
+    "singleNegativeControls": 54,
+    "positiveControls": 2,
+    "fixtureK7": "model pass; unprinted native fields assumed",
+    "fixtureT4Actual150": "model excluded",
+    "t4prices": [
+      {
+        "pct": 25,
+        "pass": true
+      },
+      {
+        "pct": 50,
+        "pass": true
+      },
+      {
+        "pct": 52,
+        "pass": true
+      },
+      {
+        "pct": 60,
+        "pass": true
+      },
+      {
+        "pct": 66,
+        "pass": true
+      },
+      {
+        "pct": 75,
+        "pass": true
+      },
+      {
+        "pct": 76,
+        "pass": false
+      },
+      {
+        "pct": 100,
+        "pass": false
+      },
+      {
+        "pct": 150,
+        "pass": false
+      }
+    ]
+  },
+  "modelEvidence": "All three helpers were built and tested in the previous execution before publication; GTX readback equals deterministic expected bytes, common script and helper verified. No native replay.",
+  "artifactPath": "src/DeepGTX_R10s_TURN01_RECONSTRUCTED_OFFLINE.txt",
+  "readbackVerified": true
+}
