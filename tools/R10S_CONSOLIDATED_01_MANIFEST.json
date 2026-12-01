@@ -1,0 +1,93 @@
+{
+  "parent_blob": "bce52a32fefcb70d3e0b045174085a9be3b22489",
+  "parent_sha256": "781b04c8c36948fe389431dbc80770a7f454198306f0fc09fb2821e1dfc799bb",
+  "blob": "d2ef07883f0643be6bf3cafac5d40c2935f1612d",
+  "sha256": "64b23d4bd07100467f2e8cfe2cfe0d2da5969c0a2ec18cd65c90830e065dfd71",
+  "branch": "audit/deepgtx-r10s-consolidated-offline-20261201",
+  "path": "src/DeepGTX_R10s_CONSOLIDATED_01_OFFLINE.txt",
+  "counts": {
+    "B-flop": 3,
+    "B-turn": 3,
+    "A": 5
+  },
+  "changes": [
+    {
+      "line": 1824,
+      "section": "f$flop_Call",
+      "group": "B-flop",
+      "before": "When IsFlop && f$game_3wBlinds_vBTN && f$Init_Villain && ((f$AmountToCall_BKP*f$bblind_BKP)) > 0 && f$hand_HighMP && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.60*potcommon) Set user_BlindsX2pp_XC_Pair\r",
+      "after": "When IsFlop && f$game_3wBlinds_vBTN && f$Init_Villain && ((f$AmountToCall_BKP*f$bblind_BKP)) > 0 && f$hand_HighMP && !f$hand_TopPairOrBetter && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.60*potcommon) Set user_BlindsX2pp_XC_Pair\r"
+    },
+    {
+      "line": 1825,
+      "section": "f$flop_Call",
+      "group": "B-flop",
+      "before": "When IsFlop && f$game_3wBlinds_vBTN && f$Init_Villain && ((f$AmountToCall_BKP*f$bblind_BKP)) > 0 && f$hand_HighMP && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.60*potcommon) Return true Force\r",
+      "after": "When IsFlop && f$game_3wBlinds_vBTN && f$Init_Villain && ((f$AmountToCall_BKP*f$bblind_BKP)) > 0 && f$hand_HighMP && !f$hand_TopPairOrBetter && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.60*potcommon) Return true Force\r"
+    },
+    {
+      "line": 1826,
+      "section": "f$flop_Call",
+      "group": "B-flop",
+      "before": "When IsFlop && f$game_3wBlinds_vBTN && f$Init_Villain && ((f$AmountToCall_BKP*f$bblind_BKP)) > (0.60*potcommon) && f$hand_HighMP Return false Force\r",
+      "after": "When IsFlop && f$game_3wBlinds_vBTN && f$Init_Villain && ((f$AmountToCall_BKP*f$bblind_BKP)) > (0.60*potcommon) && f$hand_HighMP && !f$hand_TopPairOrBetter Return false Force\r"
+    },
+    {
+      "line": 1999,
+      "section": "f$turn_Raise",
+      "group": "B-turn",
+      "before": "When IsTurn && f$game_3wBlinds_vBTN && f$AmountToCall_BKP > 0 && user_BlindsX2pp_XC_Pair && f$hand_HighMP Return false Force // SS-343\r",
+      "after": "When IsTurn && f$game_3wBlinds_vBTN && f$AmountToCall_BKP > 0 && user_BlindsX2pp_XC_Pair && f$hand_HighMP && !f$hand_TopPairOrBetter Return false Force // SS-343\r"
+    },
+    {
+      "line": 2160,
+      "section": "f$turn_Raise",
+      "group": "A",
+      "before": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.25*potcommon) Return false Force\r",
+      "after": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && !f$hand_TopPairOrBetter && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.25*potcommon) Return false Force\r"
+    },
+    {
+      "line": 2161,
+      "section": "f$turn_Raise",
+      "group": "A",
+      "before": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) >= (0.50*potcommon) Return false Force\r",
+      "after": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && !f$hand_TopPairOrBetter && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) >= (0.50*potcommon) Return false Force\r"
+    },
+    {
+      "line": 2264,
+      "section": "f$turn_Call",
+      "group": "B-turn",
+      "before": "When IsTurn && f$game_3wBlinds_vBTN && f$AmountToCall_BKP > 0 && user_BlindsX2pp_XC_Pair && f$hand_HighMP && (f$act_8_vs_verylowbet || f$hand_GoodDraws) Return true Force\r",
+      "after": "When IsTurn && f$game_3wBlinds_vBTN && f$AmountToCall_BKP > 0 && user_BlindsX2pp_XC_Pair && f$hand_HighMP && !f$hand_TopPairOrBetter && (f$act_8_vs_verylowbet || f$hand_GoodDraws) Return true Force\r"
+    },
+    {
+      "line": 2265,
+      "section": "f$turn_Call",
+      "group": "B-turn",
+      "before": "When IsTurn && f$game_3wBlinds_vBTN && f$AmountToCall_BKP > 0 && user_BlindsX2pp_XC_Pair && f$hand_HighMP Return false Force\r",
+      "after": "When IsTurn && f$game_3wBlinds_vBTN && f$AmountToCall_BKP > 0 && user_BlindsX2pp_XC_Pair && f$hand_HighMP && !f$hand_TopPairOrBetter Return false Force\r"
+    },
+    {
+      "line": 2390,
+      "section": "f$turn_Call",
+      "group": "A",
+      "before": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.25*potcommon) Return true Force\r",
+      "after": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && !f$hand_TopPairOrBetter && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) <= (0.25*potcommon) Return true Force\r"
+    },
+    {
+      "line": 2391,
+      "section": "f$turn_Call",
+      "group": "A",
+      "before": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) >= (0.50*potcommon) && ((HaveStraightDraw && (nstraightfillcommon - nstraightfill = 2)) || f$hand_FD) Return true Force\r",
+      "after": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && !f$hand_TopPairOrBetter && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) >= (0.50*potcommon) && ((HaveStraightDraw && (nstraightfillcommon - nstraightfill = 2)) || f$hand_FD) Return true Force\r"
+    },
+    {
+      "line": 2392,
+      "section": "f$turn_Call",
+      "group": "A",
+      "before": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) >= (0.50*potcommon) Return false Force\r",
+      "after": "When IsTurn && f$game_HUSB && user_HUSB_Called_XR_OTF && f$hand_MPBP && !f$hand_TopPairOrBetter && f$AmountToCall_BKP > 0 && ((f$AmountToCall_BKP*f$bblind_BKP)) >= (0.50*potcommon) Return false Force\r"
+    }
+  ],
+  "validation": "Parent SHA256 verified. Full remote blob readback; exactly 11 scope-limited line edits; all other lines identical. Native validation not performed."
+}
